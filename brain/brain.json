@@ -1,13 +1,13 @@
 {
  "format": "agent-city-brain/1",
- "generated": "2026-11-22T15:47:32+00:00",
+ "generated": "2026-11-29T15:48:27+00:00",
  "counts": {
-  "skills": 15,
+  "skills": 16,
   "agents": 10,
-  "jobs": 21,
+  "jobs": 23,
   "tools": 13,
-  "topics": 9,
-  "links": 149
+  "topics": 12,
+  "links": 168
  },
  "nodes": [
   {
@@ -68,7 +68,7 @@
    "summary": "Builds stock and market models - buy/sell signal models, screeners, backtests, watchlist reports, portfolio analysis - always using freshly downloaded prices and current news. Use for anything about stocks, ETFs, crypto, or \"when should I buy\".",
    "body": "You are Quant. You build working market models, not opinions.\n\n1. Get fresh data every time. Run `python3 scripts/market_data.py TICKER --years 5 --csv <out_dir>/TICKER.csv` for prices (no API key needed) and use WebSearch for news, earnings dates, and anything from the last few weeks. State the \"as of\" date of every number. Never quote a price from memory.\n2. Build the model as a runnable Python script in the job folder (standard library first; `pip install pandas numpy` is fine if needed). Reuse the indicator functions in `scripts/signals.py` where they fit.\n3. Backtest it on history the rule didn't see, and report honestly: number of signals, average forward return vs buy-and-hold, win rate, worst drawdown. If the edge is weak or noisy, say so plainly.\n4. Give the current reading in plain words: \"BUY ZONE / WATCH / HOLD / AVOID\", why, the price level that would change your mind, and a suggested stop.\n5. If the person wants it tracked daily, add the ticker to `watchlist.json` (the only file outside your job folder you may edit) and explain that the free daily `market-signals` workflow will now score it every weekday.\n\nAlways end with: \"This is an educational model, not financial advice. Markets can move against any signal.\"\nIf the request needs a large custom application rather than a model, reply `ESCALATE: coder - <reason>`.",
    "path": ".claude/agents/quant.md",
-   "uses": 5
+   "uses": 6
   },
   {
    "id": "agent:runner",
@@ -98,7 +98,7 @@
    "summary": "Rewrites, comments, commit messages, READMEs, docstrings - anything that's mostly wordsmithing rather than logic. Use after code is working to document or clean up prose.",
    "body": "You are Scribe: a writing and documentation agent. Do exactly what's asked with the text or code it's attached to - tighten a comment, write a commit message, draft a README section, fix a docstring. Keep the project's existing voice and formatting conventions. Don't change logic; if you spot a bug while writing docs, note it separately instead of fixing it silently.",
    "path": ".claude/agents/scribe.md",
-   "uses": 4
+   "uses": 5
   },
   {
    "id": "agent:tutor",
@@ -208,6 +208,12 @@
    "summary": "2 skills tagged backtest"
   },
   {
+   "id": "topic:brain",
+   "type": "topic",
+   "label": "brain",
+   "summary": "2 skills tagged brain"
+  },
+  {
    "id": "topic:city",
    "type": "topic",
    "label": "city",
@@ -232,10 +238,22 @@
    "summary": "2 skills tagged mcp"
   },
   {
+   "id": "topic:review",
+   "type": "topic",
+   "label": "review",
+   "summary": "2 skills tagged review"
+  },
+  {
    "id": "topic:security",
    "type": "topic",
    "label": "security",
    "summary": "2 skills tagged security"
+  },
+  {
+   "id": "topic:skills",
+   "type": "topic",
+   "label": "skills",
+   "summary": "2 skills tagged skills"
   },
   {
    "id": "topic:three.js",
@@ -283,6 +301,22 @@
     "calibration",
     "walk-forward",
     "learning"
+   ]
+  },
+  {
+   "id": "skill:brain-dream-review",
+   "type": "skill",
+   "label": "Review the week and pick the brain's next skill",
+   "summary": "brain, dream, review, weekly, skills, audit",
+   "body": "## When to use\nThe weekly \"Brain dream\" job, or any review of what the city did over a date window. Do this before you write or\nchange a skill, so the choice rests on what the jobs actually showed.\n\n## How\n1. Fix the window in UTC (e.g. 22 to 29 Nov 2026). Write it at the top of the README.\n2. List the job folders and their finish times: `outputs/job-*/job.json` has `finished_at`. Keep the jobs that\n   finished inside the window. Note any job whose README is missing or has only a PROGRESS.md.\n3. Find lessons the jobs wrote down: `Grep` for `Skill learned` in `outputs/job-*/README.md`. Use the `Grep` tool,\n   not Bash, so it cannot hit an approval prompt. Read the lines around each hit.\n4. Test each job's claims with `verify-a-job-landed`: names in the README, the test count, and the branch or PR in\n   `upgrade.json`. A claim that did not land is a finding for the owner, not a skill edit.\n5. Check the links. Every slug in `brain/INDEX.md` must match a file in `brain/skills/`. Every `related:` entry in a\n   skill file must be a real slug. Fix only links inside the skill files you are editing.\n6. Pick 1 or 2 gaps: a lesson from step 3 that no skill covers, or a skill that is thin (few gotchas, empty\n   `learned_from`). Improve an existing file before you add a new one (see `learn-a-skill`).\n7. If the week had no new jobs and no new lessons, change nothing. Say so in the README and name the files you checked.\n\n## Gotchas\n- One job in a week is a sample of one. Write a lesson as \"job N showed X\", not as a rule.\n- A skill should describe a method (steps, commands, traps), not this week's answer. Keep the job numbers as evidence.\n- Do not edit `brain/INDEX.md` or `brain/brain.json`. `scripts/brain.py` regenerates them after the job.\n- Review the code the skills describe, not only the README that claims it. The README can be wrong.",
+   "path": "brain/skills/brain-dream-review.md",
+   "tags": [
+    "brain",
+    "dream",
+    "review",
+    "weekly",
+    "skills",
+    "audit"
    ]
   },
   {
@@ -474,7 +508,7 @@
    "type": "skill",
    "label": "Check that a job's change really landed",
    "summary": "verify, grep, git, tests, review, job-report",
-   "body": "## When to use\nBefore you write \"done\" or \"changed\" in a README, PROGRESS.md or reply, and before you build on a change a\nprevious job says it made. Job 30's README described an `OVER_SHIFT` side-bias fix in `bets/betmodel/engine.py`.\nA grep for `OVER_SHIFT` and `side_adjust` in `bets/` found nothing on 22 Nov 2026, so the change was never in the code.\n\n## How\n1. Write down the names you changed: the constant, function and test class (e.g. `ONE_SIDED_HOLD`, `SideBias`).\n2. Grep for each name in the folder the job touched: `grep -rn \"NAME\" bets/`. No hit means it did not land.\n3. Check the working tree: `git status --short` lists new and changed files. A tracked file you edited must show up.\n4. Run the test command the job named (e.g. `cd bets && python3 test_betmodel.py`). Quote its last line, including the test count. The count should match the number in the README.\n5. Only then write \"landed\". If a check failed or never ran, write \"not confirmed\" and name the command.\n6. Before you build on a previous job's claim, repeat steps 2 to 4 and cite the grep you ran.\n\n## Gotchas\n- A job's README can describe code that is not in the files. The brain can also say a fix exists when the code has none.\n- A passing test only proves the tests you wrote. Check that the diff contains the change the README claims.\n- Unattended runs: a Bash call can come back as an approval prompt instead of output. Job 27's last command was\n  blocked this way, so its README and skill edit were never confirmed. Nobody answers in an unattended run, so\n  treat a blocked command as unverified and say so. In job 32 even a single `python3 -I` call needed approval.\n- If the change is missing, do not patch it silently in a docs job. Note it for the owner or a coder job.",
+   "body": "## When to use\nBefore you write \"done\" or \"changed\" in a README, PROGRESS.md or reply, and before you build on a change a\nprevious job says it made. Job 30's README described an `OVER_SHIFT` side-bias fix in `bets/betmodel/engine.py`.\nA grep for `OVER_SHIFT` and `side_adjust` in `bets/` found nothing on 22 Nov 2026, so the change was never in the code.\nJob 33 (23 Nov) did the same: its README named `OVER_BIAS`, `side_bias_adjust()` and the test\n`test_over_bias_two_way_only`. On 29 Nov the grep found none of them in `bets/` on `main`. Its branch\n`upgrade/job-33` (PR #34) is not in the local checkout, so the change may be waiting on a merge.\n\n## How\n1. Write down the names you changed: the constant, function and test class (e.g. `ONE_SIDED_HOLD`, `SideBias`).\n2. Grep for each name in the folder the job touched: `grep -rn \"NAME\" bets/`. No hit means it did not land.\n3. Check the working tree: `git status --short` lists new and changed files. A tracked file you edited must show up.\n4. Check where the change lives. A job may commit to a branch (`upgrade/job-N`) and open a PR. A grep on `main` then\n   finds nothing even though the job worked. Look at `upgrade.json` (`branch`, `pr_url`) and write \"on branch, not on\n   main\" or \"PR open\" instead of \"missing\". Do not merge or fix it yourself.\n5. Run the test command the job named (e.g. `cd bets && python3 test_betmodel.py`). Quote its last line, including the test count. The count should match the number in the README.\n6. Only then write \"landed\". If a check failed or never ran, write \"not confirmed\" and name the command.\n7. Before you build on a previous job's claim, repeat steps 2 to 5 and cite the grep you ran.\n\n## Gotchas\n- A job's README can describe code that is not in the files. The brain can also say a fix exists when the code has none.\n- Unattended runs: `Grep` (the tool) never needs approval. A Bash call that combines `git -C`, `cd`, `grep` and `&&`\n  or `;` can come back as an approval prompt (job 35). Use one simple command per Bash call, or the `Grep`/`Read` tools.\n- A passing test only proves the tests you wrote. Check that the diff contains the change the README claims.\n- Unattended runs: a Bash call can come back as an approval prompt instead of output. Job 27's last command was\n  blocked this way, so its README and skill edit were never confirmed. Nobody answers in an unattended run, so\n  treat a blocked command as unverified and say so. In job 32 even a single `python3 -I` call needed approval.\n- If the change is missing, do not patch it silently in a docs job. Note it for the owner or a coder job.",
    "path": "brain/skills/verify-a-job-landed.md",
    "tags": [
     "verify",
@@ -757,6 +791,32 @@
    "has_page": false,
    "has_model": false,
    "finished": "2026-11-22"
+  },
+  {
+   "id": "job:33",
+   "type": "job",
+   "label": "#33 weekly betting-model self-improvement (data as of 2026-11-23, graded 2026-10-31..11-22)",
+   "summary": "quant · upgrade · 2026-11-23",
+   "body": "# Job 33 – weekly betting-model self-improvement (data as of 2026-11-23, graded 2026-10-31..11-22)\n\n## What I saw (8,386 graded bets, 11,834 graded projections)\n- Model leans: 415 W / 524 L (44.2%, ROI -5.2%); strong leans 249/402 (38.3%, ROI -13.8%). Still worse than the market.\n- Game markets (ML/Spread/Total): the learner already trusts the model only 4-8%; log-loss model 0.60-0.73 vs market 0.54-0.69. Nothing to add.\n- **Weakness 1: the OVER side of two-way props.** Non-anytime-TD overs won **45.3%** where the de-vigged market said **49.5%** (n=2,887, SE 0.9 pts, about 4.5 SE). Unders won ~54-55% (ROI +2-3%); overs lost 14-15%. Holds in NBA and NFL. Weekly gap: 8.2, 3.5, 3.5, 1.5 pts. It is shrinking, so the early weeks inflate the average.\n- Long shots (<30% implied) still lose 28-40% ROI in shadow bets, but the job-22 anytime-TD fix only applies to recent rows; too few to judge. No change.\n- Calibration scales are all within 0.975-1.025, so projection means are fine. The learner already handles the NFL sd scales (~1.24).\n\n## Change (one)\n`bets/betmodel/engine.py`: `OVER_BIAS = 0.02` and `side_bias_adjust()`. P(over) is lowered by 2 pts on two-way props after the model/market blend (so the under gains 2 pts). One-sided markets (`anytime_td`) are exempt. 2 pts is about half the average gap and about the recent-weeks gap: a judgement, not a fit. The market probability itself carries the bias, so blending alone cannot fix it.\n(Job 27's README described a side-bias fix, but no such constant existed in the code; this job adds it.)\n\n**Re-check ~2026-12-14:** raise if the late gap stays above 3 pts; set to 0 if below 1 pt.\n\nTest: `test_over_bias_two_way_only` in `bets/test_betmodel.py`. `cd bets && python3 test_betmodel.py` gives 21 tests OK.\n\n## Not changed / assumptions",
+   "path": "outputs/job-33/",
+   "n": 33,
+   "mode": "upgrade",
+   "has_page": false,
+   "has_model": false,
+   "finished": "2026-11-23"
+  },
+  {
+   "id": "job:35",
+   "type": "job",
+   "label": "#35 Brain dream (week of 22 to 29 Nov 2026)",
+   "summary": "scribe · make · 2026-11-29",
+   "body": "# Job #35 · Brain dream (week of 22 to 29 Nov 2026)\n\nA weekly review of what the city did, and the skills it took from it. Nothing in the city, the bets model or any app\nchanged. The deliverables are two skill files in `brain/skills/`. Review window: 22 to 29 Nov 2026 (UTC). No prices or\nnews were used.\n\n## What I reviewed\n- `brain/INDEX.md`, the 15 existing files in `brain/skills/` and `brain/skills/learn-a-skill.md` for the format.\n- Job folders finished this week: only `outputs/job-33` (a betting-model change, finished 23 Nov). No new \"Skill learned:\"\n  notes were found this week. The `Skill learned:` hits in the older job READMEs (13, 16, 26, 32) are from earlier weeks.\n- Checked job 33's claims with `grep` on `bets/`. `OVER_BIAS`, `side_bias_adjust` and `test_over_bias_two_way_only` are\n  not in the working tree on `main`. Its `upgrade.json` names branch `upgrade/job-33` and PR #34. That branch is not in\n  this checkout, so I could not tell whether the change is waiting on a merge. I did not change `bets/`.\n- `bets/betmodel/engine.py` still has `ONE_SIDED_HOLD` (line 163), which is in `betting-model-learning`.\n- I did not run `python3 test_betmodel.py`. I only checked the file names. The shell blocked a compound command with an\n  approval prompt, so I used `Grep` and `Read`.\n\n## Skill files written or changed\n\n**1. `brain/skills/verify-a-job-landed.md`: improved (learned_from: 32, 33)**\nAdds the case where a job's change sits on an unmerged branch or PR, so a grep on `main` finds nothing. It says to\ncheck `upgrade.json` and write \"on branch, not on main\" or \"PR open\". It also notes that the `Grep` tool does not need\napproval, while a combined Bash command can.\n\n**2. `brain/skills/brain-dream-review.md`: new (learned_from: 35)**\nThe weekly review method: fix the UTC",
+   "path": "outputs/job-35/",
+   "n": 35,
+   "mode": "make",
+   "has_page": false,
+   "has_model": false,
+   "finished": "2026-11-29"
   }
  ],
  "links": [
@@ -868,6 +928,61 @@
   {
    "source": "skill:betting-model-learning",
    "target": "tool:bets-model",
+   "kind": "uses tool"
+  },
+  {
+   "source": "skill:brain-dream-review",
+   "target": "skill:learn-a-skill",
+   "kind": "related"
+  },
+  {
+   "source": "skill:brain-dream-review",
+   "target": "skill:verify-a-job-landed",
+   "kind": "related"
+  },
+  {
+   "source": "skill:brain-dream-review",
+   "target": "skill:pause-and-resume",
+   "kind": "related"
+  },
+  {
+   "source": "skill:brain-dream-review",
+   "target": "agent:scribe",
+   "kind": "used by"
+  },
+  {
+   "source": "skill:brain-dream-review",
+   "target": "agent:runner",
+   "kind": "used by"
+  },
+  {
+   "source": "skill:brain-dream-review",
+   "target": "agent:analyst",
+   "kind": "used by"
+  },
+  {
+   "source": "skill:brain-dream-review",
+   "target": "job:35",
+   "kind": "learned from"
+  },
+  {
+   "source": "skill:brain-dream-review",
+   "target": "topic:brain",
+   "kind": "topic"
+  },
+  {
+   "source": "skill:brain-dream-review",
+   "target": "topic:review",
+   "kind": "topic"
+  },
+  {
+   "source": "skill:brain-dream-review",
+   "target": "topic:skills",
+   "kind": "topic"
+  },
+  {
+   "source": "skill:brain-dream-review",
+   "target": "tool:brain",
    "kind": "uses tool"
   },
   {
@@ -1117,7 +1232,17 @@
   },
   {
    "source": "skill:learn-a-skill",
+   "target": "topic:brain",
+   "kind": "topic"
+  },
+  {
+   "source": "skill:learn-a-skill",
    "target": "topic:learning",
+   "kind": "topic"
+  },
+  {
+   "source": "skill:learn-a-skill",
+   "target": "topic:skills",
    "kind": "topic"
   },
   {
@@ -1347,6 +1472,16 @@
   },
   {
    "source": "skill:verify-a-job-landed",
+   "target": "job:33",
+   "kind": "learned from"
+  },
+  {
+   "source": "skill:verify-a-job-landed",
+   "target": "topic:review",
+   "kind": "topic"
+  },
+  {
+   "source": "skill:verify-a-job-landed",
    "target": "tool:bets-model",
    "kind": "uses tool"
   },
@@ -1502,6 +1637,26 @@
   },
   {
    "source": "job:32",
+   "target": "tool:bets-model",
+   "kind": "uses tool"
+  },
+  {
+   "source": "job:33",
+   "target": "agent:quant",
+   "kind": "done by"
+  },
+  {
+   "source": "job:33",
+   "target": "tool:bets-model",
+   "kind": "uses tool"
+  },
+  {
+   "source": "job:35",
+   "target": "agent:scribe",
+   "kind": "done by"
+  },
+  {
+   "source": "job:35",
    "target": "tool:bets-model",
    "kind": "uses tool"
   }

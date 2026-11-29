@@ -720,17 +720,19 @@
   {
     "date": "2026-11-29",
     "lessons": [
-      "Not enough finished games yet to change anything. Still collecting results."
+      "NFL pass_tds: projections ran too high (avg 1.59 projected vs 1.49 actual over 108 players) \u2192 now scaled \u00d70.966.",
+      "NFL rec_yds: projections ran too high (avg 33.11 projected vs 33.07 actual over 681 players) \u2192 now scaled \u00d70.999.",
+      "NFL rec_yds: was overconfident about player swings \u2192 uncertainty \u00d71.224."
     ],
     "scoreboard": {
-      "graded_bets": 10074,
-      "graded_projections": 14644,
+      "graded_bets": 10448,
+      "graded_projections": 14825,
       "model_leans": {
-        "w": 421,
-        "l": 529,
+        "w": 422,
+        "l": 531,
         "p": 0,
-        "hit_rate": 0.4432,
-        "roi_per_bet": -0.0511
+        "hit_rate": 0.4428,
+        "roi_per_bet": -0.0522
       },
       "strong_leans": {
         "w": 251,

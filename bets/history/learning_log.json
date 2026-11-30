@@ -749,14 +749,14 @@
       "Not enough finished games yet to change anything. Still collecting results."
     ],
     "scoreboard": {
-      "graded_bets": 10912,
-      "graded_projections": 15451,
+      "graded_bets": 11060,
+      "graded_projections": 15602,
       "model_leans": {
-        "w": 423,
+        "w": 424,
         "l": 533,
         "p": 0,
-        "hit_rate": 0.4425,
-        "roi_per_bet": -0.0532
+        "hit_rate": 0.4431,
+        "roi_per_bet": -0.0522
       },
       "strong_leans": {
         "w": 251,

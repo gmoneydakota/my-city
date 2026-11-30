@@ -1,79 +1,49 @@
 kind,game,selection,line,dk_odds,p_model,p_market,p_blend,ev
-ML,CAR @ TB,TB ML,,-189.0,0.7367,0.6359,0.6423,-0.0179
-ML,CAR @ TB,CAR ML,,158.0,0.2633,0.3641,0.3577,-0.0770
+ML,CAR @ TB,TB ML,,-187.0,0.7366,0.6338,0.6403,-0.0173
+ML,CAR @ TB,CAR ML,,157.0,0.2634,0.3662,0.3597,-0.0756
 Spread,CAR @ TB,TB -3.5,-3.5,-105.0,0.6286,0.4895,0.4942,-0.0350
 Spread,CAR @ TB,CAR +3.5,3.5,-114.0,0.3714,0.5105,0.5058,-0.0506
-Total,CAR @ TB,Over 43.5,43.5,-114.0,0.6219,0.5105,0.5137,-0.0357
-Total,CAR @ TB,Under 43.5,43.5,-105.0,0.3781,0.4895,0.4863,-0.0506
-ML,KC @ LAR,LAR ML,,108.0,0.5023,0.4589,0.4616,-0.0399
-ML,KC @ LAR,KC ML,,-128.0,0.4977,0.5411,0.5384,-0.0410
+Total,CAR @ TB,Over 43.5,43.5,-109.0,0.6219,0.4988,0.5024,-0.0367
+Total,CAR @ TB,Under 43.5,43.5,-110.0,0.3781,0.5012,0.4976,-0.0500
+ML,KC @ LAR,LAR ML,,108.0,0.5023,0.4599,0.4626,-0.0379
+ML,KC @ LAR,KC ML,,-127.0,0.4977,0.5401,0.5374,-0.0394
 Spread,KC @ LAR,LAR +2.5,2.5,-113.0,0.5885,0.5082,0.5109,-0.0370
 Spread,KC @ LAR,KC -2.5,-2.5,-106.0,0.4115,0.4918,0.4891,-0.0495
 Total,KC @ LAR,Over 43.5,43.5,-106.0,0.4037,0.4918,0.4893,-0.0491
 Total,KC @ LAR,Under 43.5,43.5,-113.0,0.5963,0.5082,0.5107,-0.0373
-Prop,CAR @ TB,Bryce Young over 233.5 pass_yds,233.5,-113,,,0.5007,-0.0562
-Prop,CAR @ TB,Bryce Young under 233.5 pass_yds,233.5,-111,,,0.4993,-0.0509
-Prop,CAR @ TB,Baker Mayfield over 203.5 pass_yds,203.5,-113,,,0.5001,-0.0574
-Prop,CAR @ TB,Baker Mayfield under 203.5 pass_yds,203.5,-111,,,0.4999,-0.0497
-Prop,CAR @ TB,Tetairoa McMillan over 56.5 rec_yds,56.5,-111,,,0.4992,-0.0511
-Prop,CAR @ TB,Tetairoa McMillan under 56.5 rec_yds,56.5,-113,,,0.5008,-0.0560
-Prop,CAR @ TB,Jalen Coker over 44.5 rec_yds,44.5,-110,,,0.4994,-0.0466
-Prop,CAR @ TB,Jalen Coker under 44.5 rec_yds,44.5,-114,,,0.5006,-0.0603
-Prop,CAR @ TB,Emeka Egbuka over 38.5 rec_yds,38.5,-109,,,0.4998,-0.0416
-Prop,CAR @ TB,Emeka Egbuka under 38.5 rec_yds,38.5,-115,,,0.5002,-0.0649
-Prop,CAR @ TB,Darren Waller over 26.5 rec_yds,26.5,-115,,,0.5070,-0.0521
-Prop,CAR @ TB,Darren Waller under 26.5 rec_yds,26.5,-109,,,0.4930,-0.0547
-Prop,CAR @ TB,Cade Otton over 25.5 rec_yds,25.5,-111,,,0.4994,-0.0507
-Prop,CAR @ TB,Cade Otton under 25.5 rec_yds,25.5,-113,,,0.5006,-0.0564
-Prop,CAR @ TB,Ted Hurst III over 24.5 rec_yds,24.5,-109,,,0.4963,-0.0483
-Prop,CAR @ TB,Ted Hurst III under 24.5 rec_yds,24.5,-115,,,0.5037,-0.0583
-Prop,CAR @ TB,Chris Godwin Jr. over 23.5 rec_yds,23.5,-109,,,0.4936,-0.0536
-Prop,CAR @ TB,Chris Godwin Jr. under 23.5 rec_yds,23.5,-115,,,0.5064,-0.0533
-Prop,CAR @ TB,Tommy Tremble over 22.5 rec_yds,22.5,-114,,,0.5044,-0.0532
-Prop,CAR @ TB,Tommy Tremble under 22.5 rec_yds,22.5,-110,,,0.4956,-0.0538
-Prop,CAR @ TB,Chuba Hubbard over 18.5 rec_yds,18.5,-111,,,0.5005,-0.0487
-Prop,CAR @ TB,Chuba Hubbard under 18.5 rec_yds,18.5,-113,,,0.4995,-0.0584
-Prop,CAR @ TB,Bucky Irving over 17.5 rec_yds,17.5,-109,,,0.4935,-0.0538
-Prop,CAR @ TB,Bucky Irving under 17.5 rec_yds,17.5,-115,,,0.5065,-0.0530
-Prop,CAR @ TB,Kenny Gainwell over 16.5 rec_yds,16.5,-111,,,0.4985,-0.0524
-Prop,CAR @ TB,Kenny Gainwell under 16.5 rec_yds,16.5,-113,,,0.5015,-0.0547
-Prop,CAR @ TB,Mitchell Evans over 9.5 rec_yds,9.5,-118,,,0.5139,-0.0506
-Prop,CAR @ TB,Mitchell Evans under 9.5 rec_yds,9.5,-107,,,0.4861,-0.0596
-Prop,CAR @ TB,John Metchie III over 7.5 rec_yds,7.5,-118,,,0.5022,-0.0723
-Prop,CAR @ TB,John Metchie III under 7.5 rec_yds,7.5,-106,,,0.4978,-0.0325
-Prop,CAR @ TB,Tetairoa McMillan over 4.5 receptions,4.5,-122,,,0.5015,-0.0875
-Prop,CAR @ TB,Tetairoa McMillan under 4.5 receptions,4.5,-104,,,0.4985,-0.0222
-Prop,CAR @ TB,Jalen Coker over 3.5 receptions,3.5,-122,,,0.5079,-0.0757
-Prop,CAR @ TB,Jalen Coker under 3.5 receptions,3.5,-105,,,0.4921,-0.0393
-Prop,CAR @ TB,Emeka Egbuka over 3.5 receptions,3.5,-109,,,0.4976,-0.0459
-Prop,CAR @ TB,Emeka Egbuka under 3.5 receptions,3.5,-117,,,0.5024,-0.0682
-Prop,CAR @ TB,Bucky Irving over 2.5 receptions,2.5,-157,,,0.5795,-0.0514
-Prop,CAR @ TB,Bucky Irving under 2.5 receptions,2.5,123,,,0.4205,-0.0623
-Prop,CAR @ TB,Chuba Hubbard over 2.5 receptions,2.5,-145,,,0.5679,-0.0404
-Prop,CAR @ TB,Chuba Hubbard under 2.5 receptions,2.5,114,,,0.4321,-0.0753
-Prop,CAR @ TB,Cade Otton over 2.5 receptions,2.5,-140,,,0.5418,-0.0711
-Prop,CAR @ TB,Cade Otton under 2.5 receptions,2.5,110,,,0.4582,-0.0379
-Prop,CAR @ TB,Chris Godwin Jr. over 2.5 receptions,2.5,-124,,,0.5228,-0.0556
-Prop,CAR @ TB,Chris Godwin Jr. under 2.5 receptions,2.5,-103,,,0.4772,-0.0595
-Prop,CAR @ TB,Darren Waller over 2.5 receptions,2.5,-108,,,0.4761,-0.0831
-Prop,CAR @ TB,Darren Waller under 2.5 receptions,2.5,-118,,,0.5239,-0.0321
-Prop,CAR @ TB,Kenny Gainwell over 2.5 receptions,2.5,104,,,0.4405,-0.1013
-Prop,CAR @ TB,Kenny Gainwell under 2.5 receptions,2.5,-132,,,0.5595,-0.0167
-Prop,CAR @ TB,Tommy Tremble over 2.5 receptions,2.5,114,,,0.4246,-0.0913
-Prop,CAR @ TB,Tommy Tremble under 2.5 receptions,2.5,-145,,,0.5754,-0.0279
-Prop,CAR @ TB,Ted Hurst III over 2.5 receptions,2.5,139,,,0.3731,-0.1083
-Prop,CAR @ TB,Ted Hurst III under 2.5 receptions,2.5,-178,,,0.6269,-0.0209
-Prop,CAR @ TB,Mitchell Evans over 1.5 receptions,1.5,129,,,0.3776,-0.1353
-Prop,CAR @ TB,Mitchell Evans under 1.5 receptions,1.5,-165,,,0.6224,-0.0004
-Prop,CAR @ TB,John Metchie III over 1.5 receptions,1.5,155,,,0.3789,-0.0338
-Prop,CAR @ TB,John Metchie III under 1.5 receptions,1.5,-199,,,0.6211,-0.0668
-Prop,CAR @ TB,Bucky Irving over 82.5 rush_yds,82.5,-110,,,0.5006,-0.0444
-Prop,CAR @ TB,Bucky Irving under 82.5 rush_yds,82.5,-114,,,0.4994,-0.0625
-Prop,CAR @ TB,Chuba Hubbard over 64.5 rush_yds,64.5,-113,,,0.5030,-0.0519
-Prop,CAR @ TB,Chuba Hubbard under 64.5 rush_yds,64.5,-111,,,0.4970,-0.0552
-Prop,CAR @ TB,Kenny Gainwell over 22.5 rush_yds,22.5,-115,,,0.5010,-0.0634
-Prop,CAR @ TB,Kenny Gainwell under 22.5 rush_yds,22.5,-109,,,0.4990,-0.0431
-Prop,CAR @ TB,Baker Mayfield over 15.5 rush_yds,15.5,-113,,,0.5005,-0.0566
-Prop,CAR @ TB,Baker Mayfield under 15.5 rush_yds,15.5,-111,,,0.4995,-0.0505
-Prop,CAR @ TB,Bryce Young over 5.5 rush_yds,5.5,-113,,,0.4994,-0.0586
-Prop,CAR @ TB,Bryce Young under 5.5 rush_yds,5.5,-111,,,0.5006,-0.0485
+Prop,CAR @ TB,Tetairoa McMillan over 55.5 rec_yds,55.5,-114,,,0.5107,-0.0414
+Prop,CAR @ TB,Tetairoa McMillan under 55.5 rec_yds,55.5,-110,,,0.4893,-0.0658
+Prop,CAR @ TB,Jalen Coker over 44.5 rec_yds,44.5,-114,,,0.5072,-0.0479
+Prop,CAR @ TB,Jalen Coker under 44.5 rec_yds,44.5,-110,,,0.4928,-0.0592
+Prop,CAR @ TB,Emeka Egbuka over 40.5 rec_yds,40.5,-114,,,0.5019,-0.0579
+Prop,CAR @ TB,Emeka Egbuka under 40.5 rec_yds,40.5,-110,,,0.4981,-0.0491
+Prop,CAR @ TB,Darren Waller over 28.5 rec_yds,28.5,-113,,,0.5017,-0.0543
+Prop,CAR @ TB,Darren Waller under 28.5 rec_yds,28.5,-111,,,0.4983,-0.0528
+Prop,CAR @ TB,Cade Otton over 25.5 rec_yds,25.5,-115,,,0.5062,-0.0536
+Prop,CAR @ TB,Cade Otton under 25.5 rec_yds,25.5,-109,,,0.4938,-0.0532
+Prop,CAR @ TB,Chris Godwin Jr. over 24.5 rec_yds,24.5,-110,,,0.4930,-0.0589
+Prop,CAR @ TB,Chris Godwin Jr. under 24.5 rec_yds,24.5,-115,,,0.5070,-0.0520
+Prop,CAR @ TB,Ted Hurst III over 22.5 rec_yds,22.5,-109,,,0.4921,-0.0565
+Prop,CAR @ TB,Ted Hurst III under 22.5 rec_yds,22.5,-115,,,0.5079,-0.0504
+Prop,CAR @ TB,Tommy Tremble over 21.5 rec_yds,21.5,-114,,,0.5017,-0.0582
+Prop,CAR @ TB,Tommy Tremble under 21.5 rec_yds,21.5,-110,,,0.4983,-0.0487
+Prop,CAR @ TB,Chuba Hubbard over 18.5 rec_yds,18.5,-117,,,0.5033,-0.0666
+Prop,CAR @ TB,Chuba Hubbard under 18.5 rec_yds,18.5,-107,,,0.4967,-0.0390
+Prop,CAR @ TB,Bucky Irving over 17.5 rec_yds,17.5,-113,,,0.4888,-0.0786
+Prop,CAR @ TB,Bucky Irving under 17.5 rec_yds,17.5,-111,,,0.5112,-0.0283
+Prop,CAR @ TB,Kenny Gainwell over 16.5 rec_yds,16.5,-114,,,0.5053,-0.0515
+Prop,CAR @ TB,Kenny Gainwell under 16.5 rec_yds,16.5,-110,,,0.4947,-0.0555
+Prop,CAR @ TB,Mitchell Evans over 9.5 rec_yds,9.5,-119,,,0.5177,-0.0472
+Prop,CAR @ TB,Mitchell Evans under 9.5 rec_yds,9.5,-106,,,0.4823,-0.0628
+Prop,CAR @ TB,John Metchie III over 8.5 rec_yds,8.5,-108,,,0.4975,-0.0419
+Prop,CAR @ TB,John Metchie III under 8.5 rec_yds,8.5,-117,,,0.5025,-0.0680
+Prop,CAR @ TB,Bucky Irving over 83.5 rush_yds,83.5,-111,,,0.5061,-0.0380
+Prop,CAR @ TB,Bucky Irving under 83.5 rush_yds,83.5,-113,,,0.4939,-0.0690
+Prop,CAR @ TB,Chuba Hubbard over 64.5 rush_yds,64.5,-112,,,0.5024,-0.0490
+Prop,CAR @ TB,Chuba Hubbard under 64.5 rush_yds,64.5,-112,,,0.4976,-0.0581
+Prop,CAR @ TB,Kenny Gainwell over 20.5 rush_yds,20.5,-114,,,0.5056,-0.0509
+Prop,CAR @ TB,Kenny Gainwell under 20.5 rush_yds,20.5,-110,,,0.4944,-0.0562
+Prop,CAR @ TB,Baker Mayfield over 16.5 rush_yds,16.5,-111,,,0.4992,-0.0511
+Prop,CAR @ TB,Baker Mayfield under 16.5 rush_yds,16.5,-113,,,0.5008,-0.0560
+Prop,CAR @ TB,Bryce Young over 5.5 rush_yds,5.5,-119,,,0.4983,-0.0830
+Prop,CAR @ TB,Bryce Young under 5.5 rush_yds,5.5,-105,,,0.5017,-0.0205

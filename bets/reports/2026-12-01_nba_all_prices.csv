@@ -1,0 +1,31 @@
+kind,game,selection,line,dk_odds,p_model,p_market,p_blend,ev
+ML,NO @ SAC,SAC ML,,105.0,0.4863,0.4654,0.4667,-0.0432
+ML,NO @ SAC,NO ML,,-125.0,0.5137,0.5346,0.5333,-0.0401
+Spread,NO @ SAC,SAC +1.5,1.5,-106.0,0.5313,0.4907,0.4921,-0.0437
+Spread,NO @ SAC,NO -1.5,-1.5,-114.0,0.4687,0.5093,0.5079,-0.0466
+Total,NO @ SAC,Over 231.5,231.5,-107.0,0.5109,0.4930,0.4936,-0.0452
+Total,NO @ SAC,Under 231.5,231.5,-113.0,0.4891,0.5070,0.5064,-0.0454
+Prop,SAC @ PHX,Darius Acuff Jr. over 26.5 points,26.5,-105,,,0.4818,-0.0593
+Prop,SAC @ PHX,Darius Acuff Jr. under 26.5 points,26.5,-121,,,0.5182,-0.0536
+Prop,LAL @ NO,Zion Williamson over 23.5 points,23.5,-115,,,0.5033,-0.0590
+Prop,LAL @ NO,Zion Williamson under 23.5 points,23.5,-111,,,0.4967,-0.0559
+Prop,LAL @ NO,Jeremiah Fears over 19.5 points,19.5,-106,,,0.4836,-0.0601
+Prop,LAL @ NO,Jeremiah Fears under 19.5 points,19.5,-120,,,0.5164,-0.0533
+Prop,LAL @ NO,Saddiq Bey over 16.5 points,16.5,-114,,,0.4914,-0.0776
+Prop,LAL @ NO,Saddiq Bey under 16.5 points,16.5,-111,,,0.5086,-0.0331
+Prop,SAC @ PHX,Domantas Sabonis over 15.5 points,15.5,-127,,,0.5327,-0.0478
+Prop,SAC @ PHX,Domantas Sabonis under 15.5 points,15.5,-101,,,0.4673,-0.0700
+Prop,SAC @ PHX,De'Andre Hunter over 15.5 points,15.5,-125,,,0.5220,-0.0604
+Prop,SAC @ PHX,De'Andre Hunter under 15.5 points,15.5,-102,,,0.4780,-0.0534
+Prop,LAL @ NO,Jordan Poole over 14.5 points,14.5,-115,,,0.4935,-0.0774
+Prop,LAL @ NO,Jordan Poole under 14.5 points,14.5,-111,,,0.5065,-0.0371
+Prop,SAC @ PHX,Keegan Murray over 13.5 points,13.5,-120,,,0.4946,-0.0933
+Prop,SAC @ PHX,Keegan Murray under 13.5 points,13.5,-106,,,0.5054,-0.0178
+Prop,LAL @ NO,Derik Queen over 12.5 points,12.5,-116,,,0.5041,-0.0613
+Prop,LAL @ NO,Derik Queen under 12.5 points,12.5,-110,,,0.4959,-0.0533
+Prop,SAC @ PHX,Malik Monk over 10.5 points,10.5,-104,,,0.4786,-0.0612
+Prop,SAC @ PHX,Malik Monk under 10.5 points,10.5,-123,,,0.5214,-0.0547
+Prop,SAC @ PHX,Precious Achiuwa over 7.5 points,7.5,-124,,,0.5169,-0.0662
+Prop,SAC @ PHX,Precious Achiuwa under 7.5 points,7.5,-103,,,0.4831,-0.0479
+Prop,SAC @ PHX,Emanuel Sharp over 7.5 points,7.5,-120,,,0.5025,-0.0788
+Prop,SAC @ PHX,Emanuel Sharp under 7.5 points,7.5,-106,,,0.4975,-0.0332

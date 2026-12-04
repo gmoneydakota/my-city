@@ -1,83 +1,83 @@
 kind,game,selection,line,dk_odds,p_model,p_market,p_blend,ev
-ML,PHI @ ATL,ATL ML,,-101.0,0.5882,0.4813,0.4875,-0.0298
-ML,PHI @ ATL,PHI ML,,-117.0,0.4118,0.5187,0.5125,-0.0494
-Spread,PHI @ ATL,ATL +1.5,1.5,-106.0,0.6320,0.4907,0.4952,-0.0376
-Spread,PHI @ ATL,PHI -1.5,-1.5,-114.0,0.3680,0.5093,0.5048,-0.0525
-Total,PHI @ ATL,Over 227.5,227.5,-110.0,0.4637,0.5000,0.4990,-0.0473
-Total,PHI @ ATL,Under 227.5,227.5,-110.0,0.5363,0.5000,0.5010,-0.0436
-ML,SA @ DAL,DAL ML,,276.0,0.3206,0.2399,0.2446,-0.0803
-ML,SA @ DAL,SA ML,,-345.0,0.6794,0.7601,0.7554,-0.0256
-Spread,SA @ DAL,DAL +8.5,8.5,-110.0,0.5719,0.5000,0.5023,-0.0411
-Spread,SA @ DAL,SA -8.5,-8.5,-110.0,0.4281,0.5000,0.4977,-0.0498
-Total,SA @ DAL,Over 222.5,222.5,-112.0,0.5313,0.5046,0.5054,-0.0434
-Total,SA @ DAL,Under 222.5,222.5,-108.0,0.4687,0.4954,0.4946,-0.0474
-ML,BOS @ DET,DET ML,,124.0,0.4626,0.4232,0.4255,-0.0468
-ML,BOS @ DET,BOS ML,,-148.0,0.5374,0.5768,0.5745,-0.0374
-Spread,BOS @ DET,DET +2.5,2.5,-110.0,0.5384,0.5000,0.5012,-0.0431
-Spread,BOS @ DET,BOS -2.5,-2.5,-110.0,0.4616,0.5000,0.4988,-0.0478
-Total,BOS @ DET,Over 207.5,207.5,-110.0,0.5641,0.5000,0.5017,-0.0422
-Total,BOS @ DET,Under 207.5,207.5,-110.0,0.4359,0.5000,0.4983,-0.0488
-ML,MEM @ POR,POR ML,,-205.0,0.5410,0.6546,0.6480,-0.0358
-ML,MEM @ POR,MEM ML,,171.0,0.4590,0.3454,0.3520,-0.0462
-Spread,MEM @ POR,POR -4.5,-4.5,-115.0,0.4052,0.5116,0.5082,-0.0499
-Spread,MEM @ POR,MEM +4.5,4.5,-105.0,0.5948,0.4884,0.4918,-0.0398
-Total,MEM @ POR,Over 224.5,224.5,-112.0,0.5028,0.5046,0.5046,-0.0449
-Total,MEM @ POR,Under 224.5,224.5,-108.0,0.4972,0.4954,0.4954,-0.0459
-Prop,PHI @ ATL,Tyrese Maxey over 25.5 points,25.5,-104,,,0.4791,-0.0602
-Prop,PHI @ ATL,Tyrese Maxey under 25.5 points,25.5,-123,,,0.5209,-0.0557
-Prop,PHI @ ATL,Joel Embiid over 23.5 points,23.5,-110,,,0.4930,-0.0589
-Prop,PHI @ ATL,Joel Embiid under 23.5 points,23.5,-116,,,0.5070,-0.0559
-Prop,PHI @ ATL,Jalen Johnson over 23.5 points,23.5,-104,,,0.4812,-0.0561
-Prop,PHI @ ATL,Jalen Johnson under 23.5 points,23.5,-123,,,0.5188,-0.0594
-Prop,PHI @ ATL,Nickeil Alexander-Walker over 20.5 points,20.5,-121,,,0.5176,-0.0546
-Prop,PHI @ ATL,Nickeil Alexander-Walker under 20.5 points,20.5,-105,,,0.4824,-0.0582
-Prop,PHI @ ATL,LeBron James over 18.5 points,18.5,-110,,,0.4990,-0.0473
-Prop,PHI @ ATL,LeBron James under 18.5 points,18.5,-116,,,0.5010,-0.0672
-Prop,PHI @ ATL,Onyeka Okongwu over 14.5 points,14.5,-103,,,0.4841,-0.0458
+ML,PHI @ ATL,ATL ML,,-101.0,0.5865,0.4813,0.4874,-0.0300
+ML,PHI @ ATL,PHI ML,,-117.0,0.4135,0.5187,0.5126,-0.0493
+Spread,PHI @ ATL,ATL +1.5,1.5,-110.0,0.6305,0.5000,0.5042,-0.0375
+Spread,PHI @ ATL,PHI -1.5,-1.5,-110.0,0.3695,0.5000,0.4958,-0.0534
+Total,PHI @ ATL,Over 226.5,226.5,-115.0,0.4883,0.5116,0.5110,-0.0447
+Total,PHI @ ATL,Under 226.5,226.5,-105.0,0.5117,0.4884,0.4890,-0.0452
+ML,SA @ DAL,DAL ML,,276.0,0.3197,0.2399,0.2445,-0.0805
+ML,SA @ DAL,SA ML,,-345.0,0.6803,0.7601,0.7555,-0.0256
+Spread,SA @ DAL,DAL +8.5,8.5,-110.0,0.5716,0.5000,0.5023,-0.0411
+Spread,SA @ DAL,SA -8.5,-8.5,-110.0,0.4284,0.5000,0.4977,-0.0498
+Total,SA @ DAL,Over 224.5,224.5,-110.0,0.4863,0.5000,0.4996,-0.0462
+Total,SA @ DAL,Under 224.5,224.5,-110.0,0.5137,0.5000,0.5004,-0.0447
+ML,BOS @ DET,DET ML,,124.0,0.4619,0.4232,0.4255,-0.0469
+ML,BOS @ DET,BOS ML,,-148.0,0.5381,0.5768,0.5745,-0.0373
+Spread,BOS @ DET,DET +2.5,2.5,-110.0,0.5379,0.5000,0.5012,-0.0431
+Spread,BOS @ DET,BOS -2.5,-2.5,-110.0,0.4621,0.5000,0.4988,-0.0478
+Total,BOS @ DET,Over 207.5,207.5,-110.0,0.5645,0.5000,0.5017,-0.0421
+Total,BOS @ DET,Under 207.5,207.5,-110.0,0.4355,0.5000,0.4983,-0.0488
+ML,MEM @ POR,POR ML,,-205.0,0.5578,0.6546,0.6490,-0.0344
+ML,MEM @ POR,MEM ML,,171.0,0.4422,0.3454,0.3510,-0.0488
+Spread,MEM @ POR,POR -4.5,-4.5,-115.0,0.4214,0.5116,0.5087,-0.0489
+Spread,MEM @ POR,MEM +4.5,4.5,-105.0,0.5786,0.4884,0.4913,-0.0408
+Total,MEM @ POR,Over 224.5,224.5,-112.0,0.5062,0.5046,0.5047,-0.0447
+Total,MEM @ POR,Under 224.5,224.5,-108.0,0.4938,0.4954,0.4953,-0.0461
+Prop,PHI @ ATL,Tyrese Maxey over 25.5 points,25.5,-104,,,0.4791,-0.0603
+Prop,PHI @ ATL,Tyrese Maxey under 25.5 points,25.5,-123,,,0.5209,-0.0556
+Prop,PHI @ ATL,Joel Embiid over 23.5 points,23.5,-110,,,0.4929,-0.0589
+Prop,PHI @ ATL,Joel Embiid under 23.5 points,23.5,-116,,,0.5071,-0.0558
+Prop,PHI @ ATL,Jalen Johnson over 23.5 points,23.5,-104,,,0.4812,-0.0562
+Prop,PHI @ ATL,Jalen Johnson under 23.5 points,23.5,-123,,,0.5188,-0.0593
+Prop,PHI @ ATL,Nickeil Alexander-Walker over 20.5 points,20.5,-121,,,0.5176,-0.0547
+Prop,PHI @ ATL,Nickeil Alexander-Walker under 20.5 points,20.5,-105,,,0.4824,-0.0581
+Prop,PHI @ ATL,LeBron James over 18.5 points,18.5,-110,,,0.4990,-0.0474
+Prop,PHI @ ATL,LeBron James under 18.5 points,18.5,-116,,,0.5010,-0.0671
+Prop,PHI @ ATL,Onyeka Okongwu over 14.5 points,14.5,-103,,,0.4841,-0.0459
 Prop,PHI @ ATL,Onyeka Okongwu under 14.5 points,14.5,-124,,,0.5159,-0.0681
 Prop,PHI @ ATL,VJ Edgecombe over 13.5 points,13.5,-122,,,0.5151,-0.0627
 Prop,PHI @ ATL,VJ Edgecombe under 13.5 points,13.5,-105,,,0.4849,-0.0533
-Prop,PHI @ ATL,Aaron Wiggins over 11.5 points,11.5,-106,,,0.4850,-0.0575
-Prop,PHI @ ATL,Aaron Wiggins under 11.5 points,11.5,-120,,,0.5150,-0.0558
-Prop,PHI @ ATL,Dyson Daniels over 10.5 points,10.5,-119,,,0.4992,-0.0812
-Prop,PHI @ ATL,Dyson Daniels under 10.5 points,10.5,-107,,,0.5008,-0.0313
+Prop,PHI @ ATL,Aaron Wiggins over 11.5 points,11.5,-106,,,0.4849,-0.0576
+Prop,PHI @ ATL,Aaron Wiggins under 11.5 points,11.5,-120,,,0.5151,-0.0557
+Prop,PHI @ ATL,Dyson Daniels over 10.5 points,10.5,-119,,,0.4992,-0.0813
+Prop,PHI @ ATL,Dyson Daniels under 10.5 points,10.5,-107,,,0.5008,-0.0312
 Prop,PHI @ ATL,Dominick Barlow over 9.5 points,9.5,-119,,,0.4834,-0.1104
 Prop,PHI @ ATL,Dominick Barlow under 9.5 points,9.5,-107,,,0.5166,-0.0006
 Prop,PHI @ ATL,Luguentz Dort over 9.5 points,9.5,100,,,0.5112,0.0225
 Prop,PHI @ ATL,Luguentz Dort under 9.5 points,9.5,-128,,,0.4888,-0.1294
 Prop,PHI @ ATL,Anfernee Simons over 8.5 points,8.5,-126,,,0.5129,-0.0800
-Prop,PHI @ ATL,Anfernee Simons under 8.5 points,8.5,-101,,,0.4871,-0.0307
+Prop,PHI @ ATL,Anfernee Simons under 8.5 points,8.5,-101,,,0.4871,-0.0306
 Prop,PHI @ ATL,Kingston Flemings over 6.5 points,6.5,-128,,,0.5332,-0.0503
 Prop,PHI @ ATL,Kingston Flemings under 6.5 points,6.5,101,,,0.4668,-0.0617
 Prop,PHI @ ATL,Kentavious Caldwell-Pope over 4.5 points,4.5,-119,,,0.5109,-0.0598
-Prop,PHI @ ATL,Kentavious Caldwell-Pope under 4.5 points,4.5,-107,,,0.4891,-0.0538
-Prop,SA @ DAL,Victor Wembanyama over 30.5 points,30.5,-118,,,0.4894,-0.0958
-Prop,SA @ DAL,Victor Wembanyama under 30.5 points,30.5,-108,,,0.5106,-0.0167
-Prop,SA @ DAL,Cooper Flagg over 24.5 points,24.5,-111,,,0.4996,-0.0502
-Prop,SA @ DAL,Cooper Flagg under 24.5 points,24.5,-115,,,0.5004,-0.0646
-Prop,SA @ DAL,Kyrie Irving over 21.5 points,21.5,-124,,,0.5227,-0.0558
-Prop,SA @ DAL,Kyrie Irving under 21.5 points,21.5,-103,,,0.4773,-0.0592
-Prop,SA @ DAL,Stephon Castle over 17.5 points,17.5,-102,,,0.4749,-0.0595
-Prop,SA @ DAL,Stephon Castle under 17.5 points,17.5,-125,,,0.5251,-0.0548
-Prop,SA @ DAL,Dylan Harper over 16.5 points,16.5,-118,,,0.5118,-0.0546
-Prop,SA @ DAL,Dylan Harper under 16.5 points,16.5,-108,,,0.4882,-0.0597
-Prop,SA @ DAL,De'Aaron Fox over 12.5 points,12.5,-110,,,0.5093,-0.0277
-Prop,SA @ DAL,De'Aaron Fox under 12.5 points,12.5,-116,,,0.4907,-0.0863
-Prop,SA @ DAL,P.J. Washington over 11.5 points,11.5,-127,,,0.5328,-0.0477
-Prop,SA @ DAL,P.J. Washington under 11.5 points,11.5,-101,,,0.4672,-0.0702
-Prop,SA @ DAL,Devin Vassell over 10.5 points,10.5,-123,,,0.5121,-0.0715
-Prop,SA @ DAL,Devin Vassell under 10.5 points,10.5,-104,,,0.4879,-0.0431
-Prop,SA @ DAL,Naji Marshall over 10.5 points,10.5,-118,,,0.4907,-0.0935
+Prop,PHI @ ATL,Kentavious Caldwell-Pope under 4.5 points,4.5,-107,,,0.4891,-0.0537
+Prop,SA @ DAL,Victor Wembanyama over 30.5 points,30.5,-118,,,0.4895,-0.0957
+Prop,SA @ DAL,Victor Wembanyama under 30.5 points,30.5,-108,,,0.5105,-0.0168
+Prop,SA @ DAL,Cooper Flagg over 24.5 points,24.5,-111,,,0.4997,-0.0501
+Prop,SA @ DAL,Cooper Flagg under 24.5 points,24.5,-115,,,0.5003,-0.0647
+Prop,SA @ DAL,Kyrie Irving over 21.5 points,21.5,-124,,,0.5227,-0.0557
+Prop,SA @ DAL,Kyrie Irving under 21.5 points,21.5,-103,,,0.4773,-0.0594
+Prop,SA @ DAL,Stephon Castle over 17.5 points,17.5,-102,,,0.4749,-0.0594
+Prop,SA @ DAL,Stephon Castle under 17.5 points,17.5,-125,,,0.5251,-0.0549
+Prop,SA @ DAL,Dylan Harper over 16.5 points,16.5,-118,,,0.5118,-0.0544
+Prop,SA @ DAL,Dylan Harper under 16.5 points,16.5,-108,,,0.4882,-0.0598
+Prop,SA @ DAL,De'Aaron Fox over 12.5 points,12.5,-110,,,0.5093,-0.0276
+Prop,SA @ DAL,De'Aaron Fox under 12.5 points,12.5,-116,,,0.4907,-0.0864
+Prop,SA @ DAL,P.J. Washington over 11.5 points,11.5,-127,,,0.5328,-0.0476
+Prop,SA @ DAL,P.J. Washington under 11.5 points,11.5,-101,,,0.4672,-0.0703
+Prop,SA @ DAL,Devin Vassell over 10.5 points,10.5,-123,,,0.5122,-0.0714
+Prop,SA @ DAL,Devin Vassell under 10.5 points,10.5,-104,,,0.4878,-0.0431
+Prop,SA @ DAL,Naji Marshall over 10.5 points,10.5,-118,,,0.4907,-0.0934
 Prop,SA @ DAL,Naji Marshall under 10.5 points,10.5,-108,,,0.5093,-0.0191
 Prop,SA @ DAL,Julian Champagnie over 9.5 points,9.5,105,,,0.4754,-0.0254
 Prop,SA @ DAL,Julian Champagnie under 9.5 points,9.5,-133,,,0.5246,-0.0810
-Prop,SA @ DAL,Zaccharie Risacher over 8.5 points,8.5,-124,,,0.5045,-0.0887
-Prop,SA @ DAL,Zaccharie Risacher under 8.5 points,8.5,-103,,,0.4955,-0.0234
-Prop,SA @ DAL,Daniel Gafford over 7.5 points,7.5,-129,,,0.4972,-0.1173
-Prop,SA @ DAL,Daniel Gafford under 7.5 points,7.5,101,,,0.5028,0.0106
+Prop,SA @ DAL,Zaccharie Risacher over 8.5 points,8.5,-124,,,0.5045,-0.0886
+Prop,SA @ DAL,Zaccharie Risacher under 8.5 points,8.5,-103,,,0.4955,-0.0235
+Prop,SA @ DAL,Daniel Gafford over 7.5 points,7.5,-129,,,0.4973,-0.1172
+Prop,SA @ DAL,Daniel Gafford under 7.5 points,7.5,101,,,0.5027,0.0105
 Prop,SA @ DAL,Keldon Johnson over 7.5 points,7.5,-116,,,0.4937,-0.0807
-Prop,SA @ DAL,Keldon Johnson under 7.5 points,7.5,-110,,,0.5063,-0.0334
-Prop,SA @ DAL,Max Christie over 6.5 points,6.5,-105,,,0.4901,-0.0431
-Prop,SA @ DAL,Max Christie under 6.5 points,6.5,-121,,,0.5099,-0.0688
-Prop,SA @ DAL,Morez Johnson Jr. over 5.5 points,5.5,-103,,,0.4769,-0.0602
-Prop,SA @ DAL,Morez Johnson Jr. under 5.5 points,5.5,-124,,,0.5231,-0.0550
+Prop,SA @ DAL,Keldon Johnson under 7.5 points,7.5,-110,,,0.5063,-0.0335
+Prop,SA @ DAL,Max Christie over 6.5 points,6.5,-105,,,0.4902,-0.0430
+Prop,SA @ DAL,Max Christie under 6.5 points,6.5,-121,,,0.5098,-0.0688
+Prop,SA @ DAL,Morez Johnson Jr. over 5.5 points,5.5,-103,,,0.4769,-0.0601
+Prop,SA @ DAL,Morez Johnson Jr. under 5.5 points,5.5,-124,,,0.5231,-0.0551

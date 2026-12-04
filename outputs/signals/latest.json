@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:09:38+00:00",
+  "generated_at": "2026-12-04T10:48:03+00:00",
   "data_source": "Yahoo Finance / Stooq daily bars",
   "demo": false,
   "benchmark": "SPY",
@@ -99,8 +99,8 @@
     {
       "symbol": "SPY",
       "as_of": "2026-12-03",
-      "price": 739.27,
-      "change_pct": 0.06,
+      "price": 739.18,
+      "change_pct": 0.04,
       "score": 5,
       "signal": "BUY ZONE",
       "reasons": [
@@ -114,7 +114,7 @@
       "sma200": 732.18,
       "pct_from_52w_high": -5.1,
       "pct_above_52w_low": 17.6,
-      "suggested_stop": 712.98,
+      "suggested_stop": 712.89,
       "score_history": [
         4,
         5,
@@ -179,10 +179,10 @@
       ],
       "backtest": {
         "rule": "score >= 5, judged 20 trading days later",
-        "signal_days": 129,
-        "avg_fwd_return_pct_when_signal": 0.58,
+        "signal_days": 237,
+        "avg_fwd_return_pct_when_signal": 0.82,
         "avg_fwd_return_pct_any_day": 1.52,
-        "win_rate_pct_when_signal": 65.1
+        "win_rate_pct_when_signal": 67.9
       },
       "source": "yahoo"
     },

@@ -5,7 +5,7 @@ _Educational signals from simple technical rules, not financial advice. Past beh
 | Symbol | Price | Day | Signal | Score | RSI | Stop | Past BUY-ZONE hit rate |
 |---|---|---|---|---|---|---|---|
 | AMZN | 258.78 | -1.41% | **BUY ZONE** | 6 | 51.0 | 239.08 | 56.3% of 295 |
-| SPY | 739.27 | +0.06% | **BUY ZONE** | 5 | 49.7 | 712.98 | 65.1% of 129 |
+| SPY | 739.18 | +0.04% | **BUY ZONE** | 5 | 49.7 | 712.89 | 67.9% of 237 |
 | AAPL | 346.85 | -1.17% | **BUY ZONE** | 5 | 47.9 | 331.68 | 66.7% of 243 |
 | TSLA | 424.76 | +0.04% | **BUY ZONE** | 5 | 62.7 | 388.58 | 51.0% of 100 |
 | META | 627.51 | -2.91% | **WATCH / ACCUMULATE** | 4 | 49.2 | 579.38 | 64.0% of 225 |

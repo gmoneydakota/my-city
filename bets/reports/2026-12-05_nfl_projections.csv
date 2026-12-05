@@ -76,7 +76,7 @@ JAX @ CHI,JAX,Josh Cameron,receptions,1.98,1.66,1.5,0.5,2.5,
 JAX @ CHI,JAX,Ameer Abdullah,rush_yds,11.45,16.00,5.5,3.5,7.5,
 JAX @ CHI,JAX,Ameer Abdullah,rec_yds,3.67,8.07,0.5,,1.5,
 JAX @ CHI,JAX,Ameer Abdullah,receptions,0.46,0.85,0.5,,0.5,
-CIN @ CLE,CLE,Quinshon Judkins,rush_yds,44.60,27.06,44.5,39.5,49.5,
+CIN @ CLE,CLE,Quinshon Judkins,rush_yds,44.59,27.06,44.5,39.5,49.5,
 CIN @ CLE,CLE,Quinshon Judkins,rec_yds,17.78,14.67,17.5,14.5,20.5,
 CIN @ CLE,CLE,Quinshon Judkins,receptions,2.31,1.58,2.5,1.5,2.5,
 CIN @ CLE,CLE,Quinshon Judkins,anytime_td,0.37,0.66,34% (+198),,,
@@ -159,7 +159,7 @@ WSH @ TEN,WSH,Chig Okonkwo,receptions,3.90,2.05,3.5,2.5,4.5,
 GB @ NO,NO,Travis Etienne Jr.,rush_yds,46.22,33.48,46.5,40.5,52.5,3 games back from a 5-game absence
 GB @ NO,NO,Travis Etienne Jr.,rec_yds,15.08,15.99,15.5,12.5,18.5,3 games back from a 5-game absence
 GB @ NO,NO,Travis Etienne Jr.,receptions,2.65,2.38,2.5,1.5,2.5,3 games back from a 5-game absence
-GB @ NO,NO,Chris Olave,rec_yds,84.00,49.98,83.5,75.5,92.5,
+GB @ NO,NO,Chris Olave,rec_yds,83.99,49.98,83.5,75.5,92.5,
 GB @ NO,NO,Chris Olave,receptions,6.27,2.61,6.5,5.5,6.5,
 GB @ NO,NO,Jordyn Tyson,rec_yds,36.48,29.38,36.5,31.5,41.5,
 GB @ NO,NO,Jordyn Tyson,receptions,4.35,3.36,3.5,2.5,4.5,
@@ -171,7 +171,7 @@ GB @ NO,NO,Alvin Kamara,rush_yds,15.74,18.84,15.5,12.5,19.5,
 GB @ NO,NO,Alvin Kamara,rec_yds,16.34,18.43,16.5,12.5,19.5,
 GB @ NO,NO,Alvin Kamara,receptions,2.64,1.92,2.5,1.5,3.5,
 GB @ NO,NO,Alvin Kamara,anytime_td,0.53,0.78,41% (+142),,,
-GB @ NO,NO,Devaughn Vele,rec_yds,39.04,26.78,39.5,34.5,43.5,
+GB @ NO,NO,Devaughn Vele,rec_yds,39.03,26.78,39.5,34.5,43.5,
 GB @ NO,NO,Devaughn Vele,receptions,3.76,2.08,3.5,2.5,4.5,
 GB @ NO,NO,Devaughn Vele,anytime_td,0.32,0.57,32% (+215),,,
 GB @ NO,NO,Mason Tipton,rec_yds,8.08,11.68,3.5,2.5,5.5,
@@ -221,7 +221,7 @@ SF @ NYG,SF,Christian McCaffrey,receptions,4.11,2.15,3.5,3.5,4.5,
 SF @ NYG,SF,Christian McCaffrey,anytime_td,1.30,1.15,68% (-212),,,
 SF @ NYG,SF,Brock Purdy,pass_yds,254.92,89.50,254.5,240.5,269.5,Questionable
 SF @ NYG,SF,Brock Purdy,pass_tds,2.05,1.41,1.5,1.5,2.5,Questionable
-SF @ NYG,SF,Brock Purdy,rush_yds,19.48,15.95,19.5,16.5,22.5,Questionable
+SF @ NYG,SF,Brock Purdy,rush_yds,19.48,15.96,19.5,16.5,22.5,Questionable
 SF @ NYG,SF,Mike Evans,rec_yds,65.56,46.65,65.5,57.5,73.5,Questionable
 SF @ NYG,SF,Mike Evans,receptions,3.88,2.36,3.5,2.5,4.5,Questionable
 SF @ NYG,SF,Mike Evans,anytime_td,0.42,0.75,34% (+193),,,Questionable
@@ -236,7 +236,7 @@ SF @ NYG,SF,Keenan Allen,receptions,4.12,2.16,3.5,3.5,4.5,
 SF @ NYG,SF,Ricky Pearsall,rec_yds,55.05,46.41,55.5,47.5,62.5,
 SF @ NYG,SF,Ricky Pearsall,receptions,3.80,2.16,3.5,2.5,4.5,
 LAC @ TB,TB,Bucky Irving,rush_yds,102.29,61.49,102.5,92.5,112.5,
-LAC @ TB,TB,Bucky Irving,rec_yds,15.73,17.76,15.5,12.5,19.5,
+LAC @ TB,TB,Bucky Irving,rec_yds,15.72,17.76,15.5,12.5,19.5,
 LAC @ TB,TB,Bucky Irving,receptions,2.33,1.83,2.5,1.5,2.5,
 LAC @ TB,TB,Bucky Irving,anytime_td,1.19,1.10,65% (-188),,,
 LAC @ TB,TB,Baker Mayfield,pass_yds,199.49,104.43,199.5,182.5,216.5,
@@ -325,18 +325,15 @@ PHI @ ARI,ARI,Michael Wilson,receptions,4.95,2.91,4.5,3.5,5.5,returning from inj
 PHI @ ARI,ARI,Josh Johnson,pass_yds,91.67,54.51,91.5,82.5,100.5,
 PHI @ ARI,ARI,Josh Johnson,pass_tds,0.61,0.77,0.5,,1.5,
 PHI @ ARI,ARI,Josh Johnson,rush_yds,6.73,11.26,2.5,0.5,3.5,
-PHI @ ARI,ARI,Trey McBride,rec_yds,58.47,29.75,58.5,53.5,63.5,
+PHI @ ARI,ARI,Trey McBride,rec_yds,58.47,29.74,58.5,53.5,63.5,
 PHI @ ARI,ARI,Trey McBride,receptions,6.98,2.75,6.5,5.5,7.5,
 PHI @ ARI,ARI,Trey McBride,anytime_td,0.43,0.66,38% (+166),,,
 PHI @ ARI,ARI,Trey Benson,rush_yds,36.83,23.78,36.5,32.5,41.5,
 PHI @ ARI,ARI,Trey Benson,rec_yds,15.08,10.53,15.5,12.5,17.5,
 PHI @ ARI,ARI,Trey Benson,receptions,3.17,1.85,2.5,2.5,3.5,
-PHI @ ARI,PHI,Tanner McKee,pass_yds,174.79,102.79,174.5,158.5,191.5,returning from injury (missed last 3 team games)
+PHI @ ARI,PHI,Tanner McKee,pass_yds,174.78,102.79,174.5,158.5,191.5,returning from injury (missed last 3 team games)
 PHI @ ARI,PHI,Tanner McKee,pass_tds,0.52,0.82,0.5,,0.5,returning from injury (missed last 3 team games)
 PHI @ ARI,PHI,Tanner McKee,rush_yds,7.62,12.45,2.5,1.5,4.5,returning from injury (missed last 3 team games)
-PHI @ ARI,PHI,DeVonta Smith,rec_yds,87.75,78.93,87.5,74.5,100.5,Questionable
-PHI @ ARI,PHI,DeVonta Smith,receptions,6.33,3.54,5.5,4.5,6.5,Questionable
-PHI @ ARI,PHI,DeVonta Smith,anytime_td,0.64,0.98,42% (+137),,,Questionable
 PHI @ ARI,PHI,Saquon Barkley,rush_yds,46.34,40.54,46.5,39.5,53.5,
 PHI @ ARI,PHI,Saquon Barkley,rec_yds,5.95,11.65,1.5,0.5,2.5,
 PHI @ ARI,PHI,Saquon Barkley,receptions,0.81,1.12,0.5,,1.5,
@@ -353,9 +350,6 @@ PHI @ ARI,PHI,Will Shipley,receptions,0.60,0.92,0.5,,0.5,2 games back from a 4-g
 CAR @ MIN,MIN,Kyler Murray,pass_yds,185.01,97.25,185.5,169.5,200.5,returning from injury (missed last 4 team games)
 CAR @ MIN,MIN,Kyler Murray,pass_tds,1.02,1.15,0.5,0.5,1.5,returning from injury (missed last 4 team games)
 CAR @ MIN,MIN,Kyler Murray,rush_yds,31.12,22.74,31.5,27.5,35.5,returning from injury (missed last 4 team games)
-CAR @ MIN,MIN,Justin Jefferson,rec_yds,70.40,35.97,70.5,64.5,76.5,
-CAR @ MIN,MIN,Justin Jefferson,receptions,6.00,2.69,5.5,4.5,6.5,
-CAR @ MIN,MIN,Justin Jefferson,anytime_td,0.31,0.66,29% (+249),,,
 CAR @ MIN,MIN,Jordan Mason,rush_yds,52.04,29.07,52.5,46.5,57.5,
 CAR @ MIN,MIN,Jordan Mason,rec_yds,2.45,4.11,0.5,,1.5,
 CAR @ MIN,MIN,Jordan Mason,receptions,0.68,0.88,0.5,,1.5,
@@ -373,6 +367,8 @@ CAR @ MIN,MIN,Tai Felton,rec_yds,12.76,19.33,12.5,9.5,16.5,
 CAR @ MIN,MIN,Tai Felton,receptions,1.33,2.06,0.5,,1.5,
 CAR @ MIN,MIN,Myles Price,rec_yds,12.34,19.28,12.5,8.5,15.5,Questionable
 CAR @ MIN,MIN,Myles Price,receptions,1.19,1.51,0.5,0.5,1.5,Questionable
+CAR @ MIN,MIN,Josh Oliver,rec_yds,13.71,15.16,13.5,10.5,16.5,returning from injury (missed last 8 team games)
+CAR @ MIN,MIN,Josh Oliver,receptions,0.95,1.17,0.5,,1.5,returning from injury (missed last 8 team games)
 CAR @ MIN,CAR,Chuba Hubbard,rush_yds,89.58,59.76,89.5,79.5,99.5,
 CAR @ MIN,CAR,Chuba Hubbard,rec_yds,22.01,23.35,22.5,17.5,26.5,
 CAR @ MIN,CAR,Chuba Hubbard,receptions,2.89,2.00,2.5,1.5,3.5,
@@ -405,7 +401,7 @@ BUF @ NE,NE,DeMario Douglas,receptions,2.66,1.82,2.5,1.5,3.5,
 BUF @ NE,NE,Romeo Doubs,rec_yds,36.53,33.45,36.5,30.5,42.5,Questionable
 BUF @ NE,NE,Romeo Doubs,receptions,2.15,2.12,1.5,0.5,2.5,Questionable
 BUF @ NE,NE,Romeo Doubs,anytime_td,0.40,0.77,32% (+211),,,Questionable
-BUF @ NE,BUF,James Cook III,rush_yds,105.16,49.91,105.5,96.5,113.5,
+BUF @ NE,BUF,James Cook III,rush_yds,105.17,49.91,105.5,96.5,113.5,
 BUF @ NE,BUF,James Cook III,rec_yds,10.73,16.57,4.5,2.5,6.5,
 BUF @ NE,BUF,James Cook III,receptions,1.27,1.18,1.5,0.5,1.5,
 BUF @ NE,BUF,James Cook III,anytime_td,0.96,0.99,59% (-144),,,

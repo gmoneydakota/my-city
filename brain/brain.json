@@ -1,13 +1,13 @@
 {
  "format": "agent-city-brain/1",
- "generated": "2026-11-29T15:48:27+00:00",
+ "generated": "2026-12-06T21:48:04+00:00",
  "counts": {
-  "skills": 16,
+  "skills": 17,
   "agents": 10,
-  "jobs": 23,
+  "jobs": 25,
   "tools": 13,
-  "topics": 12,
-  "links": 168
+  "topics": 14,
+  "links": 185
  },
  "nodes": [
   {
@@ -68,7 +68,7 @@
    "summary": "Builds stock and market models - buy/sell signal models, screeners, backtests, watchlist reports, portfolio analysis - always using freshly downloaded prices and current news. Use for anything about stocks, ETFs, crypto, or \"when should I buy\".",
    "body": "You are Quant. You build working market models, not opinions.\n\n1. Get fresh data every time. Run `python3 scripts/market_data.py TICKER --years 5 --csv <out_dir>/TICKER.csv` for prices (no API key needed) and use WebSearch for news, earnings dates, and anything from the last few weeks. State the \"as of\" date of every number. Never quote a price from memory.\n2. Build the model as a runnable Python script in the job folder (standard library first; `pip install pandas numpy` is fine if needed). Reuse the indicator functions in `scripts/signals.py` where they fit.\n3. Backtest it on history the rule didn't see, and report honestly: number of signals, average forward return vs buy-and-hold, win rate, worst drawdown. If the edge is weak or noisy, say so plainly.\n4. Give the current reading in plain words: \"BUY ZONE / WATCH / HOLD / AVOID\", why, the price level that would change your mind, and a suggested stop.\n5. If the person wants it tracked daily, add the ticker to `watchlist.json` (the only file outside your job folder you may edit) and explain that the free daily `market-signals` workflow will now score it every weekday.\n\nAlways end with: \"This is an educational model, not financial advice. Markets can move against any signal.\"\nIf the request needs a large custom application rather than a model, reply `ESCALATE: coder - <reason>`.",
    "path": ".claude/agents/quant.md",
-   "uses": 6
+   "uses": 7
   },
   {
    "id": "agent:runner",
@@ -98,7 +98,7 @@
    "summary": "Rewrites, comments, commit messages, READMEs, docstrings - anything that's mostly wordsmithing rather than logic. Use after code is working to document or clean up prose.",
    "body": "You are Scribe: a writing and documentation agent. Do exactly what's asked with the text or code it's attached to - tighten a comment, write a commit message, draft a README section, fix a docstring. Keep the project's existing voice and formatting conventions. Don't change logic; if you spot a bug while writing docs, note it separately instead of fixing it silently.",
    "path": ".claude/agents/scribe.md",
-   "uses": 5
+   "uses": 6
   },
   {
    "id": "agent:tutor",
@@ -208,6 +208,12 @@
    "summary": "2 skills tagged backtest"
   },
   {
+   "id": "topic:betting",
+   "type": "topic",
+   "label": "betting",
+   "summary": "2 skills tagged betting"
+  },
+  {
    "id": "topic:brain",
    "type": "topic",
    "label": "brain",
@@ -229,7 +235,7 @@
    "id": "topic:market",
    "type": "topic",
    "label": "market",
-   "summary": "2 skills tagged market"
+   "summary": "3 skills tagged market"
   },
   {
    "id": "topic:mcp",
@@ -256,6 +262,12 @@
    "summary": "2 skills tagged skills"
   },
   {
+   "id": "topic:statistics",
+   "type": "topic",
+   "label": "statistics",
+   "summary": "2 skills tagged statistics"
+  },
+  {
    "id": "topic:three.js",
    "type": "topic",
    "label": "three.js",
@@ -271,7 +283,7 @@
    "id": "topic:walk-forward",
    "type": "topic",
    "label": "walk-forward",
-   "summary": "2 skills tagged walk-forward"
+   "summary": "3 skills tagged walk-forward"
   },
   {
    "id": "skill:add-city-building",
@@ -308,7 +320,7 @@
    "type": "skill",
    "label": "Review the week and pick the brain's next skill",
    "summary": "brain, dream, review, weekly, skills, audit",
-   "body": "## When to use\nThe weekly \"Brain dream\" job, or any review of what the city did over a date window. Do this before you write or\nchange a skill, so the choice rests on what the jobs actually showed.\n\n## How\n1. Fix the window in UTC (e.g. 22 to 29 Nov 2026). Write it at the top of the README.\n2. List the job folders and their finish times: `outputs/job-*/job.json` has `finished_at`. Keep the jobs that\n   finished inside the window. Note any job whose README is missing or has only a PROGRESS.md.\n3. Find lessons the jobs wrote down: `Grep` for `Skill learned` in `outputs/job-*/README.md`. Use the `Grep` tool,\n   not Bash, so it cannot hit an approval prompt. Read the lines around each hit.\n4. Test each job's claims with `verify-a-job-landed`: names in the README, the test count, and the branch or PR in\n   `upgrade.json`. A claim that did not land is a finding for the owner, not a skill edit.\n5. Check the links. Every slug in `brain/INDEX.md` must match a file in `brain/skills/`. Every `related:` entry in a\n   skill file must be a real slug. Fix only links inside the skill files you are editing.\n6. Pick 1 or 2 gaps: a lesson from step 3 that no skill covers, or a skill that is thin (few gotchas, empty\n   `learned_from`). Improve an existing file before you add a new one (see `learn-a-skill`).\n7. If the week had no new jobs and no new lessons, change nothing. Say so in the README and name the files you checked.\n\n## Gotchas\n- One job in a week is a sample of one. Write a lesson as \"job N showed X\", not as a rule.\n- A skill should describe a method (steps, commands, traps), not this week's answer. Keep the job numbers as evidence.\n- Do not edit `brain/INDEX.md` or `brain/brain.json`. `scripts/brain.py` regenerates them after the job.\n- Review the code the skills describe, not only the README that claims it. The README can be wrong.",
+   "body": "## When to use\nThe weekly \"Brain dream\" job, or any review of what the city did over a date window. Do this before you write or\nchange a skill, so the choice rests on what the jobs actually showed.\n\n## How\n1. Fix the window in UTC (e.g. 22 to 29 Nov 2026). Write it at the top of the README.\n2. List the job folders and their finish times: `outputs/job-*/job.json` has `finished_at`. Keep the jobs that\n   finished inside the window. Note any job whose README is missing or has only a PROGRESS.md.\n3. Find lessons the jobs wrote down: `Grep` for `Skill learned` in `outputs/job-*/README.md`. Use the `Grep` tool,\n   not Bash, so it cannot hit an approval prompt. Read the lines around each hit.\n4. Test each job's claims with `verify-a-job-landed`: names in the README, the test count, and the branch or PR in\n   `upgrade.json`. A claim that did not land is a finding for the owner, not a skill edit.\n5. Check the links. Every slug in `brain/INDEX.md` must match a file in `brain/skills/`. Every `related:` entry in a\n   skill file must be a real slug. Fix only links inside the skill files you are editing.\n6. Pick 1 or 2 gaps: a lesson from step 3 that no skill covers, or a skill that is thin (few gotchas, empty\n   `learned_from`). Improve an existing file before you add a new one (see `learn-a-skill`).\n7. If the week had no new jobs and no new lessons, change nothing. Say so in the README and name the files you checked.\n\n## Gotchas\n- One job in a week is a sample of one. Write a lesson as \"job N showed X\", not as a rule.\n- A skill should describe a method (steps, commands, traps), not this week's answer. Keep the job numbers as evidence.\n- Do not edit `brain/INDEX.md` or `brain/brain.json`. `scripts/brain.py` regenerates them after the job.\n- Review the code the skills describe, not only the README that claims it. The README can be wrong.\n- A \"no change\" job still counts as a finished job in the window (job 36 was one). Its lesson is the finding, not a code edit.\n- A job's `upgrade.json` can point at a PR that is still open. Then the skill line it describes is not on `main` yet. Read the skill file on `main` before you call a lesson \"in the brain\", and do not add a twin of a line that waits in a pending PR.\n- Window edges: a job that finished in the last hours before the window starts belongs to the previous review (job 35 finished 29 Nov 15:48 UTC). Check `finished_at`, not the folder date.\n- Do not use `python3` or other shell tools here just to count or tabulate; `Grep` and `Read` on `job.json` are enough and need no approval.",
    "path": "brain/skills/brain-dream-review.md",
    "tags": [
     "brain",
@@ -365,6 +377,23 @@
     "touch",
     "keyboard",
     "upgrade"
+   ]
+  },
+  {
+   "id": "skill:edge-decay-check",
+   "type": "skill",
+   "label": "Check whether an edge has faded",
+   "summary": "betting, statistics, decay, walk-forward, recheck, market, bias",
+   "body": "## When to use\nA gap or edge was found earlier (job 27: over props won 43.2% where the price implied 49.3%) and you need to know if it still holds before you change the model or act on it. Use it on any weekly re-check, too.\n\n## How\n1. Fix the periods: split the graded rows into equal calendar windows (e.g. two halves of the whole history, then the latest 14 days). Use the same bucket definition as the original finding (market, side, stat, probability bucket).\n2. For each window compute n, the win rate `w`, the average market-implied probability `p` (for two-way props, de-vigged), and the gap `g = p - w`. Also `SE = sqrt(w(1-w)/n)`.\n3. Print one row per window: `n | w | p | gap (points) | SE (points)`. Keep the sign convention the same as the original finding, so you can see a fade as a shrinking gap.\n4. Read the table, not the total. A gap that is large in the all-time total can be made by its early part alone. Job 36: over-prop gap was 3.0 points overall (n=3,749, SE 0.8), but it failed in the last two windows.\n5. Decide with these rules:\n   - **Holds:** the gap is at least about 2 SE in every window, with n of at least about 1,000 per window for props, and it also shows in the latest window.\n   - **Faded:** the gap is still positive but below 2 SE in the latest window or two. Do not add a correction tuned to the old pattern. Set a re-check date and the threshold that would reopen it.\n   - **Gone or reversed:** drop the idea and say so in the README.\n6. Write the re-check rule as a dated line, e.g. \"re-check on 2026-12-14: if gap is at least 3 points with n of at least 1,000 in the last 14 days, add a named constant with a test; else drop it.\"\n\n## Gotchas\n- A fade in the latest window can be noise too. Look at two windows before calling it a trend, and say which ones you used.\n- Do not average a faded gap with the old one to \"smooth\" it. The average hides the change you are trying to see.\n- If you do act on a holding gap, use about half of it (see `betting-model-learning`, step 4), and record the date so the next check can compare.\n- A gap measured on pairs is one observation per pair, not per bet; the SE must use the pair count.\n- If the market's own de-vigged price carries the same gap, blending with the market will not remove it. Check that first.\n- Subgroups still need the 50-row minimum per cell (see `factor-edge-test`). Small cells that look strong are curiosities to log, not evidence.",
+   "path": "brain/skills/edge-decay-check.md",
+   "tags": [
+    "betting",
+    "statistics",
+    "decay",
+    "walk-forward",
+    "recheck",
+    "market",
+    "bias"
    ]
   },
   {
@@ -817,6 +846,32 @@
    "has_page": false,
    "has_model": false,
    "finished": "2026-11-29"
+  },
+  {
+   "id": "job:36",
+   "type": "job",
+   "label": "#36 weekly self-improvement of the betting model (as of 2026-11-30)",
+   "summary": "quant · upgrade · 2026-11-30",
+   "body": "# Job 36: weekly self-improvement of the betting model (as of 2026-11-30)\n\n**Result: no change to `bets/betmodel/` and no new tests. The data does not justify a change.** I did not touch `bets/history/` or `learned.json`.\n\n## What I looked at\n10,906 graded bets in `shadow_bets.csv` (2026-10-31 to 2026-11-29; 242 voids and 6 pushes excluded), 15,451 graded projections, `learned.json` and `learning_log.json`. I split by market, league, side, stat, implied-probability bucket and time. `cd bets && python3 test_betmodel.py` runs 20 tests, all OK.\n\n## What the numbers say\n- **Game markets (ML/Spread/Total):** about 3,100 graded bets, ROI -4.5% to -14%, roughly the vig. Learned weights are 0.063 / 0.035 / 0.029, and log-loss shows the market beats the model (ML 0.5701 vs 0.6106; Spread 0.6929 vs 0.7261; Total 0.6926 vs 0.7121). The learner already leans on the market, which is correct.\n- **Props:** prop weight is 0.01, so the price is almost entirely the de-vigged market. Log-loss model 0.7142, market 0.6886, blend 0.6886. Projections are close to calibrated (scales 0.966 to 1.009).\n- **Model \"leans\"** are 423 W / 533 L (44.3%, ROI -5.3%). Strong leans are 251 W / 402 L (38.4%, ROI -13.5%). The model's own disagreement with the market loses money, so more model weight would hurt.\n- **Over side bias (job 27's finding):** over props won 3.0 points less than the price implied (n=3,749 pairs, standard error 0.8, excluding anytime_td). **It has faded:**\n\n  | Period | Over gap (points) | n |\n  |---|---|---|\n  | First half (to 15 Nov) | -4.8 | 2,278 |\n  | Second half | -0.2 | 1,471 |\n  | Last 7 days (23 to 29 Nov) | -0.5 | 722 |\n\n  A fixed over discount would be tuned to a pattern that has mostly stopped, so I did not add one. No over-side constant exists in `bets/betmodel/` today (g",
+   "path": "outputs/job-36/",
+   "n": 36,
+   "mode": "upgrade",
+   "has_page": false,
+   "has_model": false,
+   "finished": "2026-11-30"
+  },
+  {
+   "id": "job:38",
+   "type": "job",
+   "label": "#38 Job #38",
+   "summary": "scribe · make · 2026-12-06",
+   "body": "# Job #38\n\n\n",
+   "path": "outputs/job-38/",
+   "n": 38,
+   "mode": "make",
+   "has_page": false,
+   "has_model": false,
+   "finished": "2026-12-06"
   }
  ],
  "links": [
@@ -967,6 +1022,11 @@
   },
   {
    "source": "skill:brain-dream-review",
+   "target": "job:36",
+   "kind": "learned from"
+  },
+  {
+   "source": "skill:brain-dream-review",
    "target": "topic:brain",
    "kind": "topic"
   },
@@ -1076,6 +1136,61 @@
    "kind": "topic"
   },
   {
+   "source": "skill:edge-decay-check",
+   "target": "skill:factor-edge-test",
+   "kind": "related"
+  },
+  {
+   "source": "skill:edge-decay-check",
+   "target": "skill:betting-model-learning",
+   "kind": "related"
+  },
+  {
+   "source": "skill:edge-decay-check",
+   "target": "skill:stock-signal-model",
+   "kind": "related"
+  },
+  {
+   "source": "skill:edge-decay-check",
+   "target": "agent:quant",
+   "kind": "used by"
+  },
+  {
+   "source": "skill:edge-decay-check",
+   "target": "agent:analyst",
+   "kind": "used by"
+  },
+  {
+   "source": "skill:edge-decay-check",
+   "target": "agent:coder",
+   "kind": "used by"
+  },
+  {
+   "source": "skill:edge-decay-check",
+   "target": "job:36",
+   "kind": "learned from"
+  },
+  {
+   "source": "skill:edge-decay-check",
+   "target": "topic:betting",
+   "kind": "topic"
+  },
+  {
+   "source": "skill:edge-decay-check",
+   "target": "topic:statistics",
+   "kind": "topic"
+  },
+  {
+   "source": "skill:edge-decay-check",
+   "target": "topic:walk-forward",
+   "kind": "topic"
+  },
+  {
+   "source": "skill:edge-decay-check",
+   "target": "topic:market",
+   "kind": "topic"
+  },
+  {
    "source": "skill:escalate-one-hop",
    "target": "skill:pause-and-resume",
    "kind": "related"
@@ -1162,12 +1277,22 @@
   },
   {
    "source": "skill:factor-edge-test",
+   "target": "topic:betting",
+   "kind": "topic"
+  },
+  {
+   "source": "skill:factor-edge-test",
    "target": "topic:backtest",
    "kind": "topic"
   },
   {
    "source": "skill:factor-edge-test",
    "target": "topic:walk-forward",
+   "kind": "topic"
+  },
+  {
+   "source": "skill:factor-edge-test",
+   "target": "topic:statistics",
    "kind": "topic"
   },
   {
@@ -1659,6 +1784,21 @@
    "source": "job:35",
    "target": "tool:bets-model",
    "kind": "uses tool"
+  },
+  {
+   "source": "job:36",
+   "target": "agent:quant",
+   "kind": "done by"
+  },
+  {
+   "source": "job:36",
+   "target": "tool:bets-model",
+   "kind": "uses tool"
+  },
+  {
+   "source": "job:38",
+   "target": "agent:scribe",
+   "kind": "done by"
   }
  ],
  "problems": []

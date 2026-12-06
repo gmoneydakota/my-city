@@ -10,6 +10,7 @@ you start. If you work out something reusable that isn't here, add a skill (see 
 - budget-template: Make a budget or planning template [budget, money, template, spreadsheet, csv] (agents: planner, runner, scribe)
 - cad-model: Make a working 3D model for CAD Studio [cad, 3d, model.json, mechanism, stl] (agents: cad)
 - city-camera-controls: Change how you move around the city (camera controls) [city, three.js, camera, orbitcontrols, mobile, touch, keyboard, upgrade] (agents: coder)
+- edge-decay-check: Check whether an edge has faded [betting, statistics, decay, walk-forward, recheck, market, bias] (agents: analyst, coder, quant)
 - escalate-one-hop: Pick the cheapest agent, escalate once [routing, cost, escalate, tiers] (agents: analyst, cad, coder, forge, planner, quant, runner, scout, scribe, tutor)
 - factor-edge-test: Test whether a factor beats the market line [betting, backtest, walk-forward, break-even, statistics, market, factors] (agents: analyst, coder, quant)
 - learn-a-skill: Teach the brain a new skill [brain, memory, learning, skills, meta] (agents: analyst, cad, coder, forge, planner, quant, runner, scout, scribe, tutor)
@@ -37,8 +38,6 @@ you start. If you work out something reusable that isn't here, add a skill (see 
 - watchlist.json: Tickers the free daily market scan follows
 
 ## Recent jobs (outputs/job-N/)
-- #16 Brain dream (week of 26 Oct to 1 Nov 2026) (scribe · make · 2026-11-01)
-- #18 The pan lives in the city's index.html, and this is a make-mode job (I may only write in o… (coder · make · 2026-11-01)
 - #19 easy mouse movement in the city (coder · upgrade · 2026-11-01)
 - #21 Lucky Tower factor study (weather, defenses, rest, more) (quant · make · 2026-11-01)
 - #22 weekly betting-model self-improvement (2026-11-02) (quant · upgrade · 2026-11-02)
@@ -49,3 +48,5 @@ you start. If you work out something reusable that isn't here, add a skill (see 
 - #32 Brain dream (week of 15 to 22 Nov 2026) (scribe · make · 2026-11-22)
 - #33 weekly betting-model self-improvement (data as of 2026-11-23, graded 2026-10-31..11-22) (quant · upgrade · 2026-11-23)
 - #35 Brain dream (week of 22 to 29 Nov 2026) (scribe · make · 2026-11-29)
+- #36 weekly self-improvement of the betting model (as of 2026-11-30) (quant · upgrade · 2026-11-30)
+- #38 Job #38 (scribe · make · 2026-12-06)

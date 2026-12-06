@@ -1,73 +1,73 @@
 {
-  "updated": "2026-12-06T02:12:21+00:00",
+  "updated": "2026-12-06T05:54:40+00:00",
   "game_weights": {
-    "ML": 0.058,
+    "ML": 0.057,
     "Spread": 0.031,
     "Total": 0.026
   },
   "fit_stats": {
     "ML": {
-      "n": 632,
+      "n": 634,
       "raw_best": 0.0,
       "logloss_model": 0.6171,
-      "logloss_market": 0.5835,
-      "logloss_blend": 0.5843
+      "logloss_market": 0.583,
+      "logloss_blend": 0.5838
     },
     "Spread": {
-      "n": 1282,
+      "n": 1290,
       "raw_best": 0.0,
-      "logloss_model": 0.7233,
-      "logloss_market": 0.6927,
-      "logloss_blend": 0.693
+      "logloss_model": 0.7239,
+      "logloss_market": 0.6926,
+      "logloss_blend": 0.6929
     },
     "Total": {
-      "n": 1560,
+      "n": 1568,
       "raw_best": 0.0,
-      "logloss_model": 0.7164,
+      "logloss_model": 0.7155,
       "logloss_market": 0.6926,
       "logloss_blend": 0.6927
     },
     "Prop": {
-      "n": 8570,
+      "n": 8632,
       "raw_best": 0.0,
-      "logloss_model": 0.7145,
+      "logloss_model": 0.7142,
       "logloss_market": 0.6895,
       "logloss_blend": 0.6895
     }
   },
   "calibration": {
     "nba:assists": {
-      "scale": 0.9853,
-      "sd_scale": 1.0025,
-      "n": 3162,
+      "scale": 0.9857,
+      "sd_scale": 1.0022,
+      "n": 3178,
       "avg_proj": 3.3,
       "avg_actual": 3.25
     },
     "nba:points": {
-      "scale": 0.9765,
-      "sd_scale": 1.0502,
-      "n": 3163,
-      "avg_proj": 13.95,
-      "avg_actual": 13.61
+      "scale": 0.9768,
+      "sd_scale": 1.0503,
+      "n": 3179,
+      "avg_proj": 13.93,
+      "avg_actual": 13.6
     },
     "nba:pra": {
-      "scale": 0.9775,
-      "sd_scale": 1.028,
-      "n": 3163,
-      "avg_proj": 22.26,
-      "avg_actual": 21.75
+      "scale": 0.9777,
+      "sd_scale": 1.029,
+      "n": 3179,
+      "avg_proj": 22.25,
+      "avg_actual": 21.74
     },
     "nba:rebounds": {
-      "scale": 0.9752,
-      "sd_scale": 1.0127,
-      "n": 3163,
-      "avg_proj": 5.02,
-      "avg_actual": 4.89
+      "scale": 0.9749,
+      "sd_scale": 1.0137,
+      "n": 3179,
+      "avg_proj": 5.01,
+      "avg_actual": 4.88
     },
     "nba:threes": {
-      "scale": 0.9731,
-      "sd_scale": 1.0032,
-      "n": 2873,
+      "scale": 0.9724,
+      "sd_scale": 1.0029,
+      "n": 2886,
       "avg_proj": 1.78,
       "avg_actual": 1.73
     },
@@ -109,8 +109,8 @@
   },
   "prop_weight": 0.009,
   "scoreboard": {
-    "graded_bets": 12246,
-    "graded_projections": 17639,
+    "graded_bets": 12326,
+    "graded_projections": 17716,
     "model_leans": {
       "w": 427,
       "l": 537,

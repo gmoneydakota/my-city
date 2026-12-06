@@ -2,7 +2,7 @@
 title: Review the week and pick the brain's next skill
 tags: brain, dream, review, weekly, skills, audit
 agents: scribe, runner, analyst
-learned_from: 35
+learned_from: 35, 36
 related: learn-a-skill, verify-a-job-landed, pause-and-resume
 ---
 ## When to use
@@ -28,3 +28,7 @@ change a skill, so the choice rests on what the jobs actually showed.
 - A skill should describe a method (steps, commands, traps), not this week's answer. Keep the job numbers as evidence.
 - Do not edit `brain/INDEX.md` or `brain/brain.json`. `scripts/brain.py` regenerates them after the job.
 - Review the code the skills describe, not only the README that claims it. The README can be wrong.
+- A "no change" job still counts as a finished job in the window (job 36 was one). Its lesson is the finding, not a code edit.
+- A job's `upgrade.json` can point at a PR that is still open. Then the skill line it describes is not on `main` yet. Read the skill file on `main` before you call a lesson "in the brain", and do not add a twin of a line that waits in a pending PR.
+- Window edges: a job that finished in the last hours before the window starts belongs to the previous review (job 35 finished 29 Nov 15:48 UTC). Check `finished_at`, not the folder date.
+- Do not use `python3` or other shell tools here just to count or tabulate; `Grep` and `Read` on `job.json` are enough and need no approval.

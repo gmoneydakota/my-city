@@ -1,0 +1,18 @@
+{
+  "job": 38,
+  "agent": "scribe",
+  "model": "haiku",
+  "tier": "light",
+  "mode": "make",
+  "route": "chosen by you",
+  "escalated_from": null,
+  "builds_on": null,
+  "repeat": null,
+  "has_page": false,
+  "has_model": false,
+  "turns": 13,
+  "cost_usd_estimate": 0.0126,
+  "ok": false,
+  "subtype": "error_max_turns",
+  "finished_at": "2026-12-06T21:48:02+00:00"
+}

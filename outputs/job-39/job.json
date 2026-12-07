@@ -1,0 +1,18 @@
+{
+  "job": 39,
+  "agent": "quant",
+  "model": "sonnet",
+  "tier": "standard",
+  "mode": "upgrade",
+  "route": "chosen by you",
+  "escalated_from": null,
+  "builds_on": null,
+  "repeat": null,
+  "has_page": false,
+  "has_model": false,
+  "turns": 16,
+  "cost_usd_estimate": 0.2481,
+  "ok": true,
+  "subtype": "success",
+  "finished_at": "2026-12-07T15:04:51+00:00"
+}

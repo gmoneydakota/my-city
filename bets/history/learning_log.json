@@ -914,17 +914,18 @@
   {
     "date": "2026-12-07",
     "lessons": [
-      "Not enough finished games yet to change anything. Still collecting results."
+      "Player props: trusting the model 1% \u2192 6% after 9260 graded props.",
+      "NFL pass_tds: projections ran too high (avg 1.51 projected vs 1.45 actual over 133 players) \u2192 now scaled \u00d70.975."
     ],
     "scoreboard": {
-      "graded_bets": 12728,
-      "graded_projections": 18051,
+      "graded_bets": 13148,
+      "graded_projections": 18339,
       "model_leans": {
-        "w": 428,
-        "l": 537,
+        "w": 430,
+        "l": 539,
         "p": 0,
-        "hit_rate": 0.4435,
-        "roi_per_bet": -0.0521
+        "hit_rate": 0.4438,
+        "roi_per_bet": -0.0524
       },
       "strong_leans": {
         "w": 251,

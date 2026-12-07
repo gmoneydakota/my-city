@@ -1,44 +1,75 @@
 game,team,player,stat,proj,sd,fair_line,higher_if_line_le,lower_if_line_ge,status
-DAL @ SEA,SEA,Sam Darnold,pass_yds,230.16,117.37,230.5,211.5,249.5,1 game back from a 2-game absence
-DAL @ SEA,SEA,Sam Darnold,pass_tds,1.63,1.57,1.5,0.5,2.5,1 game back from a 2-game absence
-DAL @ SEA,SEA,Sam Darnold,rush_yds,13.77,12.98,13.5,11.5,16.5,1 game back from a 2-game absence
-DAL @ SEA,SEA,Emanuel Wilson,rush_yds,49.24,52.09,49.5,40.5,57.5,returning from injury (missed last 3 team games)
-DAL @ SEA,SEA,Emanuel Wilson,rec_yds,8.21,15.35,1.5,0.5,3.5,returning from injury (missed last 3 team games)
-DAL @ SEA,SEA,Emanuel Wilson,receptions,0.75,1.25,0.5,,0.5,returning from injury (missed last 3 team games)
+DAL @ SEA,SEA,Sam Darnold,pass_yds,230.16,117.09,230.5,211.5,249.5,1 game back from a 2-game absence
+DAL @ SEA,SEA,Sam Darnold,pass_tds,1.62,1.57,1.5,0.5,2.5,1 game back from a 2-game absence
+DAL @ SEA,SEA,Sam Darnold,rush_yds,13.68,12.94,13.5,11.5,16.5,1 game back from a 2-game absence
+DAL @ SEA,SEA,Emanuel Wilson,rush_yds,48.92,51.91,48.5,40.5,57.5,returning from injury (missed last 3 team games)
+DAL @ SEA,SEA,Emanuel Wilson,rec_yds,8.19,15.33,1.5,0.5,3.5,returning from injury (missed last 3 team games)
+DAL @ SEA,SEA,Emanuel Wilson,receptions,0.75,1.24,0.5,,0.5,returning from injury (missed last 3 team games)
 DAL @ SEA,SEA,Emanuel Wilson,anytime_td,0.51,0.93,36% (+180),,,returning from injury (missed last 3 team games)
-DAL @ SEA,SEA,Zach Charbonnet,rush_yds,66.44,39.57,66.5,59.5,73.5,
-DAL @ SEA,SEA,Zach Charbonnet,rec_yds,9.34,7.87,7.5,5.5,9.5,
-DAL @ SEA,SEA,Zach Charbonnet,receptions,1.77,1.52,1.5,0.5,2.5,
+DAL @ SEA,SEA,Zach Charbonnet,rush_yds,66.01,39.44,66.5,59.5,72.5,
+DAL @ SEA,SEA,Zach Charbonnet,rec_yds,9.32,7.86,7.5,5.5,9.5,
+DAL @ SEA,SEA,Zach Charbonnet,receptions,1.77,1.51,1.5,0.5,2.5,
 DAL @ SEA,SEA,Zach Charbonnet,anytime_td,0.32,0.67,29% (+245),,,
-DAL @ SEA,SEA,Jaxon Smith-Njigba,rec_yds,136.12,62.87,136.5,125.5,146.5,
-DAL @ SEA,SEA,Jaxon Smith-Njigba,receptions,8.00,2.90,7.5,6.5,8.5,
+DAL @ SEA,SEA,Jaxon Smith-Njigba,rec_yds,135.85,62.77,135.5,125.5,146.5,
+DAL @ SEA,SEA,Jaxon Smith-Njigba,receptions,7.99,2.90,7.5,6.5,8.5,
 DAL @ SEA,SEA,Jaxon Smith-Njigba,anytime_td,1.02,1.02,61% (-155),,,
-DAL @ SEA,SEA,AJ Barner,rec_yds,25.12,20.15,25.5,21.5,28.5,
-DAL @ SEA,SEA,AJ Barner,receptions,3.03,1.79,2.5,2.5,3.5,
+DAL @ SEA,SEA,AJ Barner,rec_yds,25.07,20.12,25.5,21.5,28.5,
+DAL @ SEA,SEA,AJ Barner,receptions,3.02,1.78,2.5,2.5,3.5,
 DAL @ SEA,SEA,AJ Barner,anytime_td,0.36,0.77,29% (+243),,,
-DAL @ SEA,SEA,Rashid Shaheed,rec_yds,21.36,30.90,21.5,15.5,26.5,2 games back from a 2-game absence
-DAL @ SEA,SEA,Rashid Shaheed,receptions,1.94,1.99,1.5,0.5,2.5,2 games back from a 2-game absence
-DAL @ SEA,SEA,Cooper Kupp,rec_yds,32.88,19.39,32.5,29.5,36.5,
-DAL @ SEA,SEA,Cooper Kupp,receptions,2.63,1.67,2.5,1.5,3.5,
+DAL @ SEA,SEA,Rashid Shaheed,rec_yds,21.32,30.85,21.5,15.5,26.5,2 games back from a 2-game absence
+DAL @ SEA,SEA,Rashid Shaheed,receptions,1.94,1.98,1.5,0.5,2.5,2 games back from a 2-game absence
+DAL @ SEA,SEA,Cooper Kupp,rec_yds,32.82,19.36,32.5,29.5,36.5,
+DAL @ SEA,SEA,Cooper Kupp,receptions,2.63,1.66,2.5,1.5,3.5,
 DAL @ SEA,SEA,Cooper Kupp,anytime_td,0.50,0.71,41% (+144),,,
-DAL @ SEA,DAL,Javonte Williams,rush_yds,70.75,40.03,70.5,63.5,77.5,
-DAL @ SEA,DAL,Javonte Williams,rec_yds,12.89,10.36,12.5,10.5,15.5,
-DAL @ SEA,DAL,Javonte Williams,receptions,2.20,1.52,2.5,1.5,2.5,
+DAL @ SEA,DAL,Javonte Williams,rush_yds,70.29,39.90,70.5,63.5,77.5,
+DAL @ SEA,DAL,Javonte Williams,rec_yds,12.87,10.34,12.5,10.5,15.5,
+DAL @ SEA,DAL,Javonte Williams,receptions,2.19,1.52,2.5,1.5,2.5,
 DAL @ SEA,DAL,Javonte Williams,anytime_td,1.08,1.05,63% (-167),,,
-DAL @ SEA,DAL,Dak Prescott,pass_yds,256.18,86.13,256.5,242.5,270.5,
-DAL @ SEA,DAL,Dak Prescott,pass_tds,1.96,1.40,1.5,1.5,2.5,
-DAL @ SEA,DAL,Dak Prescott,rush_yds,10.18,8.01,8.5,6.5,9.5,
-DAL @ SEA,DAL,CeeDee Lamb,rec_yds,96.60,59.96,96.5,86.5,106.5,
-DAL @ SEA,DAL,CeeDee Lamb,receptions,7.15,3.14,6.5,5.5,7.5,
+DAL @ SEA,DAL,Dak Prescott,pass_yds,256.18,85.92,256.5,242.5,270.5,
+DAL @ SEA,DAL,Dak Prescott,pass_tds,1.95,1.39,1.5,1.5,2.5,
+DAL @ SEA,DAL,Dak Prescott,rush_yds,10.11,7.98,8.5,6.5,9.5,
+DAL @ SEA,DAL,CeeDee Lamb,rec_yds,96.41,59.87,96.5,86.5,106.5,
+DAL @ SEA,DAL,CeeDee Lamb,receptions,7.15,3.13,6.5,5.5,7.5,
 DAL @ SEA,DAL,CeeDee Lamb,anytime_td,0.56,0.75,44% (+127),,,
-DAL @ SEA,DAL,George Pickens,rec_yds,75.26,42.49,75.5,68.5,82.5,
-DAL @ SEA,DAL,George Pickens,receptions,5.31,2.68,5.5,4.5,5.5,
+DAL @ SEA,DAL,George Pickens,rec_yds,75.11,42.43,75.5,67.5,82.5,
+DAL @ SEA,DAL,George Pickens,receptions,5.30,2.67,5.5,4.5,5.5,
 DAL @ SEA,DAL,George Pickens,anytime_td,0.54,0.83,41% (+147),,,
-DAL @ SEA,DAL,Kendre Miller,rush_yds,25.27,23.25,25.5,21.5,29.5,
-DAL @ SEA,DAL,Kendre Miller,rec_yds,6.13,7.64,3.5,2.5,4.5,
-DAL @ SEA,DAL,Kendre Miller,receptions,1.36,1.21,1.5,0.5,1.5,
-DAL @ SEA,DAL,Tyler Goodson,rush_yds,20.06,29.76,20.5,14.5,25.5,returning from injury (missed last 3 team games)
-DAL @ SEA,DAL,Tyler Goodson,rec_yds,3.04,7.57,0.5,,0.5,returning from injury (missed last 3 team games)
-DAL @ SEA,DAL,Tyler Goodson,receptions,0.44,0.84,0.5,,0.5,returning from injury (missed last 3 team games)
-DAL @ SEA,DAL,Ryan Flournoy,rec_yds,35.22,29.32,35.5,30.5,40.5,
-DAL @ SEA,DAL,Ryan Flournoy,receptions,2.75,2.07,2.5,1.5,3.5,
+DAL @ SEA,DAL,Kendre Miller,rush_yds,25.11,23.17,25.5,20.5,29.5,
+DAL @ SEA,DAL,Kendre Miller,rec_yds,6.12,7.63,3.5,2.5,4.5,
+DAL @ SEA,DAL,Kendre Miller,receptions,1.36,1.20,1.5,0.5,1.5,
+DAL @ SEA,DAL,Tyler Goodson,rush_yds,19.93,29.67,19.5,14.5,25.5,returning from injury (missed last 3 team games)
+DAL @ SEA,DAL,Tyler Goodson,rec_yds,3.04,7.56,0.5,,0.5,returning from injury (missed last 3 team games)
+DAL @ SEA,DAL,Tyler Goodson,receptions,0.44,0.83,0.5,,0.5,returning from injury (missed last 3 team games)
+DAL @ SEA,DAL,Ryan Flournoy,rec_yds,35.15,29.28,35.5,30.5,40.5,
+DAL @ SEA,DAL,Ryan Flournoy,receptions,2.75,2.06,2.5,1.5,3.5,
+MIN @ NE,NE,Rhamondre Stevenson,rush_yds,50.88,38.20,50.5,44.5,57.5,
+MIN @ NE,NE,Rhamondre Stevenson,rec_yds,24.30,24.36,24.5,19.5,28.5,
+MIN @ NE,NE,Rhamondre Stevenson,receptions,2.69,1.68,2.5,1.5,3.5,
+MIN @ NE,NE,Rhamondre Stevenson,anytime_td,0.71,1.09,43% (+130),,,
+MIN @ NE,NE,DeMario Douglas,rec_yds,42.26,35.16,42.5,36.5,48.5,
+MIN @ NE,NE,DeMario Douglas,receptions,2.92,1.84,2.5,1.5,3.5,
+MIN @ NE,NE,Corey Kiner,rush_yds,25.35,19.56,25.5,21.5,28.5,
+MIN @ NE,NE,Corey Kiner,rec_yds,0.98,2.84,0.5,,0.5,
+MIN @ NE,NE,Mack Hollins,rec_yds,41.27,23.73,41.5,37.5,45.5,
+MIN @ NE,NE,Mack Hollins,receptions,3.59,1.94,3.5,2.5,4.5,
+MIN @ NE,NE,Romeo Doubs,rec_yds,35.79,31.27,35.5,30.5,41.5,1 game back from a 5-game absence
+MIN @ NE,NE,Romeo Doubs,receptions,1.98,2.02,1.5,0.5,2.5,1 game back from a 5-game absence
+MIN @ NE,NE,Romeo Doubs,anytime_td,0.34,0.73,29% (+243),,,1 game back from a 5-game absence
+MIN @ NE,MIN,Kirk Cousins,pass_yds,267.06,99.75,267.5,250.5,283.5,
+MIN @ NE,MIN,Kirk Cousins,pass_tds,1.76,1.33,1.5,0.5,2.5,
+MIN @ NE,MIN,Kirk Cousins,rush_yds,2.01,4.38,0.5,,0.5,
+MIN @ NE,MIN,Jordan Mason,rush_yds,50.91,26.67,50.5,46.5,55.5,
+MIN @ NE,MIN,Jordan Mason,rec_yds,2.00,3.67,0.5,,1.5,
+MIN @ NE,MIN,Jordan Mason,receptions,0.56,0.80,0.5,,0.5,
+MIN @ NE,MIN,Jordan Mason,anytime_td,0.44,0.67,38% (+163),,,
+MIN @ NE,MIN,Aaron Jones Sr.,rush_yds,51.32,35.67,51.5,45.5,57.5,
+MIN @ NE,MIN,Aaron Jones Sr.,rec_yds,15.28,13.98,15.5,12.5,17.5,
+MIN @ NE,MIN,Aaron Jones Sr.,receptions,1.98,1.44,1.5,1.5,2.5,
+MIN @ NE,MIN,Aaron Jones Sr.,anytime_td,0.62,0.80,47% (+114),,,
+MIN @ NE,MIN,T.J. Hockenson,rec_yds,52.61,35.43,52.5,46.5,58.5,
+MIN @ NE,MIN,T.J. Hockenson,receptions,4.51,2.67,4.5,3.5,5.5,
+MIN @ NE,MIN,T.J. Hockenson,anytime_td,0.38,0.62,35% (+187),,,
+MIN @ NE,MIN,Jordan Addison,rec_yds,37.71,36.15,37.5,31.5,43.5,1 game back from a 3-game absence
+MIN @ NE,MIN,Jordan Addison,receptions,2.72,1.94,2.5,1.5,3.5,1 game back from a 3-game absence
+MIN @ NE,MIN,Tai Felton,rec_yds,15.34,19.03,15.5,11.5,18.5,
+MIN @ NE,MIN,Tai Felton,receptions,1.52,1.95,0.5,0.5,1.5,

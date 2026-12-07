@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T06:22:51+00:00",
+  "updated": "2026-12-07T11:53:38+00:00",
   "game_weights": {
     "ML": 0.055,
     "Spread": 0.029,
@@ -28,9 +28,9 @@
       "logloss_blend": 0.6925
     },
     "Prop": {
-      "n": 9528,
+      "n": 9530,
       "raw_best": 0.05,
-      "logloss_model": 0.713,
+      "logloss_model": 0.7129,
       "logloss_market": 0.6897,
       "logloss_blend": 0.6897
     }
@@ -109,7 +109,7 @@
   },
   "prop_weight": 0.057,
   "scoreboard": {
-    "graded_bets": 13470,
+    "graded_bets": 13472,
     "graded_projections": 18571,
     "model_leans": {
       "w": 430,

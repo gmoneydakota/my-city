@@ -1,35 +1,38 @@
 game,team,player,stat,proj,sd,fair_line,higher_if_line_le,lower_if_line_ge,status
-MIN @ NE,NE,Rhamondre Stevenson,rush_yds,50.88,38.20,50.5,44.5,57.5,
-MIN @ NE,NE,Rhamondre Stevenson,rec_yds,24.30,24.36,24.5,19.5,28.5,
-MIN @ NE,NE,Rhamondre Stevenson,receptions,2.69,1.68,2.5,1.5,3.5,
+MIN @ NE,NE,Rhamondre Stevenson,rush_yds,50.99,38.11,50.5,44.5,57.5,
+MIN @ NE,NE,Rhamondre Stevenson,rec_yds,24.17,24.29,24.5,19.5,28.5,
+MIN @ NE,NE,Rhamondre Stevenson,receptions,2.68,1.68,2.5,1.5,3.5,
 MIN @ NE,NE,Rhamondre Stevenson,anytime_td,0.71,1.09,43% (+130),,,
-MIN @ NE,NE,DeMario Douglas,rec_yds,42.26,35.16,42.5,36.5,48.5,Questionable
-MIN @ NE,NE,DeMario Douglas,receptions,2.92,1.84,2.5,1.5,3.5,Questionable
-MIN @ NE,NE,Corey Kiner,rush_yds,25.35,19.56,25.5,21.5,28.5,
-MIN @ NE,NE,Corey Kiner,rec_yds,0.98,2.84,0.5,,0.5,
-MIN @ NE,NE,Mack Hollins,rec_yds,41.27,23.73,41.5,37.5,45.5,
-MIN @ NE,NE,Mack Hollins,receptions,3.59,1.94,3.5,2.5,4.5,
-MIN @ NE,NE,Romeo Doubs,rec_yds,35.79,31.27,35.5,30.5,41.5,1 game back from a 5-game absence
+MIN @ NE,NE,TreVeyon Henderson,rush_yds,32.50,34.75,32.5,26.5,38.5,returning from injury (missed last 5 team games)
+MIN @ NE,NE,TreVeyon Henderson,rec_yds,7.59,7.91,5.5,3.5,6.5,returning from injury (missed last 5 team games)
+MIN @ NE,NE,TreVeyon Henderson,receptions,0.94,1.19,0.5,,1.5,returning from injury (missed last 5 team games)
+MIN @ NE,NE,DeMario Douglas,rec_yds,42.04,35.05,42.5,35.5,48.5,Questionable
+MIN @ NE,NE,DeMario Douglas,receptions,2.91,1.83,2.5,1.5,3.5,Questionable
+MIN @ NE,NE,Corey Kiner,rush_yds,25.40,19.51,25.5,21.5,28.5,
+MIN @ NE,NE,Corey Kiner,rec_yds,0.98,2.83,0.5,,0.5,
+MIN @ NE,NE,Mack Hollins,rec_yds,41.05,23.66,41.5,36.5,45.5,
+MIN @ NE,NE,Mack Hollins,receptions,3.57,1.94,3.5,2.5,4.5,
+MIN @ NE,NE,Romeo Doubs,rec_yds,35.60,31.18,35.5,30.5,41.5,1 game back from a 5-game absence
 MIN @ NE,NE,Romeo Doubs,receptions,1.98,2.02,1.5,0.5,2.5,1 game back from a 5-game absence
 MIN @ NE,NE,Romeo Doubs,anytime_td,0.34,0.73,29% (+243),,,1 game back from a 5-game absence
-MIN @ NE,MIN,Kirk Cousins,pass_yds,267.04,99.74,267.5,250.5,283.5,
-MIN @ NE,MIN,Kirk Cousins,pass_tds,1.76,1.33,1.5,0.5,2.5,
-MIN @ NE,MIN,Kirk Cousins,rush_yds,2.01,4.38,0.5,,0.5,
-MIN @ NE,MIN,Justin Jefferson,rec_yds,90.44,69.60,90.5,78.5,101.5,
-MIN @ NE,MIN,Justin Jefferson,receptions,6.82,3.40,6.5,5.5,7.5,
+MIN @ NE,MIN,Kirk Cousins,pass_yds,266.37,99.60,266.5,250.5,282.5,
+MIN @ NE,MIN,Kirk Cousins,pass_tds,1.75,1.32,1.5,0.5,2.5,
+MIN @ NE,MIN,Kirk Cousins,rush_yds,2.02,4.37,0.5,,0.5,
+MIN @ NE,MIN,Justin Jefferson,rec_yds,90.02,69.44,90.5,78.5,101.5,
+MIN @ NE,MIN,Justin Jefferson,receptions,6.79,3.40,6.5,5.5,7.5,
 MIN @ NE,MIN,Justin Jefferson,anytime_td,0.40,0.66,35% (+184),,,
-MIN @ NE,MIN,Jordan Mason,rush_yds,50.90,26.67,50.5,46.5,55.5,
-MIN @ NE,MIN,Jordan Mason,rec_yds,2.00,3.67,0.5,,1.5,
-MIN @ NE,MIN,Jordan Mason,receptions,0.56,0.80,0.5,,0.5,
+MIN @ NE,MIN,Jordan Mason,rush_yds,51.04,26.62,51.5,46.5,55.5,
+MIN @ NE,MIN,Jordan Mason,rec_yds,1.99,3.66,0.5,,1.5,
+MIN @ NE,MIN,Jordan Mason,receptions,0.55,0.80,0.5,,0.5,
 MIN @ NE,MIN,Jordan Mason,anytime_td,0.44,0.67,38% (+163),,,
-MIN @ NE,MIN,Aaron Jones Sr.,rush_yds,51.31,35.67,51.5,45.5,57.5,
-MIN @ NE,MIN,Aaron Jones Sr.,rec_yds,15.28,13.98,15.5,12.5,17.5,
-MIN @ NE,MIN,Aaron Jones Sr.,receptions,1.98,1.44,1.5,1.5,2.5,
+MIN @ NE,MIN,Aaron Jones Sr.,rush_yds,51.45,35.60,51.5,45.5,57.5,
+MIN @ NE,MIN,Aaron Jones Sr.,rec_yds,15.20,13.95,15.5,12.5,17.5,
+MIN @ NE,MIN,Aaron Jones Sr.,receptions,1.97,1.44,1.5,1.5,2.5,
 MIN @ NE,MIN,Aaron Jones Sr.,anytime_td,0.62,0.80,47% (+114),,,
-MIN @ NE,MIN,T.J. Hockenson,rec_yds,52.61,35.43,52.5,46.5,58.5,
-MIN @ NE,MIN,T.J. Hockenson,receptions,4.51,2.67,4.5,3.5,5.5,
-MIN @ NE,MIN,T.J. Hockenson,anytime_td,0.38,0.62,35% (+187),,,
-MIN @ NE,MIN,Jordan Addison,rec_yds,37.71,36.15,37.5,31.5,43.5,Questionable
-MIN @ NE,MIN,Jordan Addison,receptions,2.72,1.94,2.5,1.5,3.5,Questionable
-MIN @ NE,MIN,Tai Felton,rec_yds,15.34,19.03,15.5,11.5,18.5,
-MIN @ NE,MIN,Tai Felton,receptions,1.52,1.95,0.5,0.5,1.5,
+MIN @ NE,MIN,T.J. Hockenson,rec_yds,52.36,35.35,52.5,46.5,58.5,
+MIN @ NE,MIN,T.J. Hockenson,receptions,4.49,2.66,4.5,3.5,5.5,
+MIN @ NE,MIN,T.J. Hockenson,anytime_td,0.38,0.62,35% (+186),,,
+MIN @ NE,MIN,Jordan Addison,rec_yds,37.54,36.07,37.5,31.5,43.5,Questionable
+MIN @ NE,MIN,Jordan Addison,receptions,2.71,1.94,2.5,1.5,3.5,Questionable
+MIN @ NE,MIN,Tai Felton,rec_yds,15.27,18.98,15.5,11.5,18.5,
+MIN @ NE,MIN,Tai Felton,receptions,1.51,1.95,0.5,0.5,1.5,

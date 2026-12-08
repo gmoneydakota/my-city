@@ -401,24 +401,6 @@
   {
    "league": "nba",
    "tier": "pass",
-   "kind": "ML",
-   "book": "DraftKings",
-   "game": "BOS @ ATL",
-   "start": "2026-12-09T00:00:00+00:00",
-   "selection": "BOS ML",
-   "odds": -197.0,
-   "prob": 0.6442,
-   "model_prob": 0.615,
-   "market_prob": 0.6458,
-   "ev": -0.0289,
-   "stake": 0,
-   "note": "Injuries priced: ATL Luguentz Dort Out (-0.8), ATL CJ McCollum Out (-0.6), BOS Mitchell Robinson back from injury (+0.7)",
-   "model_line": "ATL +3.9, total 216.9",
-   "proj": null
-  },
-  {
-   "league": "nba",
-   "tier": "pass",
    "kind": "Prop",
    "book": "DraftKings",
    "game": "BOS @ ATL",
@@ -433,6 +415,24 @@
    "note": "+10% with teammates out",
    "model_line": "",
    "proj": 21.42
+  },
+  {
+   "league": "nba",
+   "tier": "pass",
+   "kind": "ML",
+   "book": "DraftKings",
+   "game": "BOS @ ATL",
+   "start": "2026-12-09T00:00:00+00:00",
+   "selection": "BOS ML",
+   "odds": -205.0,
+   "prob": 0.6525,
+   "model_prob": 0.6149,
+   "market_prob": 0.6546,
+   "ev": -0.0292,
+   "stake": 0,
+   "note": "Injuries priced: ATL Luguentz Dort Out (-0.8), ATL CJ McCollum Out (-0.6), BOS Mitchell Robinson back from injury (+0.7)",
+   "model_line": "ATL +3.9, total 216.9",
+   "proj": null
   },
   {
    "league": "nba",
@@ -461,8 +461,8 @@
    "start": "2026-12-09T02:30:00+00:00",
    "selection": "SA ML",
    "odds": -354.0,
-   "prob": 0.7574,
-   "model_prob": 0.627,
+   "prob": 0.7573,
+   "model_prob": 0.6269,
    "market_prob": 0.7648,
    "ev": -0.0287,
    "stake": 0,
@@ -534,7 +534,7 @@
    "selection": "NE +5.5",
    "odds": -114.0,
    "prob": 0.5114,
-   "model_prob": 0.5407,
+   "model_prob": 0.5408,
    "market_prob": 0.5105,
    "ev": -0.0401,
    "stake": 0,
@@ -689,6 +689,42 @@
   {
    "league": "nba",
    "tier": "pass",
+   "kind": "Total",
+   "book": "DraftKings",
+   "game": "BOS @ ATL",
+   "start": "2026-12-09T00:00:00+00:00",
+   "selection": "Under 216.5",
+   "odds": -115.0,
+   "prob": 0.5111,
+   "model_prob": 0.4905,
+   "market_prob": 0.5116,
+   "ev": -0.0445,
+   "stake": 0,
+   "note": "Injuries priced: ATL Luguentz Dort Out (-0.8), ATL CJ McCollum Out (-0.6), BOS Mitchell Robinson back from injury (+0.7)",
+   "model_line": "ATL +3.9, total 216.9",
+   "proj": null
+  },
+  {
+   "league": "nba",
+   "tier": "pass",
+   "kind": "Total",
+   "book": "DraftKings",
+   "game": "BOS @ ATL",
+   "start": "2026-12-09T00:00:00+00:00",
+   "selection": "Over 216.5",
+   "odds": -105.0,
+   "prob": 0.4889,
+   "model_prob": 0.5095,
+   "market_prob": 0.4884,
+   "ev": -0.0455,
+   "stake": 0,
+   "note": "Injuries priced: ATL Luguentz Dort Out (-0.8), ATL CJ McCollum Out (-0.6), BOS Mitchell Robinson back from injury (+0.7)",
+   "model_line": "ATL +3.9, total 216.9",
+   "proj": null
+  },
+  {
+   "league": "nba",
+   "tier": "pass",
    "kind": "Prop",
    "book": "DraftKings",
    "game": "SA @ MEM",
@@ -705,24 +741,6 @@
    "proj": 19.22
   },
   {
-   "league": "nba",
-   "tier": "pass",
-   "kind": "Total",
-   "book": "DraftKings",
-   "game": "BOS @ ATL",
-   "start": "2026-12-09T00:00:00+00:00",
-   "selection": "Over 216.5",
-   "odds": -108.0,
-   "prob": 0.4957,
-   "model_prob": 0.5094,
-   "market_prob": 0.4954,
-   "ev": -0.0453,
-   "stake": 0,
-   "note": "Injuries priced: ATL Luguentz Dort Out (-0.8), ATL CJ McCollum Out (-0.6), BOS Mitchell Robinson back from injury (+0.7)",
-   "model_line": "ATL +3.9, total 216.9",
-   "proj": null
-  },
-  {
    "league": "nfl",
    "tier": "pass",
    "kind": "Spread",
@@ -732,30 +750,12 @@
    "selection": "MIN -5.5",
    "odds": -105.0,
    "prob": 0.4886,
-   "model_prob": 0.4593,
+   "model_prob": 0.4592,
    "market_prob": 0.4895,
    "ev": -0.046,
    "stake": 0,
    "note": "Injuries priced: NE Drake Maye Out (-4.0)",
    "model_line": "NE +4.3, total 39.4",
-   "proj": null
-  },
-  {
-   "league": "nba",
-   "tier": "pass",
-   "kind": "Total",
-   "book": "DraftKings",
-   "game": "BOS @ ATL",
-   "start": "2026-12-09T00:00:00+00:00",
-   "selection": "Under 216.5",
-   "odds": -112.0,
-   "prob": 0.5043,
-   "model_prob": 0.4906,
-   "market_prob": 0.5046,
-   "ev": -0.0454,
-   "stake": 0,
-   "note": "Injuries priced: ATL Luguentz Dort Out (-0.8), ATL CJ McCollum Out (-0.6), BOS Mitchell Robinson back from injury (+0.7)",
-   "model_line": "ATL +3.9, total 216.9",
    "proj": null
   },
   {
@@ -824,7 +824,7 @@
    "prob": 0.5334,
    "model_prob": 0.5789,
    "market_prob": 0.5306,
-   "ev": -0.0467,
+   "ev": -0.0466,
    "stake": 0,
    "note": "",
    "model_line": "",
@@ -838,11 +838,11 @@
    "game": "BOS @ ATL",
    "start": "2026-12-09T00:00:00+00:00",
    "selection": "ATL ML",
-   "odds": 165.0,
-   "prob": 0.3558,
-   "model_prob": 0.385,
-   "market_prob": 0.3542,
-   "ev": -0.057,
+   "odds": 171.0,
+   "prob": 0.3475,
+   "model_prob": 0.3851,
+   "market_prob": 0.3454,
+   "ev": -0.0582,
    "stake": 0,
    "note": "Injuries priced: ATL Luguentz Dort Out (-0.8), ATL CJ McCollum Out (-0.6), BOS Mitchell Robinson back from injury (+0.7)",
    "model_line": "ATL +3.9, total 216.9",
@@ -947,10 +947,10 @@
    "start": "2026-12-09T02:30:00+00:00",
    "selection": "MEM ML",
    "odds": 283.0,
-   "prob": 0.2426,
-   "model_prob": 0.373,
+   "prob": 0.2427,
+   "model_prob": 0.3731,
    "market_prob": 0.2352,
-   "ev": -0.0707,
+   "ev": -0.0706,
    "stake": 0,
    "note": "Injuries priced: MEM Cedric Coward Day-To-Day (-1.0), MEM Jerami Grant Out (-0.3), MEM Ty Jerome Day-To-Day (-1.0), MEM Cameron Boozer Out (-0.7)",
    "model_line": "MEM +4.3, total 224.0",
@@ -2529,7 +2529,7 @@
    "player": "Paul George",
    "team": "BOS",
    "stat": "pra",
-   "proj": 27.11,
+   "proj": 27.1,
    "fair": 27.5,
    "higher_if_le": 25.5,
    "lower_if_ge": 29.5,
@@ -6069,8 +6069,8 @@
    "player": "Franz Wagner",
    "team": "ORL",
    "stat": "points",
-   "proj": 27.08,
-   "fair": 27.5,
+   "proj": 26.92,
+   "fair": 26.5,
    "higher_if_le": 25.5,
    "lower_if_ge": 28.5,
    "last5": [
@@ -6089,7 +6089,7 @@
    "player": "Franz Wagner",
    "team": "ORL",
    "stat": "rebounds",
-   "proj": 7.04,
+   "proj": 7.03,
    "fair": 6.5,
    "higher_if_le": 5.5,
    "lower_if_ge": 7.5,
@@ -6109,7 +6109,7 @@
    "player": "Franz Wagner",
    "team": "ORL",
    "stat": "assists",
-   "proj": 7.54,
+   "proj": 7.51,
    "fair": 7.5,
    "higher_if_le": 6.5,
    "lower_if_ge": 8.5,
@@ -6129,7 +6129,7 @@
    "player": "Franz Wagner",
    "team": "ORL",
    "stat": "threes",
-   "proj": 1.24,
+   "proj": 1.23,
    "fair": 1.5,
    "higher_if_le": 0.5,
    "lower_if_ge": 1.5,
@@ -6149,7 +6149,7 @@
    "player": "Franz Wagner",
    "team": "ORL",
    "stat": "pra",
-   "proj": 41.53,
+   "proj": 41.34,
    "fair": 41.5,
    "higher_if_le": 39.5,
    "lower_if_ge": 43.5,
@@ -6169,8 +6169,8 @@
    "player": "Desmond Bane",
    "team": "ORL",
    "stat": "points",
-   "proj": 20.05,
-   "fair": 20.5,
+   "proj": 19.94,
+   "fair": 19.5,
    "higher_if_le": 18.5,
    "lower_if_ge": 21.5,
    "last5": [
@@ -6189,7 +6189,7 @@
    "player": "Desmond Bane",
    "team": "ORL",
    "stat": "rebounds",
-   "proj": 3.55,
+   "proj": 3.54,
    "fair": 3.5,
    "higher_if_le": 2.5,
    "lower_if_ge": 4.5,
@@ -6209,7 +6209,7 @@
    "player": "Desmond Bane",
    "team": "ORL",
    "stat": "assists",
-   "proj": 3.3,
+   "proj": 3.29,
    "fair": 3.5,
    "higher_if_le": 2.5,
    "lower_if_ge": 3.5,
@@ -6229,7 +6229,7 @@
    "player": "Desmond Bane",
    "team": "ORL",
    "stat": "threes",
-   "proj": 4.13,
+   "proj": 4.11,
    "fair": 3.5,
    "higher_if_le": 3.5,
    "lower_if_ge": 4.5,
@@ -6249,9 +6249,9 @@
    "player": "Desmond Bane",
    "team": "ORL",
    "stat": "pra",
-   "proj": 26.75,
+   "proj": 26.63,
    "fair": 26.5,
-   "higher_if_le": 25.5,
+   "higher_if_le": 24.5,
    "lower_if_ge": 28.5,
    "last5": [
     26.0,
@@ -6269,7 +6269,7 @@
    "player": "Wendell Carter Jr.",
    "team": "ORL",
    "stat": "points",
-   "proj": 12.36,
+   "proj": 12.29,
    "fair": 12.5,
    "higher_if_le": 10.5,
    "lower_if_ge": 13.5,
@@ -6289,7 +6289,7 @@
    "player": "Wendell Carter Jr.",
    "team": "ORL",
    "stat": "rebounds",
-   "proj": 8.4,
+   "proj": 8.39,
    "fair": 8.5,
    "higher_if_le": 7.5,
    "lower_if_ge": 9.5,
@@ -6309,7 +6309,7 @@
    "player": "Wendell Carter Jr.",
    "team": "ORL",
    "stat": "assists",
-   "proj": 1.88,
+   "proj": 1.87,
    "fair": 1.5,
    "higher_if_le": 0.5,
    "lower_if_ge": 2.5,
@@ -6329,7 +6329,7 @@
    "player": "Wendell Carter Jr.",
    "team": "ORL",
    "stat": "threes",
-   "proj": 0.91,
+   "proj": 0.9,
    "fair": 0.5,
    "higher_if_le": 0.5,
    "lower_if_ge": 1.5,
@@ -6349,7 +6349,7 @@
    "player": "Wendell Carter Jr.",
    "team": "ORL",
    "stat": "pra",
-   "proj": 22.78,
+   "proj": 22.68,
    "fair": 22.5,
    "higher_if_le": 21.5,
    "lower_if_ge": 24.5,
@@ -6369,7 +6369,7 @@
    "player": "Tristan da Silva",
    "team": "ORL",
    "stat": "points",
-   "proj": 15.21,
+   "proj": 15.13,
    "fair": 15.5,
    "higher_if_le": 13.5,
    "lower_if_ge": 16.5,
@@ -6389,7 +6389,7 @@
    "player": "Tristan da Silva",
    "team": "ORL",
    "stat": "rebounds",
-   "proj": 3.95,
+   "proj": 3.94,
    "fair": 3.5,
    "higher_if_le": 2.5,
    "lower_if_ge": 4.5,
@@ -6409,7 +6409,7 @@
    "player": "Tristan da Silva",
    "team": "ORL",
    "stat": "assists",
-   "proj": 1.58,
+   "proj": 1.57,
    "fair": 1.5,
    "higher_if_le": 0.5,
    "lower_if_ge": 2.5,
@@ -6429,7 +6429,7 @@
    "player": "Tristan da Silva",
    "team": "ORL",
    "stat": "threes",
-   "proj": 3.69,
+   "proj": 3.67,
    "fair": 3.5,
    "higher_if_le": 2.5,
    "lower_if_ge": 4.5,
@@ -6449,7 +6449,7 @@
    "player": "Tristan da Silva",
    "team": "ORL",
    "stat": "pra",
-   "proj": 20.68,
+   "proj": 20.59,
    "fair": 20.5,
    "higher_if_le": 18.5,
    "lower_if_ge": 22.5,
@@ -6469,9 +6469,9 @@
    "player": "Anthony Black",
    "team": "ORL",
    "stat": "points",
-   "proj": 13.61,
+   "proj": 13.54,
    "fair": 13.5,
-   "higher_if_le": 12.5,
+   "higher_if_le": 11.5,
    "lower_if_ge": 15.5,
    "last5": [
     8.0,
@@ -6489,7 +6489,7 @@
    "player": "Anthony Black",
    "team": "ORL",
    "stat": "rebounds",
-   "proj": 5.0,
+   "proj": 4.99,
    "fair": 4.5,
    "higher_if_le": 3.5,
    "lower_if_ge": 5.5,
@@ -6509,7 +6509,7 @@
    "player": "Anthony Black",
    "team": "ORL",
    "stat": "assists",
-   "proj": 5.0,
+   "proj": 4.98,
    "fair": 4.5,
    "higher_if_le": 3.5,
    "lower_if_ge": 5.5,
@@ -6549,7 +6549,7 @@
    "player": "Anthony Black",
    "team": "ORL",
    "stat": "pra",
-   "proj": 23.59,
+   "proj": 23.48,
    "fair": 23.5,
    "higher_if_le": 21.5,
    "lower_if_ge": 25.5,
@@ -6569,7 +6569,7 @@
    "player": "Jalen Suggs",
    "team": "ORL",
    "stat": "points",
-   "proj": 9.89,
+   "proj": 9.84,
    "fair": 9.5,
    "higher_if_le": 7.5,
    "lower_if_ge": 10.5,
@@ -6589,7 +6589,7 @@
    "player": "Jalen Suggs",
    "team": "ORL",
    "stat": "rebounds",
-   "proj": 4.86,
+   "proj": 4.85,
    "fair": 4.5,
    "higher_if_le": 3.5,
    "lower_if_ge": 5.5,
@@ -6609,7 +6609,7 @@
    "player": "Jalen Suggs",
    "team": "ORL",
    "stat": "assists",
-   "proj": 4.72,
+   "proj": 4.7,
    "fair": 4.5,
    "higher_if_le": 3.5,
    "lower_if_ge": 5.5,
@@ -6629,7 +6629,7 @@
    "player": "Jalen Suggs",
    "team": "ORL",
    "stat": "threes",
-   "proj": 1.63,
+   "proj": 1.62,
    "fair": 1.5,
    "higher_if_le": 0.5,
    "lower_if_ge": 2.5,
@@ -6649,7 +6649,7 @@
    "player": "Jalen Suggs",
    "team": "ORL",
    "stat": "pra",
-   "proj": 19.49,
+   "proj": 19.41,
    "fair": 19.5,
    "higher_if_le": 17.5,
    "lower_if_ge": 21.5,
@@ -6669,7 +6669,7 @@
    "player": "Goga Bitadze",
    "team": "ORL",
    "stat": "points",
-   "proj": 6.56,
+   "proj": 6.52,
    "fair": 5.5,
    "higher_if_le": 4.5,
    "lower_if_ge": 7.5,
@@ -6689,7 +6689,7 @@
    "player": "Goga Bitadze",
    "team": "ORL",
    "stat": "rebounds",
-   "proj": 6.69,
+   "proj": 6.68,
    "fair": 6.5,
    "higher_if_le": 5.5,
    "lower_if_ge": 7.5,
@@ -6729,7 +6729,7 @@
    "player": "Goga Bitadze",
    "team": "ORL",
    "stat": "pra",
-   "proj": 14.59,
+   "proj": 14.53,
    "fair": 14.5,
    "higher_if_le": 13.5,
    "lower_if_ge": 16.5,
@@ -6746,13 +6746,113 @@
    "league": "nba",
    "game": "CHI @ ORL",
    "start": "2026-12-11T00:00:00+00:00",
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "stat": "points",
+   "proj": 10.56,
+   "fair": 9.5,
+   "higher_if_le": 8.5,
+   "lower_if_ge": 11.5,
+   "last5": [
+    12.0,
+    6.0,
+    12.0,
+    4.0,
+    23.0
+   ],
+   "status": "Day-To-Day"
+  },
+  {
+   "league": "nba",
+   "game": "CHI @ ORL",
+   "start": "2026-12-11T00:00:00+00:00",
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "stat": "rebounds",
+   "proj": 6.78,
+   "fair": 6.5,
+   "higher_if_le": 5.5,
+   "lower_if_ge": 7.5,
+   "last5": [
+    7.0,
+    4.0,
+    11.0,
+    2.0,
+    14.0
+   ],
+   "status": "Day-To-Day"
+  },
+  {
+   "league": "nba",
+   "game": "CHI @ ORL",
+   "start": "2026-12-11T00:00:00+00:00",
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "stat": "assists",
+   "proj": 9.34,
+   "fair": 8.5,
+   "higher_if_le": 7.5,
+   "lower_if_ge": 10.5,
+   "last5": [
+    5.0,
+    12.0,
+    7.0,
+    11.0,
+    22.0
+   ],
+   "status": "Day-To-Day"
+  },
+  {
+   "league": "nba",
+   "game": "CHI @ ORL",
+   "start": "2026-12-11T00:00:00+00:00",
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "stat": "threes",
+   "proj": 1.08,
+   "fair": 0.5,
+   "higher_if_le": 0.5,
+   "lower_if_ge": 1.5,
+   "last5": [
+    2.0,
+    0.0,
+    0.0,
+    0.0,
+    2.0
+   ],
+   "status": "Day-To-Day"
+  },
+  {
+   "league": "nba",
+   "game": "CHI @ ORL",
+   "start": "2026-12-11T00:00:00+00:00",
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "stat": "pra",
+   "proj": 26.61,
+   "fair": 26.5,
+   "higher_if_le": 24.5,
+   "lower_if_ge": 28.5,
+   "last5": [
+    24.0,
+    22.0,
+    30.0,
+    17.0,
+    59.0
+   ],
+   "status": "Day-To-Day"
+  },
+  {
+   "league": "nba",
+   "game": "CHI @ ORL",
+   "start": "2026-12-11T00:00:00+00:00",
    "player": "Matas Buzelis",
    "team": "CHI",
    "stat": "points",
-   "proj": 17.65,
-   "fair": 17.5,
-   "higher_if_le": 16.5,
-   "lower_if_ge": 19.5,
+   "proj": 16.64,
+   "fair": 16.5,
+   "higher_if_le": 15.5,
+   "lower_if_ge": 18.5,
    "last5": [
     8.0,
     16.0,
@@ -6760,7 +6860,7 @@
     22.0,
     24.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -6769,10 +6869,10 @@
    "player": "Matas Buzelis",
    "team": "CHI",
    "stat": "rebounds",
-   "proj": 5.48,
-   "fair": 5.5,
+   "proj": 5.15,
+   "fair": 4.5,
    "higher_if_le": 4.5,
-   "lower_if_ge": 6.5,
+   "lower_if_ge": 5.5,
    "last5": [
     4.0,
     4.0,
@@ -6780,7 +6880,7 @@
     7.0,
     5.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -6789,9 +6889,9 @@
    "player": "Matas Buzelis",
    "team": "CHI",
    "stat": "assists",
-   "proj": 2.01,
+   "proj": 1.89,
    "fair": 1.5,
-   "higher_if_le": 1.5,
+   "higher_if_le": 0.5,
    "lower_if_ge": 2.5,
    "last5": [
     3.0,
@@ -6800,7 +6900,7 @@
     0.0,
     0.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -6809,7 +6909,7 @@
    "player": "Matas Buzelis",
    "team": "CHI",
    "stat": "threes",
-   "proj": 2.32,
+   "proj": 2.19,
    "fair": 2.5,
    "higher_if_le": 1.5,
    "lower_if_ge": 2.5,
@@ -6820,7 +6920,7 @@
     2.0,
     0.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -6829,10 +6929,10 @@
    "player": "Matas Buzelis",
    "team": "CHI",
    "stat": "pra",
-   "proj": 25.18,
-   "fair": 25.5,
-   "higher_if_le": 23.5,
-   "lower_if_ge": 26.5,
+   "proj": 23.71,
+   "fair": 23.5,
+   "higher_if_le": 22.5,
+   "lower_if_ge": 25.5,
    "last5": [
     15.0,
     23.0,
@@ -6840,7 +6940,7 @@
     29.0,
     29.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -6849,10 +6949,10 @@
    "player": "Jalen Smith",
    "team": "CHI",
    "stat": "points",
-   "proj": 14.4,
-   "fair": 14.5,
-   "higher_if_le": 12.5,
-   "lower_if_ge": 16.5,
+   "proj": 13.58,
+   "fair": 13.5,
+   "higher_if_le": 11.5,
+   "lower_if_ge": 15.5,
    "last5": [
     2.0,
     13.0,
@@ -6860,7 +6960,7 @@
     9.0,
     11.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -6869,10 +6969,10 @@
    "player": "Jalen Smith",
    "team": "CHI",
    "stat": "rebounds",
-   "proj": 7.79,
-   "fair": 7.5,
-   "higher_if_le": 6.5,
-   "lower_if_ge": 8.5,
+   "proj": 7.31,
+   "fair": 6.5,
+   "higher_if_le": 5.5,
+   "lower_if_ge": 7.5,
    "last5": [
     5.0,
     10.0,
@@ -6880,7 +6980,7 @@
     12.0,
     6.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -6889,7 +6989,7 @@
    "player": "Jalen Smith",
    "team": "CHI",
    "stat": "assists",
-   "proj": 2.59,
+   "proj": 2.44,
    "fair": 2.5,
    "higher_if_le": 1.5,
    "lower_if_ge": 3.5,
@@ -6900,7 +7000,7 @@
     3.0,
     4.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -6909,8 +7009,8 @@
    "player": "Jalen Smith",
    "team": "CHI",
    "stat": "threes",
-   "proj": 2.36,
-   "fair": 2.5,
+   "proj": 2.23,
+   "fair": 1.5,
    "higher_if_le": 1.5,
    "lower_if_ge": 2.5,
    "last5": [
@@ -6920,7 +7020,7 @@
     2.0,
     1.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -6929,10 +7029,10 @@
    "player": "Jalen Smith",
    "team": "CHI",
    "stat": "pra",
-   "proj": 24.75,
-   "fair": 24.5,
-   "higher_if_le": 22.5,
-   "lower_if_ge": 26.5,
+   "proj": 23.3,
+   "fair": 23.5,
+   "higher_if_le": 21.5,
+   "lower_if_ge": 25.5,
    "last5": [
     8.0,
     27.0,
@@ -6940,7 +7040,7 @@
     24.0,
     21.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -6949,9 +7049,9 @@
    "player": "Buddy Hield",
    "team": "CHI",
    "stat": "points",
-   "proj": 14.18,
-   "fair": 14.5,
-   "higher_if_le": 12.5,
+   "proj": 13.37,
+   "fair": 13.5,
+   "higher_if_le": 11.5,
    "lower_if_ge": 15.5,
    "last5": [
     11.0,
@@ -6960,7 +7060,7 @@
     19.0,
     9.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -6969,7 +7069,7 @@
    "player": "Buddy Hield",
    "team": "CHI",
    "stat": "rebounds",
-   "proj": 4.14,
+   "proj": 3.88,
    "fair": 3.5,
    "higher_if_le": 2.5,
    "lower_if_ge": 4.5,
@@ -6980,7 +7080,7 @@
     6.0,
     4.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -6989,9 +7089,9 @@
    "player": "Buddy Hield",
    "team": "CHI",
    "stat": "assists",
-   "proj": 2.48,
+   "proj": 2.33,
    "fair": 1.5,
-   "higher_if_le": 1.5,
+   "higher_if_le": 0.5,
    "lower_if_ge": 2.5,
    "last5": [
     0.0,
@@ -7000,7 +7100,7 @@
     8.0,
     4.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -7009,10 +7109,10 @@
    "player": "Buddy Hield",
    "team": "CHI",
    "stat": "threes",
-   "proj": 3.48,
+   "proj": 3.28,
    "fair": 3.5,
    "higher_if_le": 2.5,
-   "lower_if_ge": 4.5,
+   "lower_if_ge": 3.5,
    "last5": [
     3.0,
     5.0,
@@ -7020,7 +7120,7 @@
     5.0,
     3.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -7029,10 +7129,10 @@
    "player": "Buddy Hield",
    "team": "CHI",
    "stat": "pra",
-   "proj": 20.83,
-   "fair": 20.5,
-   "higher_if_le": 18.5,
-   "lower_if_ge": 23.5,
+   "proj": 19.61,
+   "fair": 19.5,
+   "higher_if_le": 17.5,
+   "lower_if_ge": 21.5,
    "last5": [
     12.0,
     26.0,
@@ -7040,7 +7140,7 @@
     33.0,
     17.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -7049,9 +7149,9 @@
    "player": "Tre Jones",
    "team": "CHI",
    "stat": "points",
-   "proj": 13.59,
-   "fair": 13.5,
-   "higher_if_le": 12.5,
+   "proj": 12.81,
+   "fair": 12.5,
+   "higher_if_le": 11.5,
    "lower_if_ge": 14.5,
    "last5": [
     10.0,
@@ -7060,7 +7160,7 @@
     19.0,
     10.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -7069,9 +7169,9 @@
    "player": "Tre Jones",
    "team": "CHI",
    "stat": "rebounds",
-   "proj": 3.06,
+   "proj": 2.87,
    "fair": 2.5,
-   "higher_if_le": 2.5,
+   "higher_if_le": 1.5,
    "lower_if_ge": 3.5,
    "last5": [
     5.0,
@@ -7080,7 +7180,7 @@
     2.0,
     4.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -7089,10 +7189,10 @@
    "player": "Tre Jones",
    "team": "CHI",
    "stat": "assists",
-   "proj": 5.46,
-   "fair": 5.5,
-   "higher_if_le": 4.5,
-   "lower_if_ge": 6.5,
+   "proj": 5.15,
+   "fair": 4.5,
+   "higher_if_le": 3.5,
+   "lower_if_ge": 5.5,
    "last5": [
     6.0,
     1.0,
@@ -7100,7 +7200,7 @@
     8.0,
     8.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -7109,10 +7209,10 @@
    "player": "Tre Jones",
    "team": "CHI",
    "stat": "pra",
-   "proj": 22.14,
-   "fair": 22.5,
-   "higher_if_le": 20.5,
-   "lower_if_ge": 23.5,
+   "proj": 20.86,
+   "fair": 20.5,
+   "higher_if_le": 19.5,
+   "lower_if_ge": 22.5,
    "last5": [
     21.0,
     18.0,
@@ -7120,7 +7220,7 @@
     29.0,
     22.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -7129,7 +7229,7 @@
    "player": "Isaac Okoro",
    "team": "CHI",
    "stat": "points",
-   "proj": 7.39,
+   "proj": 6.97,
    "fair": 6.5,
    "higher_if_le": 5.5,
    "lower_if_ge": 7.5,
@@ -7140,7 +7240,7 @@
     4.0,
     10.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -7149,7 +7249,7 @@
    "player": "Isaac Okoro",
    "team": "CHI",
    "stat": "rebounds",
-   "proj": 3.09,
+   "proj": 2.9,
    "fair": 2.5,
    "higher_if_le": 1.5,
    "lower_if_ge": 3.5,
@@ -7160,7 +7260,7 @@
     2.0,
     3.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -7169,9 +7269,9 @@
    "player": "Isaac Okoro",
    "team": "CHI",
    "stat": "assists",
-   "proj": 1.98,
+   "proj": 1.86,
    "fair": 1.5,
-   "higher_if_le": 1.5,
+   "higher_if_le": 0.5,
    "lower_if_ge": 2.5,
    "last5": [
     2.0,
@@ -7180,7 +7280,7 @@
     1.0,
     0.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -7189,9 +7289,9 @@
    "player": "Isaac Okoro",
    "team": "CHI",
    "stat": "threes",
-   "proj": 1.02,
+   "proj": 0.96,
    "fair": 0.5,
-   "higher_if_le": 0.5,
+   "higher_if_le": null,
    "lower_if_ge": 1.5,
    "last5": [
     0.0,
@@ -7200,7 +7300,7 @@
     0.0,
     1.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -7209,10 +7309,10 @@
    "player": "Isaac Okoro",
    "team": "CHI",
    "stat": "pra",
-   "proj": 12.46,
+   "proj": 11.73,
    "fair": 11.5,
-   "higher_if_le": 10.5,
-   "lower_if_ge": 13.5,
+   "higher_if_le": 9.5,
+   "lower_if_ge": 12.5,
    "last5": [
     7.0,
     8.0,
@@ -7220,7 +7320,7 @@
     7.0,
     13.0
    ],
-   "status": "+10% with teammates out"
+   "status": "+3% with teammates out"
   },
   {
    "league": "nba",
@@ -8029,7 +8129,7 @@
    "player": "Pascal Siakam",
    "team": "IND",
    "stat": "points",
-   "proj": 23.76,
+   "proj": 23.75,
    "fair": 23.5,
    "higher_if_le": 22.5,
    "lower_if_ge": 25.5,
@@ -8509,7 +8609,7 @@
    "player": "Joel Embiid",
    "team": "PHI",
    "stat": "points",
-   "proj": 21.41,
+   "proj": 21.42,
    "fair": 21.5,
    "higher_if_le": 19.5,
    "lower_if_ge": 23.5,
@@ -8729,7 +8829,7 @@
    "player": "Tyrese Maxey",
    "team": "PHI",
    "stat": "rebounds",
-   "proj": 3.59,
+   "proj": 3.6,
    "fair": 3.5,
    "higher_if_le": 2.5,
    "lower_if_ge": 4.5,
@@ -9770,7 +9870,7 @@
    "team": "DET",
    "stat": "pra",
    "proj": 18.0,
-   "fair": 17.5,
+   "fair": 18.5,
    "higher_if_le": 16.5,
    "lower_if_ge": 19.5,
    "last5": [
@@ -9969,7 +10069,7 @@
    "player": "Julius Randle",
    "team": "BKN",
    "stat": "pra",
-   "proj": 34.67,
+   "proj": 34.66,
    "fair": 34.5,
    "higher_if_le": 32.5,
    "lower_if_ge": 36.5,
@@ -11389,7 +11489,7 @@
    "player": "Bam Adebayo",
    "team": "MIA",
    "stat": "points",
-   "proj": 19.92,
+   "proj": 19.91,
    "fair": 19.5,
    "higher_if_le": 17.5,
    "lower_if_ge": 21.5,
@@ -12549,7 +12649,7 @@
    "player": "Jaylon Tyson",
    "team": "CLE",
    "stat": "pra",
-   "proj": 14.57,
+   "proj": 14.56,
    "fair": 14.5,
    "higher_if_le": 12.5,
    "lower_if_ge": 16.5,
@@ -13729,7 +13829,7 @@
    "player": "Ja'Kobe Walter",
    "team": "TOR",
    "stat": "pra",
-   "proj": 16.81,
+   "proj": 16.8,
    "fair": 16.5,
    "higher_if_le": 15.5,
    "lower_if_ge": 18.5,
@@ -15510,7 +15610,7 @@
    "team": "PHX",
    "stat": "pra",
    "proj": 23.0,
-   "fair": 22.5,
+   "fair": 23.5,
    "higher_if_le": 21.5,
    "lower_if_ge": 24.5,
    "last5": [
@@ -16569,7 +16669,7 @@
    "player": "Yaxel Lendeborg",
    "team": "GS",
    "stat": "points",
-   "proj": 18.26,
+   "proj": 18.25,
    "fair": 18.5,
    "higher_if_le": 16.5,
    "lower_if_ge": 20.5,
@@ -19429,7 +19529,7 @@
    "player": "Emanuel Sharp",
    "team": "SAC",
    "stat": "threes",
-   "proj": 1.31,
+   "proj": 1.32,
    "fair": 1.5,
    "higher_if_le": 0.5,
    "lower_if_ge": 1.5,
@@ -19469,7 +19569,7 @@
    "player": "Leaky Black",
    "team": "SAC",
    "stat": "points",
-   "proj": 3.72,
+   "proj": 3.73,
    "fair": 2.5,
    "higher_if_le": 1.5,
    "lower_if_ge": 3.5,
@@ -20349,7 +20449,7 @@
    "player": "Darius Garland",
    "team": "LAC",
    "stat": "points",
-   "proj": 17.39,
+   "proj": 17.4,
    "fair": 17.5,
    "higher_if_le": 15.5,
    "lower_if_ge": 18.5,
@@ -20749,7 +20849,7 @@
    "player": "Kris Dunn",
    "team": "LAC",
    "stat": "points",
-   "proj": 5.63,
+   "proj": 5.64,
    "fair": 5.5,
    "higher_if_le": 3.5,
    "lower_if_ge": 6.5,
@@ -22089,7 +22189,7 @@
    "player": "Jordan Mason",
    "team": "MIN",
    "stat": "rush_yds",
-   "proj": 51.04,
+   "proj": 51.03,
    "fair": 51.5,
    "higher_if_le": 46.5,
    "lower_if_ge": 55.5,
@@ -22309,7 +22409,7 @@
    "player": "Jordan Addison",
    "team": "MIN",
    "stat": "rec_yds",
-   "proj": 37.54,
+   "proj": 37.53,
    "fair": 37.5,
    "higher_if_le": 31.5,
    "lower_if_ge": 43.5,
@@ -22386,26 +22486,9 @@
  "warnings": [
   "NBA: 2 game(s) reused prop lines fetched earlier (saves Odds API credits); re-check prices in the app.",
   "NBA: Ty Jerome is Day-To-Day: props held back until his status is clear",
-  "NBA: Cedric Coward is Day-To-Day: props held back until his status is clear",
-  "NFL: Prop lines reused from 2026-12-07 11:54 UTC to save Odds API credits; re-check prices in the app.",
-  "NFL: no match on this slate for Jaxon Smith-Njigba (rec_yds)",
-  "NFL: no match on this slate for CeeDee Lamb (rec_yds)",
-  "NFL: no match on this slate for George Pickens (rec_yds)",
-  "NFL: no match on this slate for Cooper Kupp (rec_yds)",
-  "NFL: no match on this slate for AJ Barner (rec_yds)",
-  "NFL: no match on this slate for Ryan Flournoy (rec_yds)",
-  "NFL: no match on this slate for Rashid Shaheed (rec_yds)",
-  "NFL: no match on this slate for Brevyn Spann-Ford (rec_yds)",
-  "NFL: no match on this slate for Zach Charbonnet (rec_yds)",
-  "NFL: no match on this slate for Javonte Williams (rec_yds)",
-  "NFL: no match on this slate for Tory Horton (rec_yds)",
-  "NFL: no match on this slate for Zach Charbonnet (rush_yds)",
-  "NFL: no match on this slate for Javonte Williams (rush_yds)",
-  "NFL: not enough games for Emanuel Wilson rush_yds",
-  "NFL: no match on this slate for Dak Prescott (rush_yds)",
-  "NFL: ... and 34 more"
+  "NBA: Cedric Coward is Day-To-Day: props held back until his status is clear"
  ],
- "generated": "2026-12-08T07:03:16+00:00",
+ "generated": "2026-12-08T09:56:31+00:00",
  "bankroll": 500.0,
  "counts": {
   "best": 0,

@@ -1,0 +1,77 @@
+kind,game,selection,line,dk_odds,p_model,p_market,p_blend,ev
+ML,SA @ MEM,MEM ML,,322.0,0.3348,0.2104,0.2171,-0.0837
+ML,SA @ MEM,SA ML,,-410.0,0.6652,0.7896,0.7829,-0.0262
+Spread,SA @ MEM,MEM +9.5,9.5,-105.0,0.6150,0.4884,0.4921,-0.0393
+Spread,SA @ MEM,SA -9.5,-9.5,-115.0,0.3850,0.5116,0.5079,-0.0504
+Total,SA @ MEM,Over 216.5,216.5,-115.0,0.6649,0.5116,0.5153,-0.0366
+Total,SA @ MEM,Under 216.5,216.5,-105.0,0.3351,0.4884,0.4847,-0.0537
+Prop,SA @ MEM,Cam Spencer over 6.5 assists,6.5,-146,,,0.5562,-0.0628
+Prop,SA @ MEM,Cam Spencer under 6.5 assists,6.5,111,,,0.4438,-0.0636
+Prop,SA @ MEM,Stephon Castle over 6.5 assists,6.5,109,,,0.4835,0.0105
+Prop,SA @ MEM,Stephon Castle under 6.5 assists,6.5,-144,,,0.5165,-0.1248
+Prop,SA @ MEM,De'Aaron Fox over 5.5 assists,5.5,-109,,,0.4946,-0.0516
+Prop,SA @ MEM,De'Aaron Fox under 5.5 assists,5.5,-121,,,0.5054,-0.0770
+Prop,SA @ MEM,Dylan Harper over 4.5 assists,4.5,120,,,0.4244,-0.0663
+Prop,SA @ MEM,Dylan Harper under 4.5 assists,4.5,-158,,,0.5756,-0.0601
+Prop,SA @ MEM,Victor Wembanyama over 3.5 assists,3.5,126,,,0.4041,-0.0868
+Prop,SA @ MEM,Victor Wembanyama under 3.5 assists,3.5,-167,,,0.5959,-0.0472
+Prop,SA @ MEM,Devin Vassell over 2.5 assists,2.5,-104,,,0.5022,-0.0149
+Prop,SA @ MEM,Devin Vassell under 2.5 assists,2.5,-127,,,0.4978,-0.1102
+Prop,SA @ MEM,Kris Murray over 1.5 assists,1.5,-132,,,0.5359,-0.0582
+Prop,SA @ MEM,Kris Murray under 1.5 assists,1.5,100,,,0.4641,-0.0717
+Prop,SA @ MEM,Julian Champagnie over 1.5 assists,1.5,113,,,0.4386,-0.0657
+Prop,SA @ MEM,Julian Champagnie under 1.5 assists,1.5,-149,,,0.5614,-0.0619
+Prop,SA @ MEM,Jaylen Wells over 1.5 assists,1.5,125,,,0.4084,-0.0811
+Prop,SA @ MEM,Jaylen Wells under 1.5 assists,1.5,-166,,,0.5916,-0.0520
+Prop,SA @ MEM,Victor Wembanyama over 30.5 points,30.5,-112,,,0.4932,-0.0664
+Prop,SA @ MEM,Victor Wembanyama under 30.5 points,30.5,-113,,,0.5068,-0.0448
+Prop,SA @ MEM,Dylan Harper over 19.5 points,19.5,-103,,,0.4777,-0.0584
+Prop,SA @ MEM,Dylan Harper under 19.5 points,19.5,-124,,,0.5223,-0.0566
+Prop,SA @ MEM,Stephon Castle over 16.5 points,16.5,-105,,,0.4882,-0.0468
+Prop,SA @ MEM,Stephon Castle under 16.5 points,16.5,-121,,,0.5118,-0.0653
+Prop,SA @ MEM,Cam Spencer over 16.5 points,16.5,-104,,,0.4717,-0.0747
+Prop,SA @ MEM,Cam Spencer under 16.5 points,16.5,-123,,,0.5283,-0.0422
+Prop,SA @ MEM,De'Aaron Fox over 13.5 points,13.5,-107,,,0.5064,-0.0204
+Prop,SA @ MEM,De'Aaron Fox under 13.5 points,13.5,-119,,,0.4936,-0.0916
+Prop,SA @ MEM,Devin Vassell over 11.5 points,11.5,-106,,,0.4826,-0.0622
+Prop,SA @ MEM,Devin Vassell under 11.5 points,11.5,-121,,,0.5174,-0.0549
+Prop,SA @ MEM,Jaylen Wells over 9.5 points,9.5,-126,,,0.5214,-0.0647
+Prop,SA @ MEM,Jaylen Wells under 9.5 points,9.5,-101,,,0.4786,-0.0476
+Prop,SA @ MEM,Isaiah Stewart over 9.5 points,9.5,-101,,,0.4719,-0.0609
+Prop,SA @ MEM,Isaiah Stewart under 9.5 points,9.5,-126,,,0.5281,-0.0528
+Prop,SA @ MEM,Zach Edey over 8.5 points,8.5,-116,,,0.4765,-0.1128
+Prop,SA @ MEM,Zach Edey under 8.5 points,8.5,-110,,,0.5235,-0.0005
+Prop,SA @ MEM,Julian Champagnie over 8.5 points,8.5,-106,,,0.4739,-0.0790
+Prop,SA @ MEM,Julian Champagnie under 8.5 points,8.5,-120,,,0.5261,-0.0355
+Prop,SA @ MEM,Taylor Hendricks over 7.5 points,7.5,-111,,,0.4954,-0.0582
+Prop,SA @ MEM,Taylor Hendricks under 7.5 points,7.5,-114,,,0.5046,-0.0528
+Prop,SA @ MEM,Keldon Johnson over 7.5 points,7.5,102,,,0.4700,-0.0505
+Prop,SA @ MEM,Keldon Johnson under 7.5 points,7.5,-130,,,0.5300,-0.0624
+Prop,SA @ MEM,Kris Murray over 6.5 points,6.5,100,,,0.4644,-0.0713
+Prop,SA @ MEM,Kris Murray under 6.5 points,6.5,-127,,,0.5356,-0.0426
+Prop,SA @ MEM,Victor Wembanyama over 11.5 rebounds,11.5,-141,,,0.5541,-0.0529
+Prop,SA @ MEM,Victor Wembanyama under 11.5 rebounds,11.5,107,,,0.4459,-0.0771
+Prop,SA @ MEM,Zach Edey over 7.5 rebounds,7.5,100,,,0.4700,-0.0599
+Prop,SA @ MEM,Zach Edey under 7.5 rebounds,7.5,-131,,,0.5300,-0.0655
+Prop,SA @ MEM,Stephon Castle over 5.5 rebounds,5.5,104,,,0.4610,-0.0596
+Prop,SA @ MEM,Stephon Castle under 5.5 rebounds,5.5,-137,,,0.5390,-0.0676
+Prop,SA @ MEM,Dylan Harper over 4.5 rebounds,4.5,-126,,,0.5221,-0.0635
+Prop,SA @ MEM,Dylan Harper under 4.5 rebounds,4.5,-105,,,0.4779,-0.0670
+Prop,SA @ MEM,Isaiah Stewart over 4.5 rebounds,4.5,112,,,0.4552,-0.0350
+Prop,SA @ MEM,Isaiah Stewart under 4.5 rebounds,4.5,-147,,,0.5448,-0.0846
+Prop,SA @ MEM,Keldon Johnson over 4.5 rebounds,4.5,116,,,0.4206,-0.0915
+Prop,SA @ MEM,Keldon Johnson under 4.5 rebounds,4.5,-153,,,0.5794,-0.0419
+Prop,SA @ MEM,Kris Murray over 4.5 rebounds,4.5,122,,,0.4306,-0.0440
+Prop,SA @ MEM,Kris Murray under 4.5 rebounds,4.5,-161,,,0.5694,-0.0770
+Prop,SA @ MEM,Julian Champagnie over 3.5 rebounds,3.5,-159,,,0.5856,-0.0461
+Prop,SA @ MEM,Julian Champagnie under 3.5 rebounds,3.5,120,,,0.4144,-0.0883
+Prop,SA @ MEM,De'Aaron Fox over 3.5 rebounds,3.5,-140,,,0.5473,-0.0617
+Prop,SA @ MEM,De'Aaron Fox under 3.5 rebounds,3.5,106,,,0.4527,-0.0675
+Prop,SA @ MEM,Taylor Hendricks over 3.5 rebounds,3.5,-122,,,0.5234,-0.0477
+Prop,SA @ MEM,Taylor Hendricks under 3.5 rebounds,3.5,-107,,,0.4766,-0.0779
+Prop,SA @ MEM,Cam Spencer over 3.5 rebounds,3.5,-121,,,0.5016,-0.0838
+Prop,SA @ MEM,Cam Spencer under 3.5 rebounds,3.5,-109,,,0.4984,-0.0444
+Prop,SA @ MEM,Devin Vassell over 3.5 rebounds,3.5,-119,,,0.5243,-0.0351
+Prop,SA @ MEM,Devin Vassell under 3.5 rebounds,3.5,-111,,,0.4757,-0.0957
+Prop,SA @ MEM,Jaylen Wells over 3.5 rebounds,3.5,121,,,0.4233,-0.0645
+Prop,SA @ MEM,Jaylen Wells under 3.5 rebounds,3.5,-159,,,0.5767,-0.0606

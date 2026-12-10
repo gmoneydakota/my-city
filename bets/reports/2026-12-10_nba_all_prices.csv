@@ -1,0 +1,161 @@
+kind,game,selection,line,dk_odds,p_model,p_market,p_blend,ev
+ML,NY @ CHA,CHA ML,,165.0,0.3652,0.3542,0.3548,-0.0598
+ML,NY @ CHA,NY ML,,-197.0,0.6348,0.6458,0.6452,-0.0272
+Spread,NY @ CHA,CHA +4.5,4.5,-105.0,0.4984,0.4884,0.4887,-0.0459
+Spread,NY @ CHA,NY -4.5,-4.5,-115.0,0.5016,0.5116,0.5113,-0.0441
+Total,NY @ CHA,Over 207.5,207.5,-110.0,0.5655,0.5000,0.5016,-0.0425
+Total,NY @ CHA,Under 207.5,207.5,-110.0,0.4345,0.5000,0.4984,-0.0485
+ML,CHI @ ORL,ORL ML,,-344.0,0.6331,0.7597,0.7529,-0.0282
+ML,CHI @ ORL,CHI ML,,276.0,0.3669,0.2403,0.2471,-0.0709
+Spread,CHI @ ORL,ORL -7.5,-7.5,-116.0,0.4101,0.5139,0.5109,-0.0486
+Spread,CHI @ ORL,CHI +7.5,7.5,-104.0,0.5899,0.4861,0.4891,-0.0406
+Total,CHI @ ORL,Over 220.5,220.5,-110.0,0.6416,0.5000,0.5034,-0.0390
+Total,CHI @ ORL,Under 220.5,220.5,-110.0,0.3584,0.5000,0.4966,-0.0519
+ML,IND @ WSH,WSH ML,,171.0,0.3577,0.3454,0.3460,-0.0622
+ML,IND @ WSH,IND ML,,-205.0,0.6423,0.6546,0.6540,-0.0270
+Spread,IND @ WSH,WSH +5.5,5.5,-115.0,0.5206,0.5116,0.5119,-0.0430
+Spread,IND @ WSH,IND -5.5,-5.5,-105.0,0.4794,0.4884,0.4881,-0.0470
+Total,IND @ WSH,Over 232.5,232.5,-114.0,0.4226,0.5093,0.5072,-0.0479
+Total,IND @ WSH,Under 232.5,232.5,-106.0,0.5774,0.4907,0.4928,-0.0423
+ML,DET @ PHI,PHI ML,,-205.0,0.5285,0.6546,0.6478,-0.0362
+ML,DET @ PHI,DET ML,,171.0,0.4715,0.3454,0.3522,-0.0456
+Spread,DET @ PHI,PHI -5.5,-5.5,-108.0,0.3652,0.4954,0.4916,-0.0532
+Spread,DET @ PHI,DET +5.5,5.5,-112.0,0.6348,0.5046,0.5084,-0.0376
+Total,DET @ PHI,Over 214.5,214.5,-115.0,0.5935,0.5104,0.5124,-0.0420
+Total,DET @ PHI,Under 214.5,214.5,-106.0,0.4065,0.4896,0.4876,-0.0524
+ML,NO @ BKN,BKN ML,,-116.0,0.4870,0.5164,0.5148,-0.0414
+ML,NO @ BKN,NO ML,,-102.0,0.5130,0.4836,0.4852,-0.0391
+Spread,NO @ BKN,BKN -1.5,-1.5,-105.0,0.4419,0.4884,0.4870,-0.0491
+Spread,NO @ BKN,NO +1.5,1.5,-115.0,0.5581,0.5116,0.5130,-0.0410
+Total,NO @ BKN,Over 231.5,231.5,-110.0,0.5687,0.5000,0.5016,-0.0423
+Total,NO @ BKN,Under 231.5,231.5,-110.0,0.4313,0.5000,0.4984,-0.0486
+ML,CLE @ MIA,MIA ML,,-130.0,0.5464,0.5454,0.5455,-0.0350
+ML,CLE @ MIA,CLE ML,,110.0,0.4536,0.4546,0.4545,-0.0455
+Spread,CLE @ MIA,MIA -1.5,-1.5,-113.0,0.5012,0.5070,0.5068,-0.0447
+Spread,CLE @ MIA,CLE +1.5,1.5,-107.0,0.4988,0.4930,0.4932,-0.0459
+Total,CLE @ MIA,Over 235.5,235.5,-112.0,0.5820,0.5046,0.5065,-0.0413
+Total,CLE @ MIA,Under 235.5,235.5,-108.0,0.4180,0.4954,0.4935,-0.0495
+ML,TOR @ MIL,MIL ML,,227.0,0.3764,0.2811,0.2863,-0.0638
+ML,TOR @ MIL,TOR ML,,-277.0,0.6236,0.7189,0.7137,-0.0286
+Spread,TOR @ MIL,MIL +6.5,6.5,-112.0,0.5702,0.5046,0.5065,-0.0412
+Spread,TOR @ MIL,TOR -6.5,-6.5,-108.0,0.4298,0.4954,0.4935,-0.0496
+Total,TOR @ MIL,Over 226.5,226.5,-110.0,0.5610,0.5000,0.5015,-0.0427
+Total,TOR @ MIL,Under 226.5,226.5,-110.0,0.4390,0.5000,0.4985,-0.0482
+ML,POR @ DAL,DAL ML,,-119.0,0.5400,0.5234,0.5243,-0.0351
+ML,POR @ DAL,POR ML,,101.0,0.4600,0.4766,0.4757,-0.0438
+Spread,POR @ DAL,DAL -1.5,-1.5,-110.0,0.4947,0.5000,0.4998,-0.0457
+Spread,POR @ DAL,POR +1.5,1.5,-110.0,0.5053,0.5000,0.5002,-0.0452
+Total,POR @ DAL,Over 226.5,226.5,-107.0,0.4443,0.4930,0.4919,-0.0484
+Total,POR @ DAL,Under 226.5,226.5,-113.0,0.5557,0.5070,0.5081,-0.0422
+ML,OKC @ PHX,PHX ML,,141.0,0.4543,0.3911,0.3945,-0.0492
+ML,OKC @ PHX,OKC ML,,-169.0,0.5457,0.6089,0.6055,-0.0362
+Spread,OKC @ PHX,PHX +3.5,3.5,-112.0,0.5596,0.5046,0.5062,-0.0418
+Spread,OKC @ PHX,OKC -3.5,-3.5,-108.0,0.4404,0.4954,0.4938,-0.0490
+Total,OKC @ PHX,Over 220.5,220.5,-113.0,0.5768,0.5070,0.5086,-0.0412
+Total,OKC @ PHX,Under 220.5,220.5,-107.0,0.4232,0.4930,0.4914,-0.0494
+ML,DEN @ GS,GS ML,,-103.0,0.6062,0.4860,0.4925,-0.0294
+ML,DEN @ GS,DEN ML,,-115.0,0.3938,0.5140,0.5075,-0.0511
+Spread,DEN @ GS,GS +1.5,1.5,-114.0,0.6491,0.5093,0.5133,-0.0364
+Spread,DEN @ GS,DEN -1.5,-1.5,-106.0,0.3509,0.4907,0.4867,-0.0542
+Total,DEN @ GS,Over 231.5,231.5,-110.0,0.3641,0.5000,0.4967,-0.0517
+Total,DEN @ GS,Under 231.5,231.5,-110.0,0.6359,0.5000,0.5033,-0.0392
+ML,UTAH @ LAL,LAL ML,,-239.0,0.4423,0.6885,0.6752,-0.0423
+ML,UTAH @ LAL,UTAH ML,,198.0,0.5577,0.3115,0.3248,-0.0320
+Spread,UTAH @ LAL,LAL -6.5,-6.5,-110.0,0.2621,0.5000,0.4931,-0.0586
+Spread,UTAH @ LAL,UTAH +6.5,6.5,-110.0,0.7379,0.5000,0.5069,-0.0323
+Total,UTAH @ LAL,Over 222.5,222.5,-110.0,0.5807,0.5000,0.5019,-0.0418
+Total,UTAH @ LAL,Under 222.5,222.5,-110.0,0.4193,0.5000,0.4981,-0.0492
+ML,MIN @ SAC,SAC ML,,331.0,0.1899,0.2051,0.2043,-0.1194
+ML,MIN @ SAC,MIN ML,,-424.0,0.8101,0.7949,0.7957,-0.0167
+Spread,MIN @ SAC,SAC +9.5,9.5,-110.0,0.4367,0.5000,0.4982,-0.0490
+Spread,MIN @ SAC,MIN -9.5,-9.5,-110.0,0.5633,0.5000,0.5018,-0.0420
+Total,MIN @ SAC,Over 217.5,217.5,-105.0,0.5958,0.4884,0.4910,-0.0414
+Total,MIN @ SAC,Under 217.5,217.5,-115.0,0.4042,0.5116,0.5090,-0.0483
+ML,HOU @ LAC,LAC ML,,322.0,0.2515,0.2104,0.2126,-0.1027
+ML,HOU @ LAC,HOU ML,,-410.0,0.7485,0.7896,0.7874,-0.0206
+Spread,HOU @ LAC,LAC +8.5,8.5,-105.0,0.4893,0.4873,0.4873,-0.0485
+Spread,HOU @ LAC,HOU -8.5,-8.5,-116.0,0.5107,0.5127,0.5127,-0.0454
+Total,HOU @ LAC,Over 221.5,221.5,-113.0,0.5882,0.5070,0.5089,-0.0407
+Total,HOU @ LAC,Under 221.5,221.5,-107.0,0.4118,0.4930,0.4911,-0.0500
+ML,SA VS BOS,BOS ML,,124.0,0.4658,0.4232,0.4255,-0.0468
+ML,SA VS BOS,SA ML,,-148.0,0.5342,0.5768,0.5745,-0.0374
+Spread,SA VS BOS,BOS +2.5,2.5,-115.0,0.5411,0.5116,0.5125,-0.0419
+Spread,SA VS BOS,SA -2.5,-2.5,-105.0,0.4589,0.4884,0.4875,-0.0481
+Total,SA VS BOS,Over 211.5,211.5,-108.0,0.6147,0.4954,0.4982,-0.0405
+Total,SA VS BOS,Under 211.5,211.5,-112.0,0.3853,0.5046,0.5018,-0.0502
+Prop,CHA @ WSH,Dennis Schroder over 6.5 points,6.5,-131,,,0.5359,-0.0549
+Prop,CHA @ WSH,Dennis Schroder under 6.5 points,6.5,103,,,0.4641,-0.0580
+Prop,CHA @ WSH,Naz Reid over 15.5 points,15.5,-117,,,0.5113,-0.0517
+Prop,CHA @ WSH,Naz Reid under 15.5 points,15.5,-109,,,0.4887,-0.0629
+Prop,NY @ MIA,Josh Hart over 9.5 points,9.5,-123,,,0.5173,-0.0621
+Prop,NY @ MIA,Josh Hart under 9.5 points,9.5,-104,,,0.4827,-0.0532
+Prop,CHA @ WSH,Coby White over 19.5 points,19.5,-105,,,0.4899,-0.0435
+Prop,CHA @ WSH,Coby White under 19.5 points,19.5,-121,,,0.5101,-0.0684
+Prop,CHA @ WSH,Brandon Miller over 18.5 points,18.5,-114,,,0.4994,-0.0625
+Prop,CHA @ WSH,Brandon Miller under 18.5 points,18.5,-112,,,0.5006,-0.0525
+Prop,CHA @ WSH,Grayson Allen over 11.5 points,11.5,-118,,,0.5063,-0.0646
+Prop,CHA @ WSH,Grayson Allen under 11.5 points,11.5,-108,,,0.4937,-0.0492
+Prop,NY @ MIA,Jalen Brunson over 27.5 points,27.5,-109,,,0.4954,-0.0502
+Prop,NY @ MIA,Jalen Brunson under 27.5 points,27.5,-117,,,0.5046,-0.0640
+Prop,NY @ MIA,Karl-Anthony Towns over 20.5 points,20.5,-114,,,0.5075,-0.0473
+Prop,NY @ MIA,Karl-Anthony Towns under 20.5 points,20.5,-112,,,0.4925,-0.0678
+Prop,CHA @ WSH,Grant Williams over 6.5 points,6.5,100,,,0.4851,-0.0298
+Prop,CHA @ WSH,Grant Williams under 6.5 points,6.5,-127,,,0.5149,-0.0797
+Prop,NY @ MIA,Landry Shamet over 11.5 points,11.5,100,,,0.4942,-0.0116
+Prop,NY @ MIA,Landry Shamet under 11.5 points,11.5,-127,,,0.5058,-0.0959
+Prop,NY @ MIA,Mikal Bridges over 12.5 points,12.5,100,,,0.4716,-0.0567
+Prop,NY @ MIA,Mikal Bridges under 12.5 points,12.5,-127,,,0.5284,-0.0556
+Prop,CHA @ WSH,Moussa Diabate over 8.5 points,8.5,106,,,0.4630,-0.0462
+Prop,CHA @ WSH,Moussa Diabate under 8.5 points,8.5,-135,,,0.5370,-0.0652
+Prop,HOU @ CHI,Tre Jones over 10.5 points,10.5,-121,,,0.4924,-0.1006
+Prop,HOU @ CHI,Tre Jones under 10.5 points,10.5,-106,,,0.5076,-0.0136
+Prop,ORL @ PHI,Wendell Carter Jr. over 11.5 points,11.5,-113,,,0.4949,-0.0671
+Prop,ORL @ PHI,Wendell Carter Jr. under 11.5 points,11.5,-113,,,0.5051,-0.0480
+Prop,ORL @ PHI,Goga Bitadze over 7.5 points,7.5,-122,,,0.4856,-0.1163
+Prop,ORL @ PHI,Goga Bitadze under 7.5 points,7.5,-104,,,0.5144,0.0090
+Prop,HOU @ CHI,Matas Buzelis over 16.5 points,16.5,-104,,,0.4781,-0.0622
+Prop,HOU @ CHI,Matas Buzelis under 16.5 points,16.5,-123,,,0.5219,-0.0537
+Prop,HOU @ CHI,Nic Claxton over 5.5 points,5.5,-119,,,0.5366,-0.0124
+Prop,HOU @ CHI,Nic Claxton under 5.5 points,5.5,-107,,,0.4634,-0.1036
+Prop,HOU @ CHI,Jalen Smith over 12.5 points,12.5,-107,,,0.4775,-0.0762
+Prop,HOU @ CHI,Jalen Smith under 12.5 points,12.5,-119,,,0.5225,-0.0384
+Prop,ORL @ PHI,Tristan da Silva over 11.5 points,11.5,-112,,,0.5184,-0.0187
+Prop,ORL @ PHI,Tristan da Silva under 11.5 points,11.5,-114,,,0.4816,-0.0960
+Prop,ORL @ PHI,Anthony Black over 12.5 points,12.5,-118,,,0.5111,-0.0557
+Prop,ORL @ PHI,Anthony Black under 12.5 points,12.5,-108,,,0.4889,-0.0584
+Prop,HOU @ CHI,Isaac Okoro over 6.5 points,6.5,-126,,,0.5250,-0.0584
+Prop,HOU @ CHI,Isaac Okoro under 6.5 points,6.5,-101,,,0.4750,-0.0547
+Prop,ORL @ PHI,Jalen Suggs over 10.5 points,10.5,-127,,,0.5206,-0.0696
+Prop,ORL @ PHI,Jalen Suggs under 10.5 points,10.5,-101,,,0.4794,-0.0458
+Prop,ORL @ PHI,Franz Wagner over 25.5 points,25.5,-123,,,0.5195,-0.0582
+Prop,ORL @ PHI,Franz Wagner under 25.5 points,25.5,-104,,,0.4805,-0.0575
+Prop,ORL @ PHI,Desmond Bane over 18.5 points,18.5,-121,,,0.5110,-0.0667
+Prop,ORL @ PHI,Desmond Bane under 18.5 points,18.5,-105,,,0.4890,-0.0452
+Prop,HOU @ CHI,Norman Powell over 15.5 points,15.5,-121,,,0.5212,-0.0480
+Prop,HOU @ CHI,Norman Powell under 15.5 points,15.5,-106,,,0.4788,-0.0695
+Prop,ORL @ PHI,LeBron James over 17.5 points,17.5,-109,,,0.4945,-0.0518
+Prop,ORL @ PHI,LeBron James under 17.5 points,17.5,-117,,,0.5055,-0.0625
+Prop,ORL @ PHI,Tyrese Maxey over 22.5 points,22.5,-118,,,0.4928,-0.0896
+Prop,ORL @ PHI,Tyrese Maxey under 22.5 points,22.5,-108,,,0.5072,-0.0231
+Prop,ORL @ PHI,Anfernee Simons over 7.5 points,7.5,-124,,,0.5291,-0.0443
+Prop,ORL @ PHI,Anfernee Simons under 7.5 points,7.5,-103,,,0.4709,-0.0718
+Prop,ORL @ PHI,VJ Edgecombe over 12.5 points,12.5,-127,,,0.5362,-0.0416
+Prop,ORL @ PHI,VJ Edgecombe under 12.5 points,12.5,-101,,,0.4638,-0.0770
+Prop,ORL @ PHI,Kentavious Caldwell-Pope over 5.5 points,5.5,-113,,,0.5084,-0.0418
+Prop,ORL @ PHI,Kentavious Caldwell-Pope under 5.5 points,5.5,-113,,,0.4916,-0.0733
+Prop,DET @ IND,Isaiah Joe over 16.5 points,16.5,-109,,,0.5056,-0.0305
+Prop,DET @ IND,Isaiah Joe under 16.5 points,16.5,-117,,,0.4944,-0.0831
+Prop,DET @ IND,John Collins over 13.5 points,13.5,-103,,,0.4783,-0.0573
+Prop,DET @ IND,John Collins under 13.5 points,13.5,-123,,,0.5217,-0.0542
+Prop,DET @ IND,Ausar Thompson over 12.5 points,12.5,-104,,,0.4806,-0.0574
+Prop,DET @ IND,Ausar Thompson under 12.5 points,12.5,-122,,,0.5194,-0.0548
+Prop,DET @ IND,Kevin Huerter over 10.5 points,10.5,-108,,,0.4685,-0.0976
+Prop,DET @ IND,Kevin Huerter under 10.5 points,10.5,-118,,,0.5315,-0.0181
+Prop,ORL @ PHI,Joel Embiid over 22.5 points,22.5,-120,,,0.5213,-0.0443
+Prop,ORL @ PHI,Joel Embiid under 22.5 points,22.5,-107,,,0.4787,-0.0739
+Prop,ORL @ PHI,Dominick Barlow over 8.5 points,8.5,-118,,,0.4874,-0.0995
+Prop,ORL @ PHI,Dominick Barlow under 8.5 points,8.5,-108,,,0.5126,-0.0128
+Prop,DET @ IND,Duncan Robinson over 12.5 points,12.5,-126,,,0.5267,-0.0553
+Prop,DET @ IND,Duncan Robinson under 12.5 points,12.5,-101,,,0.4733,-0.0580
+Prop,DET @ IND,Daniss Jenkins over 15.5 points,15.5,-110,,,0.4861,-0.0719
+Prop,DET @ IND,Daniss Jenkins under 15.5 points,15.5,-116,,,0.5139,-0.0432

@@ -3,7 +3,7 @@ KC @ CIN,CIN,Joe Burrow,pass_yds,264.63,106.47,264.5,247.5,281.5,
 KC @ CIN,CIN,Joe Burrow,pass_tds,1.95,1.44,1.5,1.5,2.5,
 KC @ CIN,CIN,Joe Burrow,rush_yds,9.10,10.75,5.5,3.5,7.5,
 KC @ CIN,CIN,Ja'Marr Chase,rec_yds,92.07,73.26,92.5,79.5,104.5,
-KC @ CIN,CIN,Ja'Marr Chase,receptions,6.69,3.54,6.5,5.5,7.5,
+KC @ CIN,CIN,Ja'Marr Chase,receptions,6.70,3.54,6.5,5.5,7.5,
 KC @ CIN,CIN,Ja'Marr Chase,anytime_td,0.40,0.64,36% (+177),,,
 KC @ CIN,CIN,Chase Brown,rush_yds,37.29,25.29,37.5,32.5,41.5,
 KC @ CIN,CIN,Chase Brown,rec_yds,25.13,18.66,25.5,21.5,28.5,
@@ -86,20 +86,20 @@ ATL @ CLE,ATL,Zachariah Branch,receptions,1.26,1.32,1.5,0.5,1.5,Questionable
 ATL @ CLE,ATL,Khalil Herbert,rush_yds,4.45,7.67,1.5,0.5,2.5,
 ATL @ CLE,ATL,Khalil Herbert,rec_yds,3.40,5.30,1.5,0.5,2.5,
 ATL @ CLE,ATL,Khalil Herbert,receptions,0.73,0.89,0.5,,1.5,
-TEN @ DET,DET,Jahmyr Gibbs,rush_yds,117.38,76.24,117.5,104.5,129.5,Questionable
-TEN @ DET,DET,Jahmyr Gibbs,rec_yds,52.16,39.96,52.5,45.5,58.5,Questionable
+TEN @ DET,DET,Jahmyr Gibbs,rush_yds,117.38,76.25,117.5,104.5,129.5,Questionable
+TEN @ DET,DET,Jahmyr Gibbs,rec_yds,52.16,39.97,52.5,45.5,58.5,Questionable
 TEN @ DET,DET,Jahmyr Gibbs,receptions,4.68,2.30,4.5,3.5,5.5,Questionable
 TEN @ DET,DET,Jahmyr Gibbs,anytime_td,1.81,1.36,77% (-330),,,Questionable
 TEN @ DET,DET,Jared Goff,pass_yds,296.27,101.50,296.5,279.5,312.5,
 TEN @ DET,DET,Jared Goff,pass_tds,1.88,1.38,1.5,0.5,2.5,
 TEN @ DET,DET,Jared Goff,rush_yds,5.75,5.71,4.5,2.5,5.5,
-TEN @ DET,DET,Amon-Ra St. Brown,rec_yds,93.46,57.07,93.5,83.5,102.5,
+TEN @ DET,DET,Amon-Ra St. Brown,rec_yds,93.47,57.07,93.5,83.5,103.5,
 TEN @ DET,DET,Amon-Ra St. Brown,receptions,6.92,2.69,6.5,5.5,7.5,
 TEN @ DET,DET,Amon-Ra St. Brown,anytime_td,0.63,0.94,43% (+134),,,
 TEN @ DET,DET,Sam LaPorta,rec_yds,47.59,30.22,47.5,42.5,52.5,
 TEN @ DET,DET,Sam LaPorta,receptions,3.72,1.98,3.5,2.5,4.5,
 TEN @ DET,DET,Sam LaPorta,anytime_td,0.35,0.60,34% (+198),,,
-TEN @ DET,DET,Jameson Williams,rec_yds,66.52,38.11,66.5,59.5,73.5,
+TEN @ DET,DET,Jameson Williams,rec_yds,66.53,38.11,66.5,59.5,73.5,
 TEN @ DET,DET,Jameson Williams,receptions,3.73,2.10,3.5,2.5,4.5,
 TEN @ DET,DET,Jameson Williams,anytime_td,0.54,0.85,40% (+151),,,
 TEN @ DET,DET,Sione Vaki,rush_yds,22.10,24.33,22.5,17.5,26.5,
@@ -263,7 +263,7 @@ HOU @ WSH,WSH,Stefon Diggs,receptions,4.45,2.16,4.5,3.5,5.5,
 HOU @ WSH,WSH,Stefon Diggs,anytime_td,0.40,0.64,36% (+178),,,
 HOU @ WSH,WSH,Chig Okonkwo,rec_yds,35.85,25.36,35.5,31.5,40.5,
 HOU @ WSH,WSH,Chig Okonkwo,receptions,3.54,1.92,3.5,2.5,4.5,
-HOU @ WSH,WSH,Terry McLaurin,rec_yds,45.00,31.48,44.5,39.5,50.5,returning from injury (missed last 6 team games)
+HOU @ WSH,WSH,Terry McLaurin,rec_yds,44.99,31.48,44.5,39.5,50.5,returning from injury (missed last 6 team games)
 HOU @ WSH,WSH,Terry McLaurin,receptions,2.81,2.10,2.5,1.5,3.5,returning from injury (missed last 6 team games)
 HOU @ WSH,HOU,C.J. Stroud,pass_yds,262.55,98.97,262.5,246.5,278.5,
 HOU @ WSH,HOU,C.J. Stroud,pass_tds,2.09,1.45,1.5,1.5,2.5,
@@ -295,7 +295,7 @@ NO @ CAR,CAR,Bryce Young,rush_yds,4.11,7.77,0.5,,1.5,
 NO @ CAR,CAR,Tetairoa McMillan,rec_yds,73.51,45.93,73.5,65.5,81.5,
 NO @ CAR,CAR,Tetairoa McMillan,receptions,5.16,2.58,4.5,3.5,5.5,
 NO @ CAR,CAR,Tetairoa McMillan,anytime_td,0.47,0.69,40% (+150),,,
-NO @ CAR,CAR,Jalen Coker,rec_yds,53.22,57.51,53.5,43.5,62.5,
+NO @ CAR,CAR,Jalen Coker,rec_yds,53.23,57.51,53.5,43.5,62.5,
 NO @ CAR,CAR,Jalen Coker,receptions,3.35,2.45,2.5,2.5,3.5,
 NO @ CAR,CAR,Jalen Coker,anytime_td,0.32,0.60,31% (+221),,,
 NO @ CAR,CAR,Darren Waller,rec_yds,34.27,26.57,34.5,29.5,38.5,Questionable
@@ -311,7 +311,7 @@ NO @ CAR,CAR,Mitchell Evans,receptions,1.94,1.52,1.5,0.5,2.5,
 NO @ CAR,NO,Travis Etienne Jr.,rush_yds,58.84,40.08,58.5,51.5,65.5,
 NO @ CAR,NO,Travis Etienne Jr.,rec_yds,14.32,13.41,14.5,11.5,16.5,
 NO @ CAR,NO,Travis Etienne Jr.,receptions,2.46,2.00,2.5,1.5,2.5,
-NO @ CAR,NO,Chris Olave,rec_yds,76.44,53.06,76.5,67.5,85.5,
+NO @ CAR,NO,Chris Olave,rec_yds,76.44,53.05,76.5,67.5,85.5,
 NO @ CAR,NO,Chris Olave,receptions,5.65,2.81,5.5,4.5,6.5,
 NO @ CAR,NO,Audric Estime,rush_yds,44.82,42.53,44.5,37.5,52.5,
 NO @ CAR,NO,Audric Estime,rec_yds,4.91,10.08,0.5,,1.5,
@@ -369,7 +369,7 @@ LAC @ LV,LV,Ashton Jeanty,rush_yds,40.34,31.20,40.5,34.5,45.5,
 LAC @ LV,LV,Ashton Jeanty,rec_yds,48.10,31.84,48.5,42.5,53.5,
 LAC @ LV,LV,Ashton Jeanty,receptions,4.15,2.08,3.5,3.5,4.5,
 LAC @ LV,LV,Ashton Jeanty,anytime_td,0.37,0.62,34% (+193),,,
-LAC @ LV,LV,Fernando Mendoza,pass_yds,116.44,97.88,116.5,100.5,132.5,3 games back from a 4-game absence
+LAC @ LV,LV,Fernando Mendoza,pass_yds,116.45,97.88,116.5,100.5,132.5,3 games back from a 4-game absence
 LAC @ LV,LV,Fernando Mendoza,pass_tds,0.73,1.24,0.5,,0.5,3 games back from a 4-game absence
 LAC @ LV,LV,Fernando Mendoza,rush_yds,10.40,10.52,7.5,5.5,9.5,3 games back from a 4-game absence
 LAC @ LV,LV,Mike Washington Jr.,rush_yds,29.23,25.77,29.5,24.5,33.5,
@@ -377,7 +377,7 @@ LAC @ LV,LV,Mike Washington Jr.,rec_yds,1.23,2.48,0.5,,0.5,
 LAC @ LV,LV,Brock Bowers,rec_yds,71.52,48.42,71.5,63.5,79.5,Questionable
 LAC @ LV,LV,Brock Bowers,receptions,5.31,2.80,4.5,4.5,5.5,Questionable
 LAC @ LV,LV,Brock Bowers,anytime_td,0.65,0.94,44% (+126),,,Questionable
-LAC @ LV,LV,Tre Tucker,rec_yds,44.80,36.96,44.5,38.5,51.5,
+LAC @ LV,LV,Tre Tucker,rec_yds,44.81,36.96,44.5,38.5,51.5,
 LAC @ LV,LV,Tre Tucker,receptions,2.65,1.80,2.5,1.5,3.5,
 LAC @ LV,LV,Michael Mayer,rec_yds,38.82,32.34,38.5,33.5,44.5,
 LAC @ LV,LV,Michael Mayer,receptions,3.48,2.19,3.5,2.5,4.5,
@@ -385,7 +385,7 @@ LAC @ LV,LV,Jack Bech,rec_yds,20.50,29.37,20.5,15.5,25.5,
 LAC @ LV,LV,Jack Bech,receptions,2.10,2.35,1.5,0.5,2.5,
 LAC @ LV,LV,Jalen Nailor,rec_yds,12.61,15.89,12.5,9.5,15.5,
 LAC @ LV,LV,Jalen Nailor,receptions,1.33,1.26,1.5,0.5,1.5,
-LAC @ LV,LAC,Omarion Hampton,rush_yds,66.50,40.54,66.5,59.5,73.5,
+LAC @ LV,LAC,Omarion Hampton,rush_yds,66.49,40.54,66.5,59.5,73.5,
 LAC @ LV,LAC,Omarion Hampton,rec_yds,8.40,10.62,4.5,3.5,6.5,
 LAC @ LV,LAC,Omarion Hampton,receptions,1.40,1.51,1.5,0.5,1.5,
 LAC @ LV,LAC,Omarion Hampton,anytime_td,0.43,0.67,38% (+163),,,
@@ -404,7 +404,7 @@ LAC @ LV,LAC,Quentin Johnston,rec_yds,31.80,26.66,31.5,27.5,36.5,
 LAC @ LV,LAC,Quentin Johnston,receptions,1.79,1.38,1.5,0.5,2.5,
 LAC @ LV,LAC,David Njoku,rec_yds,21.44,22.61,21.5,17.5,25.5,Questionable
 LAC @ LV,LAC,David Njoku,receptions,2.25,2.08,1.5,0.5,2.5,Questionable
-LAR @ SF,SF,Christian McCaffrey,rush_yds,60.15,29.64,60.5,54.5,65.5,
+LAR @ SF,SF,Christian McCaffrey,rush_yds,60.16,29.64,60.5,54.5,65.5,
 LAR @ SF,SF,Christian McCaffrey,rec_yds,42.82,41.82,42.5,35.5,49.5,
 LAR @ SF,SF,Christian McCaffrey,receptions,4.13,2.07,3.5,3.5,4.5,
 LAR @ SF,SF,Christian McCaffrey,anytime_td,1.20,1.11,66% (-192),,,
@@ -414,7 +414,7 @@ LAR @ SF,SF,Brock Purdy,rush_yds,17.66,14.63,17.5,14.5,20.5,
 LAR @ SF,SF,Mike Evans,rec_yds,63.14,42.41,63.5,55.5,70.5,Questionable
 LAR @ SF,SF,Mike Evans,receptions,3.85,2.30,3.5,2.5,4.5,Questionable
 LAR @ SF,SF,Mike Evans,anytime_td,0.35,0.68,31% (+227),,,Questionable
-LAR @ SF,SF,Deebo Samuel Sr.,rec_yds,40.90,33.01,40.5,35.5,46.5,Questionable
+LAR @ SF,SF,Deebo Samuel Sr.,rec_yds,40.91,33.01,40.5,35.5,46.5,Questionable
 LAR @ SF,SF,Deebo Samuel Sr.,receptions,3.35,2.22,3.5,2.5,3.5,Questionable
 LAR @ SF,SF,Deebo Samuel Sr.,anytime_td,0.47,0.79,36% (+176),,,Questionable
 LAR @ SF,SF,George Kittle,rec_yds,55.89,28.05,55.5,50.5,60.5,
@@ -425,7 +425,7 @@ LAR @ SF,SF,Keenan Allen,receptions,4.38,2.16,4.5,3.5,5.5,
 LAR @ SF,SF,Kaelon Black,rush_yds,29.71,24.70,29.5,25.5,34.5,
 LAR @ SF,SF,Kaelon Black,rec_yds,2.95,4.59,1.5,0.5,2.5,
 LAR @ SF,SF,Kaelon Black,receptions,0.62,0.80,0.5,,1.5,
-LAR @ SF,SF,Ricky Pearsall,rec_yds,54.08,44.30,54.5,46.5,61.5,
+LAR @ SF,SF,Ricky Pearsall,rec_yds,54.08,44.31,54.5,46.5,61.5,
 LAR @ SF,SF,Ricky Pearsall,receptions,3.73,2.09,3.5,2.5,4.5,
 LAR @ SF,LAR,Puka Nacua,rec_yds,92.05,57.24,92.5,82.5,101.5,returning from injury (missed last 3 team games)
 LAR @ SF,LAR,Puka Nacua,receptions,8.64,4.07,8.5,7.5,9.5,returning from injury (missed last 3 team games)
@@ -492,7 +492,7 @@ BUF @ GB,GB,Josh Jacobs,rush_yds,43.45,37.32,43.5,37.5,49.5,Questionable
 BUF @ GB,GB,Josh Jacobs,rec_yds,16.07,23.11,16.5,11.5,20.5,Questionable
 BUF @ GB,GB,Josh Jacobs,receptions,2.81,2.45,2.5,1.5,3.5,Questionable
 BUF @ GB,GB,Josh Jacobs,anytime_td,0.70,1.04,45% (+125),,,Questionable
-BUF @ GB,GB,Jordan Love,pass_yds,277.38,102.17,277.5,260.5,294.5,
+BUF @ GB,GB,Jordan Love,pass_yds,277.38,102.18,277.5,260.5,294.5,
 BUF @ GB,GB,Jordan Love,pass_tds,1.94,1.40,1.5,1.5,2.5,
 BUF @ GB,GB,Jordan Love,rush_yds,3.93,7.35,0.5,,1.5,
 BUF @ GB,GB,Matthew Golden,rec_yds,85.23,56.42,85.5,75.5,94.5,Questionable
@@ -515,7 +515,7 @@ BUF @ GB,BUF,James Cook III,rush_yds,97.89,49.15,97.5,89.5,106.5,
 BUF @ GB,BUF,James Cook III,rec_yds,10.71,15.22,4.5,3.5,7.5,
 BUF @ GB,BUF,James Cook III,receptions,1.36,1.19,1.5,0.5,1.5,
 BUF @ GB,BUF,James Cook III,anytime_td,0.96,0.99,59% (-145),,,
-BUF @ GB,BUF,Josh Allen,pass_yds,214.71,85.20,214.5,200.5,228.5,
+BUF @ GB,BUF,Josh Allen,pass_yds,214.72,85.20,214.5,200.5,228.5,
 BUF @ GB,BUF,Josh Allen,pass_tds,1.15,1.08,1.5,0.5,1.5,
 BUF @ GB,BUF,Josh Allen,rush_yds,32.73,35.71,32.5,26.5,38.5,
 BUF @ GB,BUF,DJ Moore,rec_yds,48.29,38.59,48.5,41.5,54.5,
@@ -530,11 +530,11 @@ BUF @ GB,BUF,Ty Johnson,rec_yds,25.35,22.46,25.5,21.5,29.5,
 BUF @ GB,BUF,Ty Johnson,receptions,2.50,1.86,2.5,1.5,2.5,
 BUF @ GB,BUF,Keon Coleman,rec_yds,24.81,31.79,24.5,19.5,30.5,
 BUF @ GB,BUF,Keon Coleman,receptions,2.02,1.79,1.5,0.5,2.5,
-BUF @ GB,BUF,Dawson Knox,rec_yds,14.24,14.98,14.5,11.5,17.5,
+BUF @ GB,BUF,Dawson Knox,rec_yds,14.25,14.98,14.5,11.5,17.5,
 BUF @ GB,BUF,Dawson Knox,receptions,1.42,1.23,1.5,0.5,1.5,
 PIT @ JAX,JAX,Trevor Lawrence,pass_yds,227.55,81.54,227.5,214.5,240.5,
 PIT @ JAX,JAX,Trevor Lawrence,pass_tds,1.33,1.27,1.5,0.5,1.5,
-PIT @ JAX,JAX,Trevor Lawrence,rush_yds,14.88,16.21,14.5,11.5,17.5,
+PIT @ JAX,JAX,Trevor Lawrence,rush_yds,14.88,16.22,14.5,11.5,17.5,
 PIT @ JAX,JAX,Bhayshul Tuten,rush_yds,50.92,37.53,50.5,44.5,57.5,Questionable
 PIT @ JAX,JAX,Bhayshul Tuten,rec_yds,18.85,19.99,18.5,15.5,22.5,Questionable
 PIT @ JAX,JAX,Bhayshul Tuten,receptions,1.76,1.56,1.5,0.5,2.5,Questionable

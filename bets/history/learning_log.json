@@ -1006,5 +1006,29 @@
         "roi_per_bet": -0.1364
       }
     }
+  },
+  {
+    "date": "2026-12-11",
+    "lessons": [
+      "Not enough finished games yet to change anything. Still collecting results."
+    ],
+    "scoreboard": {
+      "graded_bets": 13946,
+      "graded_projections": 19881,
+      "model_leans": {
+        "w": 432,
+        "l": 543,
+        "p": 0,
+        "hit_rate": 0.4431,
+        "roi_per_bet": -0.0541
+      },
+      "strong_leans": {
+        "w": 251,
+        "l": 403,
+        "p": 0,
+        "hit_rate": 0.3838,
+        "roi_per_bet": -0.1364
+      }
+    }
   }
 ]

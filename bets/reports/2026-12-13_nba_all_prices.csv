@@ -1,48 +1,48 @@
 kind,game,selection,line,dk_odds,p_model,p_market,p_blend,ev
-ML,BOS @ BKN,BKN ML,,261.0,0.2456,0.2513,0.2510,-0.0939
-ML,BOS @ BKN,BOS ML,,-324.0,0.7544,0.7487,0.7490,-0.0198
-Spread,BOS @ BKN,BKN +8.5,8.5,-110.0,0.4755,0.5000,0.4993,-0.0468
-Spread,BOS @ BKN,BOS -8.5,-8.5,-110.0,0.5245,0.5000,0.5007,-0.0441
+ML,BOS @ BKN,BKN ML,,251.0,0.2457,0.2595,0.2588,-0.0917
+ML,BOS @ BKN,BOS ML,,-310.0,0.7543,0.7405,0.7412,-0.0197
+Spread,BOS @ BKN,BKN +8.5,8.5,-115.0,0.4755,0.5116,0.5106,-0.0453
+Spread,BOS @ BKN,BOS -8.5,-8.5,-105.0,0.5245,0.4884,0.4894,-0.0446
 Total,BOS @ BKN,Over 212.5,212.5,-105.0,0.6203,0.4884,0.4914,-0.0405
 Total,BOS @ BKN,Under 212.5,212.5,-115.0,0.3797,0.5116,0.5086,-0.0492
 ML,TOR @ OKC,OKC ML,,-184.0,0.5680,0.6297,0.6265,-0.0330
 ML,TOR @ OKC,TOR ML,,154.0,0.4320,0.3703,0.3735,-0.0514
-Spread,TOR @ OKC,OKC -4.5,-4.5,-110.0,0.4362,0.5000,0.4982,-0.0489
-Spread,TOR @ OKC,TOR +4.5,4.5,-110.0,0.5638,0.5000,0.5018,-0.0420
+Spread,TOR @ OKC,OKC -4.5,-4.5,-110.0,0.4362,0.5000,0.4983,-0.0487
+Spread,TOR @ OKC,TOR +4.5,4.5,-110.0,0.5638,0.5000,0.5017,-0.0422
 Total,TOR @ OKC,Over 223.5,223.5,-108.0,0.5250,0.4954,0.4960,-0.0447
 Total,TOR @ OKC,Under 223.5,223.5,-112.0,0.4750,0.5046,0.5040,-0.0461
-ML,DET @ IND,IND ML,,-114.0,0.4547,0.5117,0.5088,-0.0449
-ML,DET @ IND,DET ML,,-104.0,0.5453,0.4883,0.4912,-0.0365
-Spread,DET @ IND,IND -1.5,-1.5,-105.0,0.4113,0.4884,0.4862,-0.0507
-Spread,DET @ IND,DET +1.5,1.5,-115.0,0.5887,0.5116,0.5138,-0.0395
-Total,DET @ IND,Over 218.5,218.5,-105.0,0.5280,0.4884,0.4893,-0.0447
-Total,DET @ IND,Under 218.5,218.5,-115.0,0.4720,0.5116,0.5107,-0.0452
-ML,HOU @ CHI,CHI ML,,348.0,0.2216,0.1964,0.1977,-0.1143
-ML,HOU @ CHI,HOU ML,,-448.0,0.7784,0.8036,0.8023,-0.0186
-Spread,HOU @ CHI,CHI +10.5,10.5,-115.0,0.5031,0.5104,0.5102,-0.0461
-Spread,HOU @ CHI,HOU -10.5,-10.5,-106.0,0.4969,0.4896,0.4898,-0.0481
+ML,DET @ IND,IND ML,,-114.0,0.4548,0.5117,0.5088,-0.0449
+ML,DET @ IND,DET ML,,-104.0,0.5452,0.4883,0.4912,-0.0365
+Spread,DET @ IND,IND -1.5,-1.5,-109.0,0.4113,0.4977,0.4953,-0.0502
+Spread,DET @ IND,DET +1.5,1.5,-111.0,0.5887,0.5023,0.5047,-0.0407
+Total,DET @ IND,Over 218.5,218.5,-110.0,0.5280,0.5000,0.5006,-0.0442
+Total,DET @ IND,Under 218.5,218.5,-110.0,0.4720,0.5000,0.4994,-0.0467
+ML,HOU @ CHI,CHI ML,,348.0,0.2217,0.1964,0.1977,-0.1143
+ML,HOU @ CHI,HOU ML,,-448.0,0.7783,0.8036,0.8023,-0.0186
+Spread,HOU @ CHI,CHI +10.5,10.5,-110.0,0.5032,0.5000,0.5001,-0.0453
+Spread,HOU @ CHI,HOU -10.5,-10.5,-110.0,0.4968,0.5000,0.4999,-0.0456
 Total,HOU @ CHI,Over 226.5,226.5,-107.0,0.6455,0.4930,0.4965,-0.0394
 Total,HOU @ CHI,Under 226.5,226.5,-113.0,0.3545,0.5070,0.5035,-0.0510
-ML,LAC @ SA,SA ML,,-237.0,0.6851,0.6864,0.6864,-0.0240
-ML,LAC @ SA,LAC ML,,196.0,0.3149,0.3136,0.3136,-0.0717
-Spread,LAC @ SA,SA -6.5,-6.5,-115.0,0.5010,0.5116,0.5113,-0.0441
-Spread,LAC @ SA,LAC +6.5,6.5,-105.0,0.4990,0.4884,0.4887,-0.0459
+ML,LAC @ SA,SA ML,,-237.0,0.6850,0.6864,0.6864,-0.0240
+ML,LAC @ SA,LAC ML,,196.0,0.3150,0.3136,0.3136,-0.0717
+Spread,LAC @ SA,SA -6.5,-6.5,-115.0,0.5009,0.5116,0.5113,-0.0441
+Spread,LAC @ SA,LAC +6.5,6.5,-105.0,0.4991,0.4884,0.4887,-0.0459
 Total,LAC @ SA,Over 221.5,221.5,-112.0,0.5177,0.5046,0.5049,-0.0442
 Total,LAC @ SA,Under 221.5,221.5,-108.0,0.4823,0.4954,0.4951,-0.0466
 ML,NO @ SAC,SAC ML,,140.0,0.4446,0.3943,0.3968,-0.0476
 ML,NO @ SAC,NO ML,,-166.0,0.5554,0.6057,0.6032,-0.0335
-Spread,NO @ SAC,SAC +4.5,4.5,-115.0,0.5763,0.5116,0.5134,-0.0401
-Spread,NO @ SAC,NO -4.5,-4.5,-105.0,0.4237,0.4884,0.4866,-0.0500
-Total,NO @ SAC,Over 230.5,230.5,-107.0,0.5036,0.4930,0.4933,-0.0457
-Total,NO @ SAC,Under 230.5,230.5,-113.0,0.4964,0.5070,0.5067,-0.0449
+Spread,NO @ SAC,SAC +4.5,4.5,-115.0,0.5763,0.5116,0.5134,-0.0403
+Spread,NO @ SAC,NO -4.5,-4.5,-105.0,0.4237,0.4884,0.4866,-0.0499
+Total,NO @ SAC,Over 231.5,231.5,-109.0,0.4810,0.4988,0.4984,-0.0443
+Total,NO @ SAC,Under 231.5,231.5,-110.0,0.5190,0.5012,0.5016,-0.0425
 Prop,DAL @ BKN,Mikel Brown Jr. over 3.5 assists,3.5,-134,,,0.5144,-0.1018
 Prop,DAL @ BKN,Mikel Brown Jr. under 3.5 assists,3.5,102,,,0.4856,-0.0190
-Prop,DAL @ BKN,Julius Randle over 4.5 assists,4.5,111,,,0.4429,-0.0656
+Prop,DAL @ BKN,Julius Randle over 4.5 assists,4.5,111,,,0.4429,-0.0655
 Prop,DAL @ BKN,Julius Randle under 4.5 assists,4.5,-146,,,0.5571,-0.0613
 Prop,WSH @ BOS,Derrick White over 4.5 assists,4.5,-122,,,0.5222,-0.0497
 Prop,WSH @ BOS,Derrick White under 4.5 assists,4.5,-107,,,0.4778,-0.0757
-Prop,WSH @ BOS,Payton Pritchard over 4.5 assists,4.5,-109,,,0.4970,-0.0470
-Prop,WSH @ BOS,Payton Pritchard under 4.5 assists,4.5,-120,,,0.5030,-0.0779
+Prop,WSH @ BOS,Payton Pritchard over 4.5 assists,4.5,-109,,,0.4971,-0.0469
+Prop,WSH @ BOS,Payton Pritchard under 4.5 assists,4.5,-120,,,0.5029,-0.0780
 Prop,DAL @ BKN,Day'Ron Sharpe over 3.5 assists,3.5,-104,,,0.4819,-0.0547
 Prop,DAL @ BKN,Day'Ron Sharpe under 3.5 assists,3.5,-127,,,0.5181,-0.0740
 Prop,WSH @ BOS,Derrick White over 14.5 points,14.5,-121,,,0.4874,-0.1099
@@ -57,32 +57,32 @@ Prop,DAL @ BKN,Mikel Brown Jr. over 13.5 points,13.5,-106,,,0.5268,0.0237
 Prop,DAL @ BKN,Mikel Brown Jr. under 13.5 points,13.5,-120,,,0.4732,-0.1324
 Prop,DAL @ BKN,Julius Randle over 19.5 points,19.5,-119,,,0.5296,-0.0254
 Prop,DAL @ BKN,Julius Randle under 19.5 points,19.5,-107,,,0.4704,-0.0899
-Prop,DAL @ BKN,Mikel Brown Jr. over 2.5 rebounds,2.5,126,,,0.4066,-0.0811
+Prop,DAL @ BKN,Mikel Brown Jr. over 2.5 rebounds,2.5,126,,,0.4066,-0.0812
 Prop,DAL @ BKN,Mikel Brown Jr. under 2.5 rebounds,2.5,-166,,,0.5934,-0.0491
-Prop,WSH @ BOS,Payton Pritchard over 2.5 rebounds,2.5,-133,,,0.5340,-0.0645
+Prop,WSH @ BOS,Payton Pritchard over 2.5 rebounds,2.5,-133,,,0.5340,-0.0646
 Prop,WSH @ BOS,Payton Pritchard under 2.5 rebounds,2.5,101,,,0.4660,-0.0633
-Prop,WSH @ BOS,Jayson Tatum over 7.5 rebounds,7.5,-148,,,0.5736,-0.0389
-Prop,WSH @ BOS,Jayson Tatum under 7.5 rebounds,7.5,113,,,0.4264,-0.0917
+Prop,WSH @ BOS,Jayson Tatum over 7.5 rebounds,7.5,-148,,,0.5735,-0.0390
+Prop,WSH @ BOS,Jayson Tatum under 7.5 rebounds,7.5,113,,,0.4265,-0.0916
 Prop,DAL @ BKN,Danny Wolf over 5.5 rebounds,5.5,-124,,,0.5234,-0.0545
-Prop,DAL @ BKN,Danny Wolf under 5.5 rebounds,5.5,-106,,,0.4766,-0.0738
-Prop,DAL @ BKN,Day'Ron Sharpe over 7.5 rebounds,7.5,-143,,,0.5650,-0.0400
-Prop,DAL @ BKN,Day'Ron Sharpe under 7.5 rebounds,7.5,108,,,0.4350,-0.0951
+Prop,DAL @ BKN,Danny Wolf under 5.5 rebounds,5.5,-106,,,0.4766,-0.0737
+Prop,DAL @ BKN,Day'Ron Sharpe over 7.5 rebounds,7.5,-143,,,0.5649,-0.0400
+Prop,DAL @ BKN,Day'Ron Sharpe under 7.5 rebounds,7.5,108,,,0.4351,-0.0950
 Prop,WSH @ BOS,Jayson Tatum over 5.5 assists,5.5,-154,,,0.5769,-0.0485
 Prop,WSH @ BOS,Jayson Tatum under 5.5 assists,5.5,116,,,0.4231,-0.0861
 Prop,DAL @ BKN,Danny Wolf over 2.5 assists,2.5,133,,,0.3998,-0.0685
-Prop,DAL @ BKN,Danny Wolf under 2.5 assists,2.5,-177,,,0.6002,-0.0606
+Prop,DAL @ BKN,Danny Wolf under 2.5 assists,2.5,-177,,,0.6002,-0.0607
 Prop,WSH @ BOS,Jayson Tatum over 25.5 points,25.5,-120,,,0.5151,-0.0557
 Prop,WSH @ BOS,Jayson Tatum under 25.5 points,25.5,-107,,,0.4849,-0.0619
-Prop,DAL @ BKN,Julius Randle over 6.5 rebounds,6.5,102,,,0.4483,-0.0944
+Prop,DAL @ BKN,Julius Randle over 6.5 rebounds,6.5,102,,,0.4483,-0.0945
 Prop,DAL @ BKN,Julius Randle under 6.5 rebounds,6.5,-135,,,0.5517,-0.0396
-Prop,WSH @ BOS,Derrick White over 2.5 rebounds,2.5,-155,,,0.5819,-0.0428
-Prop,WSH @ BOS,Derrick White under 2.5 rebounds,2.5,118,,,0.4181,-0.0884
+Prop,WSH @ BOS,Derrick White over 2.5 rebounds,2.5,-155,,,0.5818,-0.0428
+Prop,WSH @ BOS,Derrick White under 2.5 rebounds,2.5,118,,,0.4182,-0.0884
 Prop,SAC @ OKC,Isaiah Hartenstein over 2.5 assists,2.5,-164,,,0.6028,-0.0297
 Prop,SAC @ OKC,Isaiah Hartenstein under 2.5 assists,2.5,124,,,0.3972,-0.1102
-Prop,SA @ TOR,Immanuel Quickley over 6.5 assists,6.5,-143,,,0.5678,-0.0352
+Prop,SA @ TOR,Immanuel Quickley over 6.5 assists,6.5,-143,,,0.5678,-0.0351
 Prop,SA @ TOR,Immanuel Quickley under 6.5 assists,6.5,108,,,0.4322,-0.1010
 Prop,SA @ TOR,Allen Graves over 1.5 assists,1.5,131,,,0.3960,-0.0853
-Prop,SA @ TOR,Allen Graves under 1.5 assists,1.5,-174,,,0.6040,-0.0488
+Prop,SA @ TOR,Allen Graves under 1.5 assists,1.5,-174,,,0.6040,-0.0489
 Prop,SA @ TOR,Ja'Kobe Walter over 1.5 assists,1.5,-122,,,0.5021,-0.0864
 Prop,SA @ TOR,Ja'Kobe Walter under 1.5 assists,1.5,-108,,,0.4979,-0.0410
 Prop,SAC @ OKC,Alex Caruso over 2.5 assists,2.5,-117,,,0.5039,-0.0654
@@ -90,55 +90,55 @@ Prop,SAC @ OKC,Alex Caruso under 2.5 assists,2.5,-113,,,0.4961,-0.0649
 Prop,SAC @ OKC,Jared McCain over 1.5 assists,1.5,-103,,,0.4790,-0.0559
 Prop,SAC @ OKC,Jared McCain under 1.5 assists,1.5,-128,,,0.5210,-0.0720
 Prop,SA @ TOR,Jakob Poeltl over 1.5 assists,1.5,-135,,,0.5473,-0.0473
-Prop,SA @ TOR,Jakob Poeltl under 1.5 assists,1.5,102,,,0.4527,-0.0856
+Prop,SA @ TOR,Jakob Poeltl under 1.5 assists,1.5,102,,,0.4527,-0.0855
 Prop,SA @ TOR,RJ Barrett over 3.5 assists,3.5,115,,,0.4406,-0.0526
 Prop,SA @ TOR,RJ Barrett under 3.5 assists,3.5,-152,,,0.5594,-0.0726
 Prop,SAC @ OKC,Shai Gilgeous-Alexander over 5.5 assists,5.5,114,,,0.4337,-0.0719
-Prop,SAC @ OKC,Shai Gilgeous-Alexander under 5.5 assists,5.5,-150,,,0.5663,-0.0561
-Prop,SA @ TOR,Scottie Barnes over 5.5 assists,5.5,-130,,,0.5277,-0.0665
+Prop,SAC @ OKC,Shai Gilgeous-Alexander under 5.5 assists,5.5,-150,,,0.5663,-0.0562
+Prop,SA @ TOR,Scottie Barnes over 5.5 assists,5.5,-130,,,0.5277,-0.0664
 Prop,SA @ TOR,Scottie Barnes under 5.5 assists,5.5,-101,,,0.4723,-0.0600
 Prop,SA @ TOR,Jakob Poeltl over 10.5 points,10.5,-116,,,0.5010,-0.0671
 Prop,SA @ TOR,Jakob Poeltl under 10.5 points,10.5,-109,,,0.4990,-0.0432
-Prop,SA @ TOR,Immanuel Quickley over 15.5 points,15.5,-126,,,0.5238,-0.0606
-Prop,SA @ TOR,Immanuel Quickley under 15.5 points,15.5,-101,,,0.4762,-0.0522
+Prop,SA @ TOR,Immanuel Quickley over 15.5 points,15.5,-126,,,0.5237,-0.0606
+Prop,SA @ TOR,Immanuel Quickley under 15.5 points,15.5,-101,,,0.4763,-0.0522
 Prop,SAC @ OKC,Jared McCain over 13.5 points,13.5,-123,,,0.5073,-0.0803
 Prop,SAC @ OKC,Jared McCain under 13.5 points,13.5,-103,,,0.4927,-0.0289
-Prop,SAC @ OKC,Alex Caruso over 7.5 points,7.5,-130,,,0.5396,-0.0453
-Prop,SAC @ OKC,Alex Caruso under 7.5 points,7.5,102,,,0.4604,-0.0700
+Prop,SAC @ OKC,Alex Caruso over 7.5 points,7.5,-130,,,0.5396,-0.0454
+Prop,SAC @ OKC,Alex Caruso under 7.5 points,7.5,102,,,0.4604,-0.0699
 Prop,SA @ TOR,Scottie Barnes over 25.5 points,25.5,-119,,,0.4956,-0.0880
 Prop,SA @ TOR,Scottie Barnes under 25.5 points,25.5,-107,,,0.5044,-0.0241
 Prop,SAC @ OKC,Isaiah Hartenstein over 7.5 points,7.5,-145,,,0.5319,-0.1012
 Prop,SAC @ OKC,Isaiah Hartenstein under 7.5 points,7.5,114,,,0.4681,0.0017
-Prop,SAC @ OKC,Kenrich Williams over 7.5 points,7.5,-124,,,0.5223,-0.0565
-Prop,SAC @ OKC,Kenrich Williams under 7.5 points,7.5,-103,,,0.4777,-0.0585
+Prop,SAC @ OKC,Kenrich Williams over 7.5 points,7.5,-124,,,0.5223,-0.0566
+Prop,SAC @ OKC,Kenrich Williams under 7.5 points,7.5,-103,,,0.4777,-0.0584
 Prop,SA @ TOR,RJ Barrett over 16.5 points,16.5,-109,,,0.5044,-0.0329
-Prop,SA @ TOR,RJ Barrett under 16.5 points,16.5,-117,,,0.4956,-0.0808
+Prop,SA @ TOR,RJ Barrett under 16.5 points,16.5,-117,,,0.4956,-0.0807
 Prop,SAC @ OKC,Shai Gilgeous-Alexander over 30.5 points,30.5,-113,,,0.5042,-0.0496
 Prop,SAC @ OKC,Shai Gilgeous-Alexander under 30.5 points,30.5,-113,,,0.4958,-0.0654
-Prop,SA @ TOR,Allen Graves over 7.5 points,7.5,-108,,,0.4922,-0.0521
+Prop,SA @ TOR,Allen Graves over 7.5 points,7.5,-108,,,0.4922,-0.0522
 Prop,SA @ TOR,Allen Graves under 7.5 points,7.5,-118,,,0.5078,-0.0618
-Prop,SAC @ OKC,Shai Gilgeous-Alexander over 4.5 rebounds,4.5,117,,,0.4330,-0.0604
-Prop,SAC @ OKC,Shai Gilgeous-Alexander under 4.5 rebounds,4.5,-155,,,0.5670,-0.0672
-Prop,SA @ TOR,Scottie Barnes over 6.5 rebounds,6.5,-137,,,0.5083,-0.1207
-Prop,SA @ TOR,Scottie Barnes under 6.5 rebounds,6.5,104,,,0.4917,0.0031
-Prop,SAC @ OKC,Alex Caruso over 3.5 rebounds,3.5,-132,,,0.5315,-0.0658
+Prop,SAC @ OKC,Shai Gilgeous-Alexander over 4.5 rebounds,4.5,117,,,0.4330,-0.0605
+Prop,SAC @ OKC,Shai Gilgeous-Alexander under 4.5 rebounds,4.5,-155,,,0.5670,-0.0671
+Prop,SA @ TOR,Scottie Barnes over 6.5 rebounds,6.5,-137,,,0.5083,-0.1208
+Prop,SA @ TOR,Scottie Barnes under 6.5 rebounds,6.5,104,,,0.4917,0.0032
+Prop,SAC @ OKC,Alex Caruso over 3.5 rebounds,3.5,-132,,,0.5315,-0.0659
 Prop,SAC @ OKC,Alex Caruso under 3.5 rebounds,3.5,101,,,0.4685,-0.0583
-Prop,SA @ TOR,Jakob Poeltl over 8.5 rebounds,8.5,-106,,,0.4678,-0.0908
+Prop,SA @ TOR,Jakob Poeltl over 8.5 rebounds,8.5,-106,,,0.4678,-0.0909
 Prop,SA @ TOR,Jakob Poeltl under 8.5 rebounds,8.5,-124,,,0.5322,-0.0386
-Prop,SA @ TOR,Immanuel Quickley over 3.5 rebounds,3.5,-147,,,0.5579,-0.0626
-Prop,SA @ TOR,Immanuel Quickley under 3.5 rebounds,3.5,112,,,0.4421,-0.0627
-Prop,SA @ TOR,Ja'Kobe Walter over 3.5 rebounds,3.5,125,,,0.4042,-0.0905
+Prop,SA @ TOR,Immanuel Quickley over 3.5 rebounds,3.5,-147,,,0.5578,-0.0627
+Prop,SA @ TOR,Immanuel Quickley under 3.5 rebounds,3.5,112,,,0.4422,-0.0626
+Prop,SA @ TOR,Ja'Kobe Walter over 3.5 rebounds,3.5,125,,,0.4042,-0.0906
 Prop,SA @ TOR,Ja'Kobe Walter under 3.5 rebounds,3.5,-165,,,0.5958,-0.0431
-Prop,SA @ TOR,RJ Barrett over 4.5 rebounds,4.5,-133,,,0.5019,-0.1208
-Prop,SA @ TOR,RJ Barrett under 4.5 rebounds,4.5,101,,,0.4981,0.0012
+Prop,SA @ TOR,RJ Barrett over 4.5 rebounds,4.5,-133,,,0.5018,-0.1208
+Prop,SA @ TOR,RJ Barrett under 4.5 rebounds,4.5,101,,,0.4982,0.0013
 Prop,SAC @ OKC,Ajay Mitchell over 3.5 rebounds,3.5,-121,,,0.5167,-0.0562
-Prop,SAC @ OKC,Ajay Mitchell under 3.5 rebounds,3.5,-108,,,0.4833,-0.0693
-Prop,SAC @ OKC,Isaiah Hartenstein over 10.5 rebounds,10.5,-110,,,0.4974,-0.0504
-Prop,SAC @ OKC,Isaiah Hartenstein under 10.5 rebounds,10.5,-120,,,0.5026,-0.0786
-Prop,SA @ TOR,Allen Graves over 4.5 rebounds,4.5,121,,,0.4061,-0.1024
-Prop,SA @ TOR,Allen Graves under 4.5 rebounds,4.5,-159,,,0.5939,-0.0327
-Prop,SAC @ OKC,Ajay Mitchell over 4.5 assists,4.5,122,,,0.4116,-0.0862
-Prop,SAC @ OKC,Ajay Mitchell under 4.5 assists,4.5,-161,,,0.5884,-0.0462
+Prop,SAC @ OKC,Ajay Mitchell under 3.5 rebounds,3.5,-108,,,0.4833,-0.0692
+Prop,SAC @ OKC,Isaiah Hartenstein over 10.5 rebounds,10.5,-110,,,0.4974,-0.0505
+Prop,SAC @ OKC,Isaiah Hartenstein under 10.5 rebounds,10.5,-120,,,0.5026,-0.0785
+Prop,SA @ TOR,Allen Graves over 4.5 rebounds,4.5,121,,,0.4061,-0.1025
+Prop,SA @ TOR,Allen Graves under 4.5 rebounds,4.5,-159,,,0.5939,-0.0326
+Prop,SAC @ OKC,Ajay Mitchell over 4.5 assists,4.5,122,,,0.4117,-0.0861
+Prop,SAC @ OKC,Ajay Mitchell under 4.5 assists,4.5,-161,,,0.5883,-0.0462
 Prop,SAC @ OKC,Aday Mara over 1.5 assists,1.5,-125,,,0.5270,-0.0514
 Prop,SAC @ OKC,Aday Mara under 1.5 assists,1.5,-105,,,0.4730,-0.0765
 Prop,SAC @ OKC,Kenrich Williams over 1.5 assists,1.5,120,,,0.4196,-0.0769
@@ -147,18 +147,18 @@ Prop,SAC @ OKC,Ajay Mitchell over 18.5 points,18.5,-107,,,0.4870,-0.0579
 Prop,SAC @ OKC,Ajay Mitchell under 18.5 points,18.5,-120,,,0.5130,-0.0595
 Prop,SA @ TOR,Ja'Kobe Walter over 10.5 points,10.5,-102,,,0.4716,-0.0661
 Prop,SA @ TOR,Ja'Kobe Walter under 10.5 points,10.5,-125,,,0.5284,-0.0489
-Prop,SAC @ OKC,Aday Mara over 9.5 points,9.5,-126,,,0.5344,-0.0415
+Prop,SAC @ OKC,Aday Mara over 9.5 points,9.5,-126,,,0.5344,-0.0416
 Prop,SAC @ OKC,Aday Mara under 9.5 points,9.5,-101,,,0.4656,-0.0733
-Prop,SAC @ OKC,Aday Mara over 7.5 rebounds,7.5,-116,,,0.5011,-0.0670
-Prop,SAC @ OKC,Aday Mara under 7.5 rebounds,7.5,-113,,,0.4989,-0.0595
-Prop,SAC @ OKC,Kenrich Williams over 3.5 rebounds,3.5,-145,,,0.5617,-0.0509
-Prop,SAC @ OKC,Kenrich Williams under 3.5 rebounds,3.5,110,,,0.4383,-0.0795
-Prop,SAC @ OKC,Jared McCain over 3.5 rebounds,3.5,123,,,0.3982,-0.1119
-Prop,SAC @ OKC,Jared McCain under 3.5 rebounds,3.5,-163,,,0.6018,-0.0291
+Prop,SAC @ OKC,Aday Mara over 7.5 rebounds,7.5,-116,,,0.5010,-0.0671
+Prop,SAC @ OKC,Aday Mara under 7.5 rebounds,7.5,-113,,,0.4990,-0.0595
+Prop,SAC @ OKC,Kenrich Williams over 3.5 rebounds,3.5,-145,,,0.5616,-0.0510
+Prop,SAC @ OKC,Kenrich Williams under 3.5 rebounds,3.5,110,,,0.4384,-0.0795
+Prop,SAC @ OKC,Jared McCain over 3.5 rebounds,3.5,123,,,0.3982,-0.1120
+Prop,SAC @ OKC,Jared McCain under 3.5 rebounds,3.5,-163,,,0.6018,-0.0290
 Prop,PHX @ DET,Daniss Jenkins over 4.5 assists,4.5,102,,,0.4667,-0.0573
 Prop,PHX @ DET,Daniss Jenkins under 4.5 assists,4.5,-134,,,0.5333,-0.0687
-Prop,PHX @ DET,Ausar Thompson over 6.5 assists,6.5,111,,,0.4481,-0.0546
-Prop,PHX @ DET,Ausar Thompson under 6.5 assists,6.5,-146,,,0.5519,-0.0700
+Prop,PHX @ DET,Ausar Thompson over 6.5 assists,6.5,111,,,0.4481,-0.0545
+Prop,PHX @ DET,Ausar Thompson under 6.5 assists,6.5,-146,,,0.5519,-0.0701
 Prop,GS @ IND,Andrew Nembhard over 5.5 assists,5.5,-128,,,0.5372,-0.0430
 Prop,GS @ IND,Andrew Nembhard under 5.5 assists,5.5,-102,,,0.4628,-0.0836
 Prop,PHX @ DET,Kevin Huerter over 3.5 assists,3.5,106,,,0.4480,-0.0771
@@ -167,13 +167,13 @@ Prop,PHX @ DET,Isaiah Joe over 2.5 assists,2.5,-142,,,0.5493,-0.0639
 Prop,PHX @ DET,Isaiah Joe under 2.5 assists,2.5,108,,,0.4507,-0.0625
 Prop,GS @ IND,Pascal Siakam over 2.5 assists,2.5,-169,,,0.6000,-0.0450
 Prop,GS @ IND,Pascal Siakam under 2.5 assists,2.5,128,,,0.4000,-0.0879
-Prop,PHX @ DET,Duncan Robinson over 2.5 assists,2.5,134,,,0.3898,-0.0879
-Prop,PHX @ DET,Duncan Robinson under 2.5 assists,2.5,-177,,,0.6102,-0.0450
+Prop,PHX @ DET,Duncan Robinson over 2.5 assists,2.5,134,,,0.3898,-0.0878
+Prop,PHX @ DET,Duncan Robinson under 2.5 assists,2.5,-177,,,0.6102,-0.0451
 Prop,PHX @ DET,Ausar Thompson over 11.5 points,11.5,-113,,,0.4947,-0.0676
 Prop,PHX @ DET,Ausar Thompson under 11.5 points,11.5,-113,,,0.5053,-0.0475
 Prop,PHX @ DET,John Collins over 13.5 points,13.5,-112,,,0.4885,-0.0754
 Prop,PHX @ DET,John Collins under 13.5 points,13.5,-113,,,0.5115,-0.0358
-Prop,PHX @ DET,Kevin Huerter over 10.5 points,10.5,-114,,,0.4715,-0.1148
+Prop,PHX @ DET,Kevin Huerter over 10.5 points,10.5,-114,,,0.4715,-0.1149
 Prop,PHX @ DET,Kevin Huerter under 10.5 points,10.5,-112,,,0.5285,0.0003
 Prop,GS @ IND,Andrew Nembhard over 11.5 points,11.5,-124,,,0.4918,-0.1116
 Prop,GS @ IND,Andrew Nembhard under 11.5 points,11.5,-103,,,0.5082,0.0016
@@ -181,29 +181,29 @@ Prop,PHX @ DET,Isaiah Joe over 17.5 points,17.5,-108,,,0.5009,-0.0352
 Prop,PHX @ DET,Isaiah Joe under 17.5 points,17.5,-118,,,0.4991,-0.0780
 Prop,PHX @ DET,Duncan Robinson over 14.5 points,14.5,-101,,,0.4801,-0.0446
 Prop,PHX @ DET,Duncan Robinson under 14.5 points,14.5,-126,,,0.5199,-0.0675
-Prop,GS @ IND,Pascal Siakam over 19.5 points,19.5,-119,,,0.5154,-0.0516
-Prop,GS @ IND,Pascal Siakam under 19.5 points,19.5,-107,,,0.4846,-0.0624
+Prop,GS @ IND,Pascal Siakam over 19.5 points,19.5,-119,,,0.5153,-0.0516
+Prop,GS @ IND,Pascal Siakam under 19.5 points,19.5,-107,,,0.4847,-0.0624
 Prop,GS @ IND,Ivica Zubac over 11.5 points,11.5,-113,,,0.5025,-0.0528
 Prop,GS @ IND,Ivica Zubac under 11.5 points,11.5,-113,,,0.4975,-0.0622
-Prop,PHX @ DET,Ausar Thompson over 8.5 rebounds,8.5,-110,,,0.4787,-0.0861
-Prop,PHX @ DET,Ausar Thompson under 8.5 rebounds,8.5,-120,,,0.5213,-0.0443
-Prop,PHX @ DET,Daniss Jenkins over 3.5 rebounds,3.5,126,,,0.3976,-0.1014
-Prop,PHX @ DET,Daniss Jenkins under 3.5 rebounds,3.5,-167,,,0.6024,-0.0369
-Prop,PHX @ DET,John Collins over 5.5 rebounds,5.5,-134,,,0.5292,-0.0758
+Prop,PHX @ DET,Ausar Thompson over 8.5 rebounds,8.5,-110,,,0.4786,-0.0862
+Prop,PHX @ DET,Ausar Thompson under 8.5 rebounds,8.5,-120,,,0.5214,-0.0442
+Prop,PHX @ DET,Daniss Jenkins over 3.5 rebounds,3.5,126,,,0.3976,-0.1015
+Prop,PHX @ DET,Daniss Jenkins under 3.5 rebounds,3.5,-167,,,0.6024,-0.0368
+Prop,PHX @ DET,John Collins over 5.5 rebounds,5.5,-134,,,0.5292,-0.0759
 Prop,PHX @ DET,John Collins under 5.5 rebounds,5.5,102,,,0.4708,-0.0490
-Prop,PHX @ DET,Kevin Huerter over 3.5 rebounds,3.5,-126,,,0.5231,-0.0617
-Prop,PHX @ DET,Kevin Huerter under 3.5 rebounds,3.5,-104,,,0.4769,-0.0646
-Prop,GS @ IND,Andrew Nembhard over 2.5 rebounds,2.5,-120,,,0.4991,-0.0849
+Prop,PHX @ DET,Kevin Huerter over 3.5 rebounds,3.5,-126,,,0.5231,-0.0618
+Prop,PHX @ DET,Kevin Huerter under 3.5 rebounds,3.5,-104,,,0.4769,-0.0645
+Prop,GS @ IND,Andrew Nembhard over 2.5 rebounds,2.5,-120,,,0.4991,-0.0850
 Prop,GS @ IND,Andrew Nembhard under 2.5 rebounds,2.5,-109,,,0.5009,-0.0396
-Prop,GS @ IND,Aaron Nesmith over 4.5 rebounds,4.5,109,,,0.4112,-0.1406
-Prop,GS @ IND,Aaron Nesmith under 4.5 rebounds,4.5,-144,,,0.5888,-0.0023
+Prop,GS @ IND,Aaron Nesmith over 4.5 rebounds,4.5,109,,,0.4112,-0.1407
+Prop,GS @ IND,Aaron Nesmith under 4.5 rebounds,4.5,-144,,,0.5888,-0.0022
 Prop,PHX @ DET,Tolu Smith over 6.5 rebounds,6.5,111,,,0.4299,-0.0930
 Prop,PHX @ DET,Tolu Smith under 6.5 rebounds,6.5,-146,,,0.5701,-0.0394
-Prop,PHX @ DET,Isaiah Joe over 3.5 rebounds,3.5,-117,,,0.4962,-0.0796
-Prop,PHX @ DET,Isaiah Joe under 3.5 rebounds,3.5,-112,,,0.5038,-0.0465
-Prop,GS @ IND,Pascal Siakam over 5.5 rebounds,5.5,-127,,,0.5152,-0.0792
-Prop,GS @ IND,Pascal Siakam under 5.5 rebounds,5.5,-104,,,0.4848,-0.0490
-Prop,PHX @ DET,Duncan Robinson over 2.5 rebounds,2.5,-103,,,0.4635,-0.0864
+Prop,PHX @ DET,Isaiah Joe over 3.5 rebounds,3.5,-117,,,0.4962,-0.0797
+Prop,PHX @ DET,Isaiah Joe under 3.5 rebounds,3.5,-112,,,0.5038,-0.0464
+Prop,GS @ IND,Pascal Siakam over 5.5 rebounds,5.5,-127,,,0.5151,-0.0792
+Prop,GS @ IND,Pascal Siakam under 5.5 rebounds,5.5,-104,,,0.4849,-0.0489
+Prop,PHX @ DET,Duncan Robinson over 2.5 rebounds,2.5,-103,,,0.4635,-0.0865
 Prop,PHX @ DET,Duncan Robinson under 2.5 rebounds,2.5,-128,,,0.5365,-0.0444
 Prop,GS @ IND,Aaron Nesmith over 1.5 assists,1.5,-192,,,0.6321,-0.0387
 Prop,GS @ IND,Aaron Nesmith under 1.5 assists,1.5,145,,,0.3679,-0.0986
@@ -212,28 +212,28 @@ Prop,GS @ IND,Ivica Zubac under 1.5 assists,1.5,144,,,0.3763,-0.0819
 Prop,PHX @ DET,Daniss Jenkins over 15.5 points,15.5,-103,,,0.4805,-0.0529
 Prop,PHX @ DET,Daniss Jenkins under 15.5 points,15.5,-124,,,0.5195,-0.0616
 Prop,GS @ IND,Aaron Nesmith over 12.5 points,12.5,100,,,0.4675,-0.0650
-Prop,GS @ IND,Aaron Nesmith under 12.5 points,12.5,-127,,,0.5325,-0.0483
+Prop,GS @ IND,Aaron Nesmith under 12.5 points,12.5,-127,,,0.5325,-0.0482
 Prop,PHX @ DET,Tolu Smith over 8.5 points,8.5,105,,,0.4420,-0.0939
 Prop,PHX @ DET,Tolu Smith under 8.5 points,8.5,-134,,,0.5580,-0.0256
-Prop,GS @ IND,Ivica Zubac over 11.5 rebounds,11.5,106,,,0.4495,-0.0739
+Prop,GS @ IND,Ivica Zubac over 11.5 rebounds,11.5,106,,,0.4495,-0.0740
 Prop,GS @ IND,Ivica Zubac under 11.5 rebounds,11.5,-139,,,0.5505,-0.0535
 Prop,UTAH @ CHI,Isaac Okoro over 1.5 assists,1.5,-119,,,0.5139,-0.0542
 Prop,UTAH @ CHI,Isaac Okoro under 1.5 assists,1.5,-110,,,0.4861,-0.0720
 Prop,UTAH @ CHI,Buddy Hield over 1.5 assists,1.5,-173,,,0.6023,-0.0495
-Prop,UTAH @ CHI,Buddy Hield under 1.5 assists,1.5,131,,,0.3977,-0.0814
+Prop,UTAH @ CHI,Buddy Hield under 1.5 assists,1.5,131,,,0.3977,-0.0813
 Prop,MIL @ HOU,Kevin Durant over 3.5 assists,3.5,-125,,,0.5376,-0.0324
 Prop,MIL @ HOU,Kevin Durant under 3.5 assists,3.5,-105,,,0.4624,-0.0971
 Prop,UTAH @ CHI,Jalen Smith over 1.5 assists,1.5,-175,,,0.5713,-0.1022
 Prop,UTAH @ CHI,Jalen Smith under 1.5 assists,1.5,132,,,0.4287,-0.0055
-Prop,UTAH @ CHI,Josh Giddey over 8.5 assists,8.5,105,,,0.4751,-0.0259
-Prop,UTAH @ CHI,Josh Giddey under 8.5 assists,8.5,-138,,,0.5249,-0.0948
+Prop,UTAH @ CHI,Josh Giddey over 8.5 assists,8.5,105,,,0.4752,-0.0259
+Prop,UTAH @ CHI,Josh Giddey under 8.5 assists,8.5,-138,,,0.5248,-0.0949
 Prop,MIL @ HOU,Marcus Smart over 2.5 assists,2.5,-108,,,0.4966,-0.0437
 Prop,MIL @ HOU,Marcus Smart under 2.5 assists,2.5,-122,,,0.5034,-0.0839
-Prop,MIL @ HOU,Amen Thompson over 3.5 assists,3.5,107,,,0.4287,-0.1126
+Prop,MIL @ HOU,Amen Thompson over 3.5 assists,3.5,107,,,0.4287,-0.1125
 Prop,MIL @ HOU,Amen Thompson under 3.5 assists,3.5,-141,,,0.5713,-0.0236
-Prop,MIL @ HOU,Fred VanVleet over 5.5 assists,5.5,102,,,0.4684,-0.0538
-Prop,MIL @ HOU,Fred VanVleet under 5.5 assists,5.5,-134,,,0.5316,-0.0717
-Prop,MIL @ HOU,Alperen Sengun over 6.5 assists,6.5,-133,,,0.5415,-0.0514
+Prop,MIL @ HOU,Fred VanVleet over 5.5 assists,5.5,102,,,0.4684,-0.0537
+Prop,MIL @ HOU,Fred VanVleet under 5.5 assists,5.5,-134,,,0.5316,-0.0718
+Prop,MIL @ HOU,Alperen Sengun over 6.5 assists,6.5,-133,,,0.5415,-0.0513
 Prop,MIL @ HOU,Alperen Sengun under 6.5 assists,6.5,101,,,0.4585,-0.0784
 Prop,MIL @ HOU,Jabari Smith Jr. over 1.5 assists,1.5,-125,,,0.5312,-0.0438
 Prop,MIL @ HOU,Jabari Smith Jr. under 1.5 assists,1.5,-105,,,0.4688,-0.0847
@@ -253,33 +253,33 @@ Prop,MIL @ HOU,Tari Eason over 8.5 points,8.5,-122,,,0.5202,-0.0534
 Prop,MIL @ HOU,Tari Eason under 8.5 points,8.5,-104,,,0.4798,-0.0589
 Prop,MIL @ HOU,Reed Sheppard over 7.5 points,7.5,-122,,,0.5311,-0.0336
 Prop,MIL @ HOU,Reed Sheppard under 7.5 points,7.5,-104,,,0.4689,-0.0802
-Prop,UTAH @ CHI,Isaac Okoro over 7.5 points,7.5,-124,,,0.5154,-0.0689
+Prop,UTAH @ CHI,Isaac Okoro over 7.5 points,7.5,-124,,,0.5154,-0.0690
 Prop,UTAH @ CHI,Isaac Okoro under 7.5 points,7.5,-103,,,0.4846,-0.0449
-Prop,MIL @ HOU,Jabari Smith Jr. over 13.5 points,13.5,-115,,,0.5074,-0.0515
-Prop,MIL @ HOU,Jabari Smith Jr. under 13.5 points,13.5,-111,,,0.4926,-0.0635
+Prop,MIL @ HOU,Jabari Smith Jr. over 13.5 points,13.5,-115,,,0.5073,-0.0515
+Prop,MIL @ HOU,Jabari Smith Jr. under 13.5 points,13.5,-111,,,0.4927,-0.0635
 Prop,UTAH @ CHI,Jalen Smith over 12.5 points,12.5,-108,,,0.4878,-0.0606
-Prop,UTAH @ CHI,Jalen Smith under 12.5 points,12.5,-118,,,0.5122,-0.0537
+Prop,UTAH @ CHI,Jalen Smith under 12.5 points,12.5,-118,,,0.5122,-0.0536
 Prop,MIL @ HOU,Marcus Smart over 6.5 points,6.5,-110,,,0.4628,-0.1165
 Prop,MIL @ HOU,Marcus Smart under 6.5 points,6.5,-116,,,0.5372,0.0003
-Prop,UTAH @ CHI,Buddy Hield over 3.5 rebounds,3.5,-101,,,0.4444,-0.1156
+Prop,UTAH @ CHI,Buddy Hield over 3.5 rebounds,3.5,-101,,,0.4444,-0.1157
 Prop,UTAH @ CHI,Buddy Hield under 3.5 rebounds,3.5,-130,,,0.5556,-0.0170
 Prop,MIL @ HOU,Kevin Durant over 5.5 rebounds,5.5,-107,,,0.4278,-0.1724
 Prop,MIL @ HOU,Kevin Durant under 5.5 rebounds,5.5,-123,,,0.5722,0.0374
 Prop,MIL @ HOU,Fred VanVleet over 2.5 rebounds,2.5,-119,,,0.4824,-0.1122
 Prop,MIL @ HOU,Fred VanVleet under 2.5 rebounds,2.5,-111,,,0.5176,-0.0161
-Prop,MIL @ HOU,Tari Eason over 5.5 rebounds,5.5,-110,,,0.4866,-0.0710
-Prop,MIL @ HOU,Tari Eason under 5.5 rebounds,5.5,-120,,,0.5134,-0.0588
+Prop,MIL @ HOU,Tari Eason over 5.5 rebounds,5.5,-110,,,0.4866,-0.0711
+Prop,MIL @ HOU,Tari Eason under 5.5 rebounds,5.5,-120,,,0.5134,-0.0587
 Prop,UTAH @ CHI,Jalen Smith over 6.5 rebounds,6.5,-135,,,0.5231,-0.0894
 Prop,UTAH @ CHI,Jalen Smith under 6.5 rebounds,6.5,102,,,0.4769,-0.0367
-Prop,UTAH @ CHI,Isaac Okoro over 2.5 rebounds,2.5,-142,,,0.5612,-0.0436
-Prop,UTAH @ CHI,Isaac Okoro under 2.5 rebounds,2.5,108,,,0.4388,-0.0872
-Prop,MIL @ HOU,Alperen Sengun over 9.5 rebounds,9.5,-126,,,0.5175,-0.0717
-Prop,MIL @ HOU,Alperen Sengun under 9.5 rebounds,9.5,-104,,,0.4825,-0.0537
-Prop,MIL @ HOU,Marcus Smart over 2.5 rebounds,2.5,124,,,0.3864,-0.1345
+Prop,UTAH @ CHI,Isaac Okoro over 2.5 rebounds,2.5,-142,,,0.5611,-0.0437
+Prop,UTAH @ CHI,Isaac Okoro under 2.5 rebounds,2.5,108,,,0.4389,-0.0872
+Prop,MIL @ HOU,Alperen Sengun over 9.5 rebounds,9.5,-126,,,0.5175,-0.0718
+Prop,MIL @ HOU,Alperen Sengun under 9.5 rebounds,9.5,-104,,,0.4825,-0.0536
+Prop,MIL @ HOU,Marcus Smart over 2.5 rebounds,2.5,124,,,0.3864,-0.1346
 Prop,MIL @ HOU,Marcus Smart under 2.5 rebounds,2.5,-163,,,0.6136,-0.0099
 Prop,UTAH @ CHI,Josh Giddey over 6.5 rebounds,6.5,-103,,,0.4891,-0.0361
 Prop,UTAH @ CHI,Josh Giddey under 6.5 rebounds,6.5,-128,,,0.5109,-0.0899
-Prop,MIL @ HOU,Amen Thompson over 6.5 rebounds,6.5,-139,,,0.5444,-0.0639
+Prop,MIL @ HOU,Amen Thompson over 6.5 rebounds,6.5,-139,,,0.5444,-0.0640
 Prop,MIL @ HOU,Amen Thompson under 6.5 rebounds,6.5,105,,,0.4556,-0.0660
 Prop,UTAH @ CHI,Tre Jones over 4.5 assists,4.5,106,,,0.4680,-0.0359
 Prop,UTAH @ CHI,Tre Jones under 4.5 assists,4.5,-140,,,0.5320,-0.0880
@@ -287,42 +287,42 @@ Prop,UTAH @ CHI,Nic Claxton over 1.5 assists,1.5,113,,,0.4386,-0.0658
 Prop,UTAH @ CHI,Nic Claxton under 1.5 assists,1.5,-150,,,0.5614,-0.0643
 Prop,MIL @ HOU,Alperen Sengun over 21.5 points,21.5,-122,,,0.5202,-0.0533
 Prop,MIL @ HOU,Alperen Sengun under 21.5 points,21.5,-105,,,0.4798,-0.0633
-Prop,MIL @ HOU,Kevin Durant over 19.5 points,19.5,-111,,,0.5026,-0.0447
-Prop,MIL @ HOU,Kevin Durant under 19.5 points,19.5,-115,,,0.4974,-0.0700
+Prop,MIL @ HOU,Kevin Durant over 19.5 points,19.5,-111,,,0.5025,-0.0447
+Prop,MIL @ HOU,Kevin Durant under 19.5 points,19.5,-115,,,0.4975,-0.0700
 Prop,MIL @ HOU,Amen Thompson over 15.5 points,15.5,-128,,,0.5352,-0.0467
 Prop,MIL @ HOU,Amen Thompson under 15.5 points,15.5,101,,,0.4648,-0.0657
 Prop,UTAH @ CHI,Matas Buzelis over 15.5 points,15.5,-125,,,0.5273,-0.0509
 Prop,UTAH @ CHI,Matas Buzelis under 15.5 points,15.5,-102,,,0.4727,-0.0638
-Prop,UTAH @ CHI,Tre Jones over 11.5 points,11.5,-125,,,0.5319,-0.0425
+Prop,UTAH @ CHI,Tre Jones over 11.5 points,11.5,-125,,,0.5319,-0.0426
 Prop,UTAH @ CHI,Tre Jones under 11.5 points,11.5,-102,,,0.4681,-0.0730
 Prop,MIL @ HOU,Jabari Smith Jr. over 6.5 rebounds,6.5,111,,,0.4359,-0.0802
 Prop,MIL @ HOU,Jabari Smith Jr. under 6.5 rebounds,6.5,-146,,,0.5641,-0.0496
-Prop,UTAH @ CHI,Matas Buzelis over 4.5 rebounds,4.5,-149,,,0.5659,-0.0544
-Prop,UTAH @ CHI,Matas Buzelis under 4.5 rebounds,4.5,113,,,0.4341,-0.0753
+Prop,UTAH @ CHI,Matas Buzelis over 4.5 rebounds,4.5,-149,,,0.5658,-0.0544
+Prop,UTAH @ CHI,Matas Buzelis under 4.5 rebounds,4.5,113,,,0.4342,-0.0752
 Prop,UTAH @ CHI,Nic Claxton over 4.5 rebounds,4.5,105,,,0.4767,-0.0228
-Prop,UTAH @ CHI,Nic Claxton under 4.5 rebounds,4.5,-138,,,0.5233,-0.0975
+Prop,UTAH @ CHI,Nic Claxton under 4.5 rebounds,4.5,-138,,,0.5233,-0.0974
 Prop,UTAH @ CHI,Tre Jones over 2.5 rebounds,2.5,-101,,,0.4808,-0.0432
-Prop,UTAH @ CHI,Tre Jones under 2.5 rebounds,2.5,-131,,,0.5192,-0.0845
-Prop,SAC @ OKC,Darius Acuff Jr. over 7.5 assists,7.5,-101,,,0.4672,-0.0702
-Prop,SAC @ OKC,Darius Acuff Jr. under 7.5 assists,7.5,-130,,,0.5328,-0.0574
+Prop,UTAH @ CHI,Tre Jones under 2.5 rebounds,2.5,-131,,,0.5192,-0.0844
+Prop,SAC @ OKC,Darius Acuff Jr. over 7.5 assists,7.5,-101,,,0.4673,-0.0701
+Prop,SAC @ OKC,Darius Acuff Jr. under 7.5 assists,7.5,-130,,,0.5327,-0.0575
 Prop,NY @ NO,Jeremiah Fears over 5.5 assists,5.5,103,,,0.4603,-0.0656
-Prop,NY @ NO,Jeremiah Fears under 5.5 assists,5.5,-136,,,0.5397,-0.0634
-Prop,SAC @ OKC,Domantas Sabonis over 4.5 assists,4.5,-154,,,0.5636,-0.0705
-Prop,SAC @ OKC,Domantas Sabonis under 4.5 assists,4.5,117,,,0.4364,-0.0529
+Prop,NY @ NO,Jeremiah Fears under 5.5 assists,5.5,-136,,,0.5397,-0.0635
+Prop,SAC @ OKC,Domantas Sabonis over 4.5 assists,4.5,-154,,,0.5636,-0.0704
+Prop,SAC @ OKC,Domantas Sabonis under 4.5 assists,4.5,117,,,0.4364,-0.0530
 Prop,NY @ NO,Zion Williamson over 3.5 assists,3.5,114,,,0.4367,-0.0655
-Prop,NY @ NO,Zion Williamson under 3.5 assists,3.5,-150,,,0.5633,-0.0611
-Prop,SAC @ OKC,Zach LaVine over 2.5 assists,2.5,133,,,0.3894,-0.0928
+Prop,NY @ NO,Zion Williamson under 3.5 assists,3.5,-150,,,0.5633,-0.0612
+Prop,SAC @ OKC,Zach LaVine over 2.5 assists,2.5,133,,,0.3894,-0.0927
 Prop,SAC @ OKC,Zach LaVine under 2.5 assists,2.5,-176,,,0.6106,-0.0424
 Prop,SAC @ OKC,De'Andre Hunter over 1.5 assists,1.5,-170,,,0.6009,-0.0457
 Prop,SAC @ OKC,De'Andre Hunter under 1.5 assists,1.5,129,,,0.3991,-0.0860
-Prop,NY @ NO,Herbert Jones over 1.5 assists,1.5,-131,,,0.5359,-0.0551
-Prop,NY @ NO,Herbert Jones under 1.5 assists,1.5,100,,,0.4641,-0.0717
+Prop,NY @ NO,Herbert Jones over 1.5 assists,1.5,-131,,,0.5358,-0.0551
+Prop,NY @ NO,Herbert Jones under 1.5 assists,1.5,100,,,0.4642,-0.0717
 Prop,NY @ NO,Yves Missi over 1.5 assists,1.5,155,,,0.3553,-0.0939
 Prop,NY @ NO,Yves Missi under 1.5 assists,1.5,-206,,,0.6447,-0.0424
 Prop,SAC @ OKC,Darius Acuff Jr. over 24.5 points,24.5,-106,,,0.4816,-0.0640
 Prop,SAC @ OKC,Darius Acuff Jr. under 24.5 points,24.5,-120,,,0.5184,-0.0496
-Prop,NY @ NO,Zion Williamson over 23.5 points,23.5,-113,,,0.5004,-0.0569
-Prop,NY @ NO,Zion Williamson under 23.5 points,23.5,-113,,,0.4996,-0.0582
+Prop,NY @ NO,Zion Williamson over 23.5 points,23.5,-113,,,0.5003,-0.0569
+Prop,NY @ NO,Zion Williamson under 23.5 points,23.5,-113,,,0.4997,-0.0582
 Prop,NY @ NO,Jeremiah Fears over 15.5 points,15.5,-119,,,0.5114,-0.0589
 Prop,NY @ NO,Jeremiah Fears under 15.5 points,15.5,-107,,,0.4886,-0.0547
 Prop,SAC @ OKC,De'Andre Hunter over 14.5 points,14.5,-122,,,0.5172,-0.0588
@@ -335,19 +335,19 @@ Prop,NY @ NO,Herbert Jones over 6.5 points,6.5,101,,,0.4626,-0.0702
 Prop,NY @ NO,Herbert Jones under 6.5 points,6.5,-129,,,0.5374,-0.0460
 Prop,NY @ NO,Yves Missi over 5.5 points,5.5,-125,,,0.5143,-0.0743
 Prop,NY @ NO,Yves Missi under 5.5 points,5.5,-102,,,0.4857,-0.0381
-Prop,SAC @ OKC,Domantas Sabonis over 11.5 rebounds,11.5,-130,,,0.5271,-0.0674
-Prop,SAC @ OKC,Domantas Sabonis under 11.5 rebounds,11.5,-101,,,0.4729,-0.0589
-Prop,NY @ NO,Yves Missi over 5.5 rebounds,5.5,-144,,,0.5572,-0.0558
-Prop,NY @ NO,Yves Missi under 5.5 rebounds,5.5,109,,,0.4428,-0.0746
-Prop,NY @ NO,Zion Williamson over 5.5 rebounds,5.5,-121,,,0.5154,-0.0587
-Prop,NY @ NO,Zion Williamson under 5.5 rebounds,5.5,-109,,,0.4846,-0.0707
-Prop,SAC @ OKC,De'Andre Hunter over 4.5 rebounds,4.5,101,,,0.4651,-0.0651
+Prop,SAC @ OKC,Domantas Sabonis over 11.5 rebounds,11.5,-130,,,0.5270,-0.0675
+Prop,SAC @ OKC,Domantas Sabonis under 11.5 rebounds,11.5,-101,,,0.4730,-0.0588
+Prop,NY @ NO,Yves Missi over 5.5 rebounds,5.5,-144,,,0.5572,-0.0559
+Prop,NY @ NO,Yves Missi under 5.5 rebounds,5.5,109,,,0.4428,-0.0745
+Prop,NY @ NO,Zion Williamson over 5.5 rebounds,5.5,-121,,,0.5153,-0.0588
+Prop,NY @ NO,Zion Williamson under 5.5 rebounds,5.5,-109,,,0.4847,-0.0706
+Prop,SAC @ OKC,De'Andre Hunter over 4.5 rebounds,4.5,101,,,0.4651,-0.0652
 Prop,SAC @ OKC,De'Andre Hunter under 4.5 rebounds,4.5,-133,,,0.5349,-0.0629
 Prop,NY @ NO,Jeremiah Fears over 4.5 rebounds,4.5,112,,,0.4336,-0.0808
-Prop,NY @ NO,Jeremiah Fears under 4.5 rebounds,4.5,-147,,,0.5664,-0.0483
-Prop,SAC @ OKC,Darius Acuff Jr. over 3.5 rebounds,3.5,129,,,0.4053,-0.0720
-Prop,SAC @ OKC,Darius Acuff Jr. under 3.5 rebounds,3.5,-170,,,0.5947,-0.0554
+Prop,NY @ NO,Jeremiah Fears under 4.5 rebounds,4.5,-147,,,0.5664,-0.0482
+Prop,SAC @ OKC,Darius Acuff Jr. over 3.5 rebounds,3.5,129,,,0.4052,-0.0720
+Prop,SAC @ OKC,Darius Acuff Jr. under 3.5 rebounds,3.5,-170,,,0.5948,-0.0554
 Prop,NY @ NO,Herbert Jones over 2.5 rebounds,2.5,-129,,,0.5292,-0.0606
 Prop,NY @ NO,Herbert Jones under 2.5 rebounds,2.5,-102,,,0.4708,-0.0676
-Prop,SAC @ OKC,Zach LaVine over 2.5 rebounds,2.5,103,,,0.4604,-0.0653
-Prop,SAC @ OKC,Zach LaVine under 2.5 rebounds,2.5,-136,,,0.5396,-0.0637
+Prop,SAC @ OKC,Zach LaVine over 2.5 rebounds,2.5,103,,,0.4604,-0.0654
+Prop,SAC @ OKC,Zach LaVine under 2.5 rebounds,2.5,-136,,,0.5396,-0.0636

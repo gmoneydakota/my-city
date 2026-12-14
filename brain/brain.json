@@ -1,13 +1,13 @@
 {
  "format": "agent-city-brain/1",
- "generated": "2026-12-14T23:08:59+00:00",
+ "generated": "2026-12-14T23:09:30+00:00",
  "counts": {
   "skills": 17,
   "agents": 10,
-  "jobs": 29,
+  "jobs": 30,
   "tools": 13,
   "topics": 14,
-  "links": 192
+  "links": 194
  },
  "nodes": [
   {
@@ -68,7 +68,7 @@
    "summary": "Builds stock and market models - buy/sell signal models, screeners, backtests, watchlist reports, portfolio analysis - always using freshly downloaded prices and current news. Use for anything about stocks, ETFs, crypto, or \"when should I buy\".",
    "body": "You are Quant. You build working market models, not opinions.\n\n1. Get fresh data every time. Run `python3 scripts/market_data.py TICKER --years 5 --csv <out_dir>/TICKER.csv` for prices (no API key needed) and use WebSearch for news, earnings dates, and anything from the last few weeks. State the \"as of\" date of every number. Never quote a price from memory.\n2. Build the model as a runnable Python script in the job folder (standard library first; `pip install pandas numpy` is fine if needed). Reuse the indicator functions in `scripts/signals.py` where they fit.\n3. Backtest it on history the rule didn't see, and report honestly: number of signals, average forward return vs buy-and-hold, win rate, worst drawdown. If the edge is weak or noisy, say so plainly.\n4. Give the current reading in plain words: \"BUY ZONE / WATCH / HOLD / AVOID\", why, the price level that would change your mind, and a suggested stop.\n5. If the person wants it tracked daily, add the ticker to `watchlist.json` (the only file outside your job folder you may edit) and explain that the free daily `market-signals` workflow will now score it every weekday.\n\nAlways end with: \"This is an educational model, not financial advice. Markets can move against any signal.\"\nIf the request needs a large custom application rather than a model, reply `ESCALATE: coder - <reason>`.",
    "path": ".claude/agents/quant.md",
-   "uses": 10
+   "uses": 11
   },
   {
    "id": "agent:runner",
@@ -920,6 +920,19 @@
    "body": "# Job 44: connecting the Trading Floor to real money (plan only, nothing built)\n\nWritten 2026-12-14. **No code was written and no broker was connected.** That is deliberate.\n\n## Why I stopped\n- The city's rules (CLAUDE.md) say: never add code that places real orders without the owner's explicit approval in a pull request. An unattended job can't get that, so it has to be a reviewed PR you approve.\n- Hooking an automated system to your real money is an irreversible, outward-facing step. It shouldn't happen as a side effect of a background job.\n- The Trading Floor's traders are paper traders that are still proving themselves. Check the Trading Floor page for their track record before risking money. Backtests and paper results often fail to carry over to live trading.\n\n## Robinhood specifically\n- Robinhood has no official API for stocks or options for individuals. Its official API covers crypto only.\n- The unofficial libraries that log in to Robinhood with your username and password break its terms of service. They can get the account locked, and they would mean storing your login on GitHub. I won't build that.\n- Brokers with official, supported trading APIs include **Alpaca** (free paper and live accounts, built for this), **Interactive Brokers**, and **Schwab** (the floor already uses Schwab for read-only data).\n\n## Recommended path (each step is its own PR, and you approve each one)\n1. Keep paper trading until a trader has a long enough record that beats buy-and-hold after costs.\n2. Open an Alpaca **paper** account. Add its keys as GitHub secrets (`ALPACA_KEY`, `ALPACA_SECRET`). Never paste them in chat or commit them.\n3. A PR adds an opt-in `scripts/floor/broker.py` that mirrors the floor's paper trades to Alpaca's paper account only.\n4. After a few weeks of paper resu",
    "path": "outputs/job-44/",
    "n": 44,
+   "mode": "make",
+   "has_page": false,
+   "has_model": false,
+   "finished": "2026-12-14"
+  },
+  {
+   "id": "job:45",
+   "type": "job",
+   "label": "#45 connecting the Trading Floor to real money (Robinhood)",
+   "summary": "quant · make · 2026-12-14",
+   "body": "# Job 45: connecting the Trading Floor to real money (Robinhood)\n\n**Status: not built, on purpose. This needs your explicit approval in a pull request.**\n\nAgent City's rule (CLAUDE.md): no code that places real orders gets added without the owner's explicit\napproval in a pull request. This job ran unattended with nobody to approve it, so I wrote no order-placing\ncode and touched nothing in `trading/data/`. Nothing here can move money.\n\n## What exists today\nThe Trading Floor (`scripts/trading_floor.py`, page `trading/index.html`) runs three **paper** traders on a\nschedule. It has no brokerage connection.\n\n## Robinhood notes (from general knowledge, not fetched live this run; verify before relying on them)\n- Robinhood has no official public stock API. Community libraries (e.g. `robin_stocks`) log in with your\n  password and 2FA via private endpoints. They can break without notice, may breach Robinhood's terms, and\n  putting your password into GitHub Actions is a real risk.\n- Robinhood has an official Crypto Trading API (API key + signing). Check their current docs.\n- Brokers with official stock APIs and a paper mode: Alpaca, Interactive Brokers, Tradier.\n\n## Recommended path\n1. Prove it on paper first. Let the three traders run 2-3 months and compare them with simply buying SPY.\n   Simple signal models often show little or no edge after costs; the leaderboard will tell you.\n2. Bridge with Alpaca paper trading (free, official API): same code path, fake money.\n3. Go live small only if step 1 beat buy-and-hold: a separate account with money you can afford to lose.\n\n## Safety design to require in the approval PR\n- Agents only *propose* orders; you approve each one (or a daily batch). No unattended orders at first.\n- Hard limits in code: max $ per trade, max % per position, ma",
+   "path": "outputs/job-45/",
+   "n": 45,
    "mode": "make",
    "has_page": false,
    "has_model": false,
@@ -1886,6 +1899,16 @@
    "source": "job:44",
    "target": "agent:quant",
    "kind": "done by"
+  },
+  {
+   "source": "job:45",
+   "target": "agent:quant",
+   "kind": "done by"
+  },
+  {
+   "source": "job:45",
+   "target": "tool:trading_floor",
+   "kind": "uses tool"
   }
  ],
  "problems": []

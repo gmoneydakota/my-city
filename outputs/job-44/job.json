@@ -1,0 +1,18 @@
+{
+  "job": 44,
+  "agent": "quant",
+  "model": "sonnet",
+  "tier": "standard",
+  "mode": "make",
+  "route": "keyword rules (free)",
+  "escalated_from": null,
+  "builds_on": null,
+  "repeat": null,
+  "has_page": false,
+  "has_model": false,
+  "turns": 4,
+  "cost_usd_estimate": 0.0925,
+  "ok": true,
+  "subtype": "success",
+  "finished_at": "2026-12-14T23:08:57+00:00"
+}

@@ -1,0 +1,71 @@
+kind,game,selection,line,dk_odds,p_model,p_market,p_blend,ev
+ML,PIT @ JAX,JAX ML,,-273.0,0.6822,0.7159,0.7143,-0.0241
+ML,PIT @ JAX,PIT ML,,224.0,0.3178,0.2841,0.2857,-0.0743
+Spread,PIT @ JAX,JAX -6,-6.0,-112.0,0.4804,0.5058,0.5052,-0.0438
+Spread,PIT @ JAX,PIT +6,6.0,-107.0,0.5196,0.4942,0.4948,-0.0427
+Total,PIT @ JAX,Over 37.5,37.5,-107.0,0.6132,0.4930,0.4957,-0.0411
+Total,PIT @ JAX,Under 37.5,37.5,-113.0,0.3868,0.5070,0.5043,-0.0494
+ML,SF @ LAC,LAC ML,,630.0,0.1494,0.1066,0.1087,-0.2065
+ML,SF @ LAC,SF ML,,-950.0,0.8506,0.8934,0.8913,-0.0149
+Spread,SF @ LAC,LAC +12.5,12.5,-104.0,0.5201,0.4872,0.4880,-0.0427
+Spread,SF @ LAC,SF -12.5,-12.5,-115.0,0.4799,0.5128,0.5120,-0.0429
+Total,SF @ LAC,Over 47.5,47.5,-110.0,0.5375,0.5000,0.5008,-0.0439
+Total,SF @ LAC,Under 47.5,47.5,-110.0,0.4625,0.5000,0.4992,-0.0470
+Prop,PIT @ JAX,Trevor Lawrence over 226.5 pass_yds,226.5,-111,,,0.5006,-0.0485
+Prop,PIT @ JAX,Trevor Lawrence under 226.5 pass_yds,226.5,-113,,,0.4994,-0.0586
+Prop,PIT @ JAX,Mason Rudolph over 182.5 pass_yds,182.5,-112,,,0.4977,-0.0580
+Prop,PIT @ JAX,Mason Rudolph under 182.5 pass_yds,182.5,-112,,,0.5023,-0.0492
+Prop,PIT @ JAX,Jakobi Meyers over 52.5 rec_yds,52.5,-112,,,0.5000,-0.0536
+Prop,PIT @ JAX,Jakobi Meyers under 52.5 rec_yds,52.5,-112,,,0.5000,-0.0536
+Prop,PIT @ JAX,DK Metcalf over 41.5 rec_yds,41.5,-111,,,0.4988,-0.0518
+Prop,PIT @ JAX,DK Metcalf under 41.5 rec_yds,41.5,-113,,,0.5012,-0.0552
+Prop,PIT @ JAX,Josh Cameron over 36.5 rec_yds,36.5,-111,,,0.5047,-0.0406
+Prop,PIT @ JAX,Josh Cameron under 36.5 rec_yds,36.5,-113,,,0.4953,-0.0664
+Prop,PIT @ JAX,Brenton Strange over 32.5 rec_yds,32.5,-113,,,0.5026,-0.0526
+Prop,PIT @ JAX,Brenton Strange under 32.5 rec_yds,32.5,-111,,,0.4974,-0.0545
+Prop,PIT @ JAX,Pat Freiermuth over 20.5 rec_yds,20.5,-113,,,0.5029,-0.0521
+Prop,PIT @ JAX,Pat Freiermuth under 20.5 rec_yds,20.5,-111,,,0.4971,-0.0551
+Prop,PIT @ JAX,Germie Bernard over 20.5 rec_yds,20.5,-112,,,0.5008,-0.0521
+Prop,PIT @ JAX,Germie Bernard under 20.5 rec_yds,20.5,-112,,,0.4992,-0.0550
+Prop,PIT @ JAX,Jaylen Warren over 18.5 rec_yds,18.5,-109,,,0.4903,-0.0598
+Prop,PIT @ JAX,Jaylen Warren under 18.5 rec_yds,18.5,-115,,,0.5097,-0.0472
+Prop,PIT @ JAX,Brian Thomas Jr. over 15.5 rec_yds,15.5,-113,,,0.4998,-0.0579
+Prop,PIT @ JAX,Brian Thomas Jr. under 15.5 rec_yds,15.5,-111,,,0.5002,-0.0491
+Prop,PIT @ JAX,Travis Hunter over 14.5 rec_yds,14.5,-115,,,0.4987,-0.0677
+Prop,PIT @ JAX,Travis Hunter under 14.5 rec_yds,14.5,-109,,,0.5013,-0.0388
+Prop,PIT @ JAX,Michael Pittman Jr. over 12.5 rec_yds,12.5,-115,,,0.5010,-0.0633
+Prop,PIT @ JAX,Michael Pittman Jr. under 12.5 rec_yds,12.5,-109,,,0.4990,-0.0433
+Prop,PIT @ JAX,Darnell Washington over 12.5 rec_yds,12.5,-111,,,0.5011,-0.0475
+Prop,PIT @ JAX,Darnell Washington under 12.5 rec_yds,12.5,-113,,,0.4989,-0.0595
+Prop,PIT @ JAX,Nate Boerkircher over 10.5 rec_yds,10.5,-113,,,0.4998,-0.0579
+Prop,PIT @ JAX,Nate Boerkircher under 10.5 rec_yds,10.5,-111,,,0.5002,-0.0492
+Prop,PIT @ JAX,Jakobi Meyers over 4.5 receptions,4.5,-137,,,0.5439,-0.0591
+Prop,PIT @ JAX,Jakobi Meyers under 4.5 receptions,4.5,107,,,0.4561,-0.0559
+Prop,PIT @ JAX,DK Metcalf over 3.5 receptions,3.5,107,,,0.4555,-0.0571
+Prop,PIT @ JAX,DK Metcalf under 3.5 receptions,3.5,-137,,,0.5445,-0.0581
+Prop,PIT @ JAX,Brenton Strange over 3.5 receptions,3.5,122,,,0.4272,-0.0515
+Prop,PIT @ JAX,Brenton Strange under 3.5 receptions,3.5,-156,,,0.5728,-0.0601
+Prop,PIT @ JAX,Josh Cameron over 3.5 receptions,3.5,127,,,0.3982,-0.0962
+Prop,PIT @ JAX,Josh Cameron under 3.5 receptions,3.5,-162,,,0.6018,-0.0267
+Prop,PIT @ JAX,Jaylen Warren over 2.5 receptions,2.5,-122,,,0.5217,-0.0507
+Prop,PIT @ JAX,Jaylen Warren under 2.5 receptions,2.5,-104,,,0.4783,-0.0618
+Prop,PIT @ JAX,Pat Freiermuth over 2.5 receptions,2.5,107,,,0.4454,-0.0781
+Prop,PIT @ JAX,Pat Freiermuth under 2.5 receptions,2.5,-137,,,0.5546,-0.0405
+Prop,PIT @ JAX,Germie Bernard over 2.5 receptions,2.5,110,,,0.4522,-0.0503
+Prop,PIT @ JAX,Germie Bernard under 2.5 receptions,2.5,-141,,,0.5478,-0.0638
+Prop,PIT @ JAX,Travis Hunter over 1.5 receptions,1.5,-156,,,0.5623,-0.0772
+Prop,PIT @ JAX,Travis Hunter under 1.5 receptions,1.5,122,,,0.4377,-0.0283
+Prop,PIT @ JAX,Brian Thomas Jr. over 1.5 receptions,1.5,-102,,,0.4712,-0.0669
+Prop,PIT @ JAX,Brian Thomas Jr. under 1.5 receptions,1.5,-125,,,0.5288,-0.0481
+Prop,PIT @ JAX,Michael Pittman Jr. over 1.5 receptions,1.5,109,,,0.4391,-0.0822
+Prop,PIT @ JAX,Michael Pittman Jr. under 1.5 receptions,1.5,-139,,,0.5609,-0.0356
+Prop,PIT @ JAX,Darnell Washington over 1.5 receptions,1.5,119,,,0.4190,-0.0823
+Prop,PIT @ JAX,Darnell Washington under 1.5 receptions,1.5,-152,,,0.5810,-0.0368
+Prop,PIT @ JAX,Nate Boerkircher over 1.5 receptions,1.5,165,,,0.3235,-0.1428
+Prop,PIT @ JAX,Nate Boerkircher under 1.5 receptions,1.5,-213,,,0.6765,-0.0058
+Prop,PIT @ JAX,Jaylen Warren over 52.5 rush_yds,52.5,-113,,,0.5028,-0.0523
+Prop,PIT @ JAX,Jaylen Warren under 52.5 rush_yds,52.5,-111,,,0.4972,-0.0548
+Prop,PIT @ JAX,Trevor Lawrence over 9.5 rush_yds,9.5,-118,,,0.5119,-0.0543
+Prop,PIT @ JAX,Trevor Lawrence under 9.5 rush_yds,9.5,-106,,,0.4881,-0.0514
+Prop,PIT @ JAX,Mason Rudolph over 4.5 rush_yds,4.5,-110,,,0.4955,-0.0540
+Prop,PIT @ JAX,Mason Rudolph under 4.5 rush_yds,4.5,-114,,,0.5045,-0.0530

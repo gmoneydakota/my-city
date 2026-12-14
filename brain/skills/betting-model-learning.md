@@ -24,3 +24,4 @@ Changes to the Lucky Tower model in `bets/`, or measuring whether it is any good
 - Hold figures (e.g. 10%) are typical values, not measured. Write them in the README as assumptions.
 - Before you report a change as made, grep for its constant or function name in `bets/betmodel/`. A job's own README can describe code that is not in the files.
 - Before testing a new factor for an edge, run it through `factor-edge-test` (break-even and standard error).
+- Before adding a side-bias constant, split the graded pairs at the median date. Job 39 found overs 45.1% vs unders 54.9% in the first half and 50/50 in the second, so the full-window gap (47.4% vs 52.6%, n=4,717 pairs) had faded; no change was made.

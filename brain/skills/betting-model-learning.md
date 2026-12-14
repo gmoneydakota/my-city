@@ -23,4 +23,5 @@ Changes to the Lucky Tower model in `bets/`, or measuring whether it is any good
 - Two days of graded rows is not a trend. Say so and set a date to re-check the bucket that moved.
 - Hold figures (e.g. 10%) are typical values, not measured. Write them in the README as assumptions.
 - Before you report a change as made, grep for its constant or function name in `bets/betmodel/`. A job's own README can describe code that is not in the files.
+- Before adding a side-bias fix, split the gap by window half and by the latest 7-14 days. Job 36 found the over gap was -4.8 points in the first half, -0.2 in the second and -0.5 in the last week (n=722), so a fixed discount would chase a fading pattern. Also grep for the constant: job 27's over discount never landed in the code.
 - Before testing a new factor for an edge, run it through `factor-edge-test` (break-even and standard error).

@@ -2,7 +2,7 @@
 title: Improve the self-learning betting model
 tags: bets, nfl, nba, calibration, walk-forward, learning
 agents: quant, coder
-learned_from: 2, 6, 22, 26, 27
+learned_from: 2, 6, 22, 26, 27, 42
 related: stock-signal-model, factor-edge-test
 ---
 ## When to use
@@ -24,3 +24,5 @@ Changes to the Lucky Tower model in `bets/`, or measuring whether it is any good
 - Hold figures (e.g. 10%) are typical values, not measured. Write them in the README as assumptions.
 - Before you report a change as made, grep for its constant or function name in `bets/betmodel/`. A job's own README can describe code that is not in the files.
 - Before testing a new factor for an edge, run it through `factor-edge-test` (break-even and standard error).
+- Before adding a side-bias fix, split the graded rows into earlier and later halves by date. Job 42 found over props -4.3 pts in the first half and +1.5 in the second, so the full-window -1.4 gap was not a stable edge. Don't act on it.
+- Shadow bets log both sides of every game, so their win rate is 50% by construction. Judge game markets by log loss and by rows where the model strongly disagrees with the market, not by overall hit rate.

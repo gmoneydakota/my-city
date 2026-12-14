@@ -1082,17 +1082,11 @@
   {
     "date": "2026-12-14",
     "lessons": [
-      "Player props: trusting the model 6% \u2192 1% after 10574 graded props.",
-      "NFL pass_tds: projections ran too high (avg 1.5 projected vs 1.49 actual over 158 players) \u2192 now scaled \u00d70.999.",
-      "NFL pass_tds: was overconfident about player swings \u2192 uncertainty \u00d71.027.",
-      "NFL pass_yds: projections ran too low (avg 225.96 projected vs 226.92 actual over 161 players) \u2192 now scaled \u00d71.003.",
-      "NFL receptions: projections ran too high (avg 2.95 projected vs 2.94 actual over 1030 players) \u2192 now scaled \u00d70.997.",
-      "NFL rush_yds: projections ran too low (avg 35.44 projected vs 36.04 actual over 533 players) \u2192 now scaled \u00d71.015.",
-      "NFL rush_yds: was overconfident about player swings \u2192 uncertainty \u00d71.248."
+      "Not enough finished games yet to change anything. Still collecting results."
     ],
     "scoreboard": {
-      "graded_bets": 15002,
-      "graded_projections": 21234,
+      "graded_bets": 15006,
+      "graded_projections": 21242,
       "model_leans": {
         "w": 435,
         "l": 545,

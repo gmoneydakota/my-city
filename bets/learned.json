@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T05:25:44+00:00",
+  "updated": "2026-12-14T07:38:34+00:00",
   "game_weights": {
     "ML": 0.049,
     "Spread": 0.026,
@@ -28,9 +28,9 @@
       "logloss_blend": 0.6928
     },
     "Prop": {
-      "n": 10574,
+      "n": 10578,
       "raw_best": 0.0,
-      "logloss_model": 0.7144,
+      "logloss_model": 0.7145,
       "logloss_market": 0.6898,
       "logloss_blend": 0.6898
     }
@@ -86,31 +86,31 @@
       "avg_actual": 226.92
     },
     "nfl:rec_yds": {
-      "scale": 1.0166,
-      "sd_scale": 1.1679,
-      "n": 1044,
-      "avg_proj": 32.99,
-      "avg_actual": 33.58
+      "scale": 1.0162,
+      "sd_scale": 1.1671,
+      "n": 1047,
+      "avg_proj": 32.92,
+      "avg_actual": 33.5
     },
     "nfl:receptions": {
-      "scale": 0.9967,
-      "sd_scale": 1.0067,
-      "n": 1030,
+      "scale": 0.9959,
+      "sd_scale": 1.0062,
+      "n": 1033,
       "avg_proj": 2.95,
       "avg_actual": 2.94
     },
     "nfl:rush_yds": {
-      "scale": 1.0146,
-      "sd_scale": 1.2479,
-      "n": 533,
-      "avg_proj": 35.44,
-      "avg_actual": 36.04
+      "scale": 1.0147,
+      "sd_scale": 1.247,
+      "n": 535,
+      "avg_proj": 35.42,
+      "avg_actual": 36.01
     }
   },
   "prop_weight": 0.007,
   "scoreboard": {
-    "graded_bets": 15002,
-    "graded_projections": 21234,
+    "graded_bets": 15006,
+    "graded_projections": 21242,
     "model_leans": {
       "w": 435,
       "l": 545,

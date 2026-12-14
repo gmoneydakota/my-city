@@ -38,8 +38,6 @@ you start. If you work out something reusable that isn't here, add a skill (see 
 - watchlist.json: Tickers the free daily market scan follows
 
 ## Recent jobs (outputs/job-N/)
-- #22 weekly betting-model self-improvement (2026-11-02) (quant · upgrade · 2026-11-02)
-- #26 Brain dream (week of 1 to 8 Nov 2026) (scribe · make · 2026-11-08)
 - #27 The change is made and tests pass (cd bets && python3 testbetmodel.py: 22 tests, OK). The … (quant · upgrade · 2026-11-09)
 - #29 Job #29 (scribe · make · 2026-11-15)
 - #30 weekly betting-model self-improvement (16 Nov 2026) (quant · upgrade · 2026-11-16)
@@ -50,3 +48,5 @@ you start. If you work out something reusable that isn't here, add a skill (see 
 - #38 Job #38 (scribe · make · 2026-12-06)
 - #39 weekly betting-model review (2026-12-07) (quant · upgrade · 2026-12-07)
 - #41 Job #41 (scribe · make · 2026-12-14)
+- #42 weekly betting-model review (data as of 2026-12-14) (quant · upgrade · 2026-12-14)
+- #44 connecting the Trading Floor to real money (plan only, nothing built) (quant · make · 2026-12-14)

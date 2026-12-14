@@ -3,17 +3,36 @@ title: Build a stock buy/sell signal model
 tags: stocks, quant, backtest, signals, market
 agents: quant
 learned_from:
-related: betting-model-learning
+related: betting-model-learning, factor-edge-test, edge-decay-check
 ---
 ## When to use
-"When should I buy X", screeners, watchlist reports, backtests.
+"When should I buy X", screeners, watchlist reports, backtests. Start from `scripts/signals.py`, which already
+scores a ticker. Build on it rather than writing a second scorer.
 
 ## How
-1. Never guess prices: `python3 scripts/market_data.py TICKER --years 5 --csv outputs/job-N/ticker.csv` (Yahoo, Stooq fallback, no key needed).
-2. Get current news with WebSearch and state the date of the data.
-3. Start from the indicators in `scripts/signals.py` (trend, RSI, distance from the 52-week high) and backtest them: what happened 20 days after past signal days, compared with any day.
-4. Report the signal, the reasons in plain words, a stop idea and the backtest numbers.
-5. To track a ticker every day, add it to `watchlist.json`.
+1. Get prices with no model call: `python3 scripts/market_data.py TICKER --years 5 --csv outputs/job-N/ticker.csv`
+   (Yahoo, then Stooq as fallback, no key). Never type a price from memory.
+2. Get current news with WebSearch. Write the date of the prices and of the news at the top of the report.
+3. Know what `scripts/signals.py` scores (`score_at`, range -6 to +7). It adds or takes away a point for each of:
+   price above or below the 200-day average; 50-day above or below the 200-day; up over 3 months; beating the
+   benchmark over 3 months; MACD histogram positive and rising (or negative and falling); RSI below 32 (oversold, only
+   inside an uptrend) or above 75 (overbought). It adds 2 when price sits within 3% of the 50-day in an uptrend with
+   RSI under 55 (the "pullback" entry zone). Its suggested stop is close minus 2 x ATR(14).
+4. Backtest the signal the same way `signals.py` does: the forward 20-trading-day return on signal days (`FWD = 20`)
+   against the return on all days. Report both numbers and the count of signal days. Use `analyse()` for the table.
+5. Test whether the gap is bigger than noise before you call it an edge: standard error `sqrt(w(1-w)/n)` on the hit
+   rate, and the one-sample check in `factor-edge-test`. Use `edge-decay-check` for a re-check date.
+6. Report the signal, the reasons in plain words (the `why` list), the stop, and the backtest numbers. Add a
+   "not financial advice" note.
+7. To track a ticker every day, add it to `watchlist.json` (the only file outside your job folder you may edit, and
+   only when asked).
 
 ## Gotchas
-- Always include the data date and a "not financial advice" note.
+- The thresholds in `score_at` were picked by hand. A backtest on the same years that chose them is in-sample. Say
+  so, and split the history: choose on the older part, report on the newer part.
+- Overlapping signal days are not independent. Ten signal days in one 20-day run are about one observation. Count
+  runs, or widen the standard error, before you trust the hit rate.
+- Compare with "all days", not with zero. A stock that rose 8% a year has a positive forward return on every day.
+- A `None` score means fewer than 63 bars or the moving averages are not warm yet. Do not report a signal for it.
+- Use `--demo` only to test code. Its prices are synthetic and must never appear in a report.
+- A stop from `2 x ATR` is a suggestion for review, not an order. Never place an order from this model.

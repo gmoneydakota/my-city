@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T11:49:05+00:00",
+  "updated": "2026-12-15T13:48:47+00:00",
   "game_weights": {
     "ML": 0.048,
     "Spread": 0.026,
@@ -37,37 +37,37 @@
   },
   "calibration": {
     "nba:assists": {
-      "scale": 0.9824,
+      "scale": 0.9822,
       "sd_scale": 0.9998,
-      "n": 3874,
+      "n": 3875,
       "avg_proj": 3.3,
       "avg_actual": 3.24
     },
     "nba:points": {
-      "scale": 0.9776,
-      "sd_scale": 1.0498,
-      "n": 3876,
+      "scale": 0.9774,
+      "sd_scale": 1.0501,
+      "n": 3877,
       "avg_proj": 13.94,
       "avg_actual": 13.62
     },
     "nba:pra": {
-      "scale": 0.9782,
-      "sd_scale": 1.0292,
-      "n": 3876,
-      "avg_proj": 22.26,
+      "scale": 0.978,
+      "sd_scale": 1.0296,
+      "n": 3877,
+      "avg_proj": 22.25,
       "avg_actual": 21.76
     },
     "nba:rebounds": {
-      "scale": 0.9771,
-      "sd_scale": 1.0112,
-      "n": 3876,
+      "scale": 0.9769,
+      "sd_scale": 1.0114,
+      "n": 3877,
       "avg_proj": 5.02,
       "avg_actual": 4.9
     },
     "nba:threes": {
-      "scale": 0.9763,
+      "scale": 0.9761,
       "sd_scale": 1.0027,
-      "n": 3515,
+      "n": 3516,
       "avg_proj": 1.78,
       "avg_actual": 1.74
     },
@@ -110,7 +110,7 @@
   "prop_weight": 0.007,
   "scoreboard": {
     "graded_bets": 15356,
-    "graded_projections": 21985,
+    "graded_projections": 21990,
     "model_leans": {
       "w": 436,
       "l": 549,

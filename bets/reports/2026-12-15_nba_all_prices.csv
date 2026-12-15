@@ -1,0 +1,135 @@
+kind,game,selection,line,dk_odds,p_model,p_market,p_blend,ev
+ML,SA @ CLE,CLE ML,,162.0,0.4000,0.3581,0.3601,-0.0566
+ML,SA @ CLE,SA ML,,-194.0,0.6000,0.6419,0.6399,-0.0302
+Spread,SA @ CLE,CLE +4.5,4.5,-105.0,0.5317,0.4884,0.4895,-0.0443
+Spread,SA @ CLE,SA -4.5,-4.5,-115.0,0.4683,0.5116,0.5105,-0.0456
+Total,SA @ CLE,Over 225.5,225.5,-110.0,0.5487,0.5000,0.5010,-0.0435
+Total,SA @ CLE,Under 225.5,225.5,-110.0,0.4513,0.5000,0.4990,-0.0474
+ML,DEN @ POR,POR ML,,102.0,0.5363,0.4732,0.4763,-0.0380
+ML,DEN @ POR,DEN ML,,-121.0,0.4637,0.5268,0.5237,-0.0434
+Spread,DEN @ POR,POR +1.5,1.5,-108.0,0.5801,0.4954,0.4976,-0.0417
+Spread,DEN @ POR,DEN -1.5,-1.5,-112.0,0.4199,0.5046,0.5024,-0.0490
+Total,DEN @ POR,Over 231.5,231.5,-115.0,0.4438,0.5116,0.5102,-0.0462
+Total,DEN @ POR,Under 231.5,231.5,-105.0,0.5562,0.4884,0.4898,-0.0437
+Prop,CLE @ DET,Donovan Mitchell over 4.5 assists,4.5,-101,,,0.4529,-0.0987
+Prop,CLE @ DET,Donovan Mitchell under 4.5 assists,4.5,-130,,,0.5471,-0.0321
+Prop,CLE @ DET,James Harden over 6.5 assists,6.5,-101,,,0.4550,-0.0945
+Prop,CLE @ DET,James Harden under 6.5 assists,6.5,-131,,,0.5450,-0.0390
+Prop,CLE @ DET,Evan Mobley over 3.5 assists,3.5,127,,,0.4043,-0.0823
+Prop,CLE @ DET,Evan Mobley under 3.5 assists,3.5,-168,,,0.5957,-0.0497
+Prop,CHI @ SA,Devin Vassell over 3.5 assists,3.5,135,,,0.3888,-0.0864
+Prop,CHI @ SA,Devin Vassell under 3.5 assists,3.5,-179,,,0.6112,-0.0473
+Prop,CHI @ SA,Stephon Castle over 7.5 assists,7.5,-106,,,0.4725,-0.0817
+Prop,CHI @ SA,Stephon Castle under 7.5 assists,7.5,-124,,,0.5275,-0.0471
+Prop,CHI @ SA,Victor Wembanyama over 3.5 assists,3.5,111,,,0.4387,-0.0743
+Prop,CHI @ SA,Victor Wembanyama under 3.5 assists,3.5,-146,,,0.5613,-0.0543
+Prop,CLE @ DET,Jarrett Allen over 10.5 points,10.5,-112,,,0.5007,-0.0523
+Prop,CLE @ DET,Jarrett Allen under 10.5 points,10.5,-114,,,0.4993,-0.0626
+Prop,CLE @ DET,James Harden over 16.5 points,16.5,-124,,,0.5184,-0.0635
+Prop,CLE @ DET,James Harden under 16.5 points,16.5,-103,,,0.4816,-0.0509
+Prop,CLE @ DET,Meleek Thomas over 8.5 points,8.5,-108,,,0.5096,-0.0186
+Prop,CLE @ DET,Meleek Thomas under 8.5 points,8.5,-118,,,0.4904,-0.0940
+Prop,CLE @ DET,Sam Merrill over 7.5 points,7.5,-106,,,0.4680,-0.0905
+Prop,CLE @ DET,Sam Merrill under 7.5 points,7.5,-120,,,0.5320,-0.0247
+Prop,CLE @ DET,Evan Mobley over 15.5 points,15.5,-110,,,0.4996,-0.0463
+Prop,CLE @ DET,Evan Mobley under 15.5 points,15.5,-116,,,0.5004,-0.0682
+Prop,CHI @ SA,Tobias Harris over 8.5 points,8.5,-102,,,0.4756,-0.0582
+Prop,CHI @ SA,Tobias Harris under 8.5 points,8.5,-125,,,0.5244,-0.0560
+Prop,CHI @ SA,Stephon Castle over 17.5 points,17.5,-115,,,0.5012,-0.0630
+Prop,CHI @ SA,Stephon Castle under 17.5 points,17.5,-110,,,0.4988,-0.0477
+Prop,CLE @ DET,Donovan Mitchell over 24.5 points,24.5,-119,,,0.5004,-0.0792
+Prop,CLE @ DET,Donovan Mitchell under 24.5 points,24.5,-107,,,0.4996,-0.0334
+Prop,CLE @ DET,Peyton Watson over 10.5 points,10.5,-104,,,0.4899,-0.0391
+Prop,CLE @ DET,Peyton Watson under 10.5 points,10.5,-123,,,0.5101,-0.0751
+Prop,CLE @ DET,Jarrett Allen over 7.5 rebounds,7.5,-113,,,0.4929,-0.0709
+Prop,CLE @ DET,Jarrett Allen under 7.5 rebounds,7.5,-116,,,0.5071,-0.0557
+Prop,CLE @ DET,Donovan Mitchell over 4.5 rebounds,4.5,-106,,,0.4995,-0.0292
+Prop,CLE @ DET,Donovan Mitchell under 4.5 rebounds,4.5,-125,,,0.5005,-0.0991
+Prop,CLE @ DET,James Harden over 4.5 rebounds,4.5,-118,,,0.5064,-0.0645
+Prop,CLE @ DET,James Harden under 4.5 rebounds,4.5,-112,,,0.4936,-0.0656
+Prop,CLE @ DET,Evan Mobley over 7.5 rebounds,7.5,-124,,,0.4992,-0.0982
+Prop,CLE @ DET,Evan Mobley under 7.5 rebounds,7.5,-106,,,0.5008,-0.0268
+Prop,CHI @ SA,Julian Champagnie over 4.5 rebounds,4.5,-157,,,0.5817,-0.0477
+Prop,CHI @ SA,Julian Champagnie under 4.5 rebounds,4.5,119,,,0.4183,-0.0840
+Prop,CHI @ SA,Tobias Harris over 3.5 rebounds,3.5,-110,,,0.4925,-0.0597
+Prop,CHI @ SA,Tobias Harris under 3.5 rebounds,3.5,-119,,,0.5075,-0.0661
+Prop,CHI @ SA,Stephon Castle over 5.5 rebounds,5.5,-113,,,0.5019,-0.0540
+Prop,CHI @ SA,Stephon Castle under 5.5 rebounds,5.5,-117,,,0.4981,-0.0761
+Prop,CHI @ SA,Devin Vassell over 4.5 rebounds,4.5,127,,,0.4005,-0.0909
+Prop,CHI @ SA,Devin Vassell under 4.5 rebounds,4.5,-168,,,0.5995,-0.0436
+Prop,CLE @ DET,Sam Merrill over 2.5 rebounds,2.5,125,,,0.3998,-0.1005
+Prop,CLE @ DET,Sam Merrill under 2.5 rebounds,2.5,-165,,,0.6002,-0.0360
+Prop,CHI @ SA,Victor Wembanyama over 12.5 rebounds,12.5,-129,,,0.5271,-0.0642
+Prop,CHI @ SA,Victor Wembanyama under 12.5 rebounds,12.5,-102,,,0.4729,-0.0635
+Prop,CHI @ SA,Victor Wembanyama over 32.5 points,32.5,-109,,,0.4809,-0.0780
+Prop,CHI @ SA,Victor Wembanyama under 32.5 points,32.5,-117,,,0.5191,-0.0372
+Prop,CHI @ SA,Devin Vassell over 12.5 points,12.5,-110,,,0.4862,-0.0717
+Prop,CHI @ SA,Devin Vassell under 12.5 points,12.5,-116,,,0.5138,-0.0433
+Prop,CHI @ SA,Julian Champagnie over 9.5 points,9.5,-118,,,0.5113,-0.0554
+Prop,CHI @ SA,Julian Champagnie under 9.5 points,9.5,-108,,,0.4887,-0.0588
+Prop,CLE @ DET,Peyton Watson over 3.5 rebounds,3.5,-162,,,0.5761,-0.0683
+Prop,CLE @ DET,Peyton Watson under 3.5 rebounds,3.5,123,,,0.4239,-0.0547
+Prop,ATL @ DEN,Nikola Jokic over 8.5 assists,8.5,-143,,,0.5492,-0.0668
+Prop,ATL @ DEN,Nikola Jokic under 8.5 assists,8.5,109,,,0.4508,-0.0578
+Prop,POR @ IND,Deni Avdija over 6.5 assists,6.5,-131,,,0.5335,-0.0592
+Prop,POR @ IND,Deni Avdija under 6.5 assists,6.5,100,,,0.4665,-0.0670
+Prop,POR @ IND,Ja Morant over 6.5 assists,6.5,-108,,,0.4838,-0.0683
+Prop,POR @ IND,Ja Morant under 6.5 assists,6.5,-122,,,0.5162,-0.0606
+Prop,ATL @ DEN,Jamal Murray over 5.5 assists,5.5,112,,,0.4302,-0.0879
+Prop,ATL @ DEN,Jamal Murray under 5.5 assists,5.5,-147,,,0.5698,-0.0426
+Prop,POR @ IND,Scoot Henderson over 2.5 assists,2.5,-107,,,0.4888,-0.0543
+Prop,POR @ IND,Scoot Henderson under 2.5 assists,2.5,-122,,,0.5112,-0.0698
+Prop,POR @ IND,Donovan Clingan over 2.5 assists,2.5,110,,,0.4352,-0.0860
+Prop,POR @ IND,Donovan Clingan under 2.5 assists,2.5,-146,,,0.5648,-0.0484
+Prop,ATL @ DEN,Aaron Gordon over 2.5 assists,2.5,112,,,0.4363,-0.0749
+Prop,ATL @ DEN,Aaron Gordon under 2.5 assists,2.5,-147,,,0.5637,-0.0529
+Prop,ATL @ DEN,Christian Braun over 2.5 assists,2.5,117,,,0.4264,-0.0746
+Prop,ATL @ DEN,Christian Braun under 2.5 assists,2.5,-154,,,0.5736,-0.0540
+Prop,ATL @ DEN,Cameron Johnson over 1.5 assists,1.5,-196,,,0.6337,-0.0430
+Prop,ATL @ DEN,Cameron Johnson under 1.5 assists,1.5,148,,,0.3663,-0.0916
+Prop,POR @ IND,Deni Avdija over 25.5 points,25.5,-110,,,0.5003,-0.0449
+Prop,POR @ IND,Deni Avdija under 25.5 points,25.5,-116,,,0.4997,-0.0695
+Prop,ATL @ DEN,Nikola Jokic over 24.5 points,24.5,-117,,,0.5096,-0.0549
+Prop,ATL @ DEN,Nikola Jokic under 24.5 points,24.5,-109,,,0.4904,-0.0596
+Prop,ATL @ DEN,Jamal Murray over 24.5 points,24.5,-115,,,0.5113,-0.0442
+Prop,ATL @ DEN,Jamal Murray under 24.5 points,24.5,-111,,,0.4887,-0.0710
+Prop,POR @ IND,Ja Morant over 19.5 points,19.5,-116,,,0.5113,-0.0479
+Prop,POR @ IND,Ja Morant under 19.5 points,19.5,-110,,,0.4887,-0.0670
+Prop,POR @ IND,Scoot Henderson over 14.5 points,14.5,-115,,,0.4969,-0.0710
+Prop,POR @ IND,Scoot Henderson under 14.5 points,14.5,-111,,,0.5031,-0.0437
+Prop,POR @ IND,Donovan Clingan over 12.5 points,12.5,-121,,,0.5210,-0.0485
+Prop,POR @ IND,Donovan Clingan under 12.5 points,12.5,-105,,,0.4790,-0.0648
+Prop,ATL @ DEN,Christian Braun over 11.5 points,11.5,-113,,,0.5139,-0.0313
+Prop,ATL @ DEN,Christian Braun under 11.5 points,11.5,-113,,,0.4861,-0.0838
+Prop,ATL @ DEN,Cameron Johnson over 11.5 points,11.5,-102,,,0.4712,-0.0669
+Prop,ATL @ DEN,Cameron Johnson under 11.5 points,11.5,-126,,,0.5288,-0.0514
+Prop,ATL @ DEN,DeMar DeRozan over 10.5 points,10.5,-104,,,0.4722,-0.0738
+Prop,ATL @ DEN,DeMar DeRozan under 10.5 points,10.5,-123,,,0.5278,-0.0431
+Prop,ATL @ DEN,Aaron Gordon over 9.5 points,9.5,-122,,,0.4972,-0.0953
+Prop,ATL @ DEN,Aaron Gordon under 9.5 points,9.5,-105,,,0.5028,-0.0183
+Prop,ATL @ DEN,Julian Strawther over 8.5 points,8.5,-115,,,0.4894,-0.0851
+Prop,ATL @ DEN,Julian Strawther under 8.5 points,8.5,-111,,,0.5106,-0.0293
+Prop,POR @ IND,Sidy Cissoko over 7.5 points,7.5,-122,,,0.5309,-0.0340
+Prop,POR @ IND,Sidy Cissoko under 7.5 points,7.5,-104,,,0.4691,-0.0798
+Prop,POR @ IND,Donovan Clingan over 11.5 rebounds,11.5,-139,,,0.5503,-0.0538
+Prop,POR @ IND,Donovan Clingan under 11.5 rebounds,11.5,106,,,0.4497,-0.0736
+Prop,ATL @ DEN,Nikola Jokic over 11.5 rebounds,11.5,-109,,,0.4902,-0.0600
+Prop,ATL @ DEN,Nikola Jokic under 11.5 rebounds,11.5,-121,,,0.5098,-0.0690
+Prop,POR @ IND,Deni Avdija over 7.5 rebounds,7.5,-101,,,0.4782,-0.0484
+Prop,POR @ IND,Deni Avdija under 7.5 rebounds,7.5,-130,,,0.5218,-0.0768
+Prop,ATL @ DEN,Aaron Gordon over 4.5 rebounds,4.5,-109,,,0.4885,-0.0633
+Prop,ATL @ DEN,Aaron Gordon under 4.5 rebounds,4.5,-121,,,0.5115,-0.0658
+Prop,ATL @ DEN,Christian Braun over 4.5 rebounds,4.5,-103,,,0.4663,-0.0810
+Prop,ATL @ DEN,Christian Braun under 4.5 rebounds,4.5,-128,,,0.5337,-0.0493
+Prop,ATL @ DEN,Jamal Murray over 4.5 rebounds,4.5,117,,,0.4251,-0.0776
+Prop,ATL @ DEN,Jamal Murray under 4.5 rebounds,4.5,-154,,,0.5749,-0.0517
+Prop,POR @ IND,Sidy Cissoko over 3.5 rebounds,3.5,108,,,0.4484,-0.0674
+Prop,POR @ IND,Sidy Cissoko under 3.5 rebounds,3.5,-143,,,0.5516,-0.0626
+Prop,POR @ IND,Ja Morant over 3.5 rebounds,3.5,128,,,0.4075,-0.0708
+Prop,POR @ IND,Ja Morant under 3.5 rebounds,3.5,-169,,,0.5925,-0.0570
+Prop,ATL @ DEN,Cameron Johnson over 2.5 rebounds,2.5,-176,,,0.6075,-0.0473
+Prop,ATL @ DEN,Cameron Johnson under 2.5 rebounds,2.5,133,,,0.3925,-0.0855
+Prop,ATL @ DEN,Julian Strawther over 2.5 rebounds,2.5,-157,,,0.5814,-0.0482
+Prop,ATL @ DEN,Julian Strawther under 2.5 rebounds,2.5,119,,,0.4186,-0.0833
+Prop,POR @ IND,Scoot Henderson over 2.5 rebounds,2.5,-109,,,0.4897,-0.0611
+Prop,POR @ IND,Scoot Henderson under 2.5 rebounds,2.5,-121,,,0.5103,-0.0679

@@ -1,28 +1,28 @@
 game,team,player,stat,proj,sd,fair_line,higher_if_line_le,lower_if_line_ge,status
-SF @ LAC,LAC,Omarion Hampton,rush_yds,61.39,37.60,61.5,54.5,67.5,
-SF @ LAC,LAC,Omarion Hampton,rec_yds,7.68,9.15,4.5,3.5,6.5,
-SF @ LAC,LAC,Omarion Hampton,receptions,1.31,1.37,1.5,0.5,1.5,
-SF @ LAC,LAC,Omarion Hampton,anytime_td,0.46,0.68,39% (+155),,,
-SF @ LAC,LAC,Justin Herbert,pass_yds,193.24,70.98,193.5,181.5,204.5,
-SF @ LAC,LAC,Justin Herbert,pass_tds,1.02,1.09,0.5,0.5,1.5,
-SF @ LAC,LAC,Justin Herbert,rush_yds,30.74,23.02,30.5,26.5,34.5,
-SF @ LAC,LAC,Ladd McConkey,rec_yds,54.46,37.60,54.5,48.5,60.5,
-SF @ LAC,LAC,Ladd McConkey,receptions,3.76,2.12,3.5,2.5,4.5,
-SF @ LAC,LAC,Ladd McConkey,anytime_td,0.42,0.69,36% (+177),,,
-SF @ LAC,LAC,Tre' Harris,rec_yds,36.76,29.29,36.5,31.5,41.5,Questionable
-SF @ LAC,LAC,Tre' Harris,receptions,3.15,1.81,2.5,2.5,3.5,Questionable
-SF @ LAC,LAC,Keaton Mitchell,rush_yds,12.97,18.61,12.5,9.5,16.5,
-SF @ LAC,LAC,Keaton Mitchell,rec_yds,8.43,11.15,4.5,2.5,6.5,
-SF @ LAC,LAC,Keaton Mitchell,receptions,1.36,1.47,1.5,0.5,1.5,
-SF @ LAC,LAC,Quentin Johnston,rec_yds,43.61,44.38,43.5,36.5,51.5,
-SF @ LAC,LAC,Quentin Johnston,receptions,2.15,1.64,1.5,1.5,2.5,
-SF @ LAC,LAC,David Njoku,rec_yds,20.54,19.44,20.5,16.5,24.5,Questionable
-SF @ LAC,LAC,David Njoku,receptions,2.14,1.86,1.5,0.5,2.5,Questionable
+SF @ LAC,LAC,Omarion Hampton,rush_yds,62.98,38.58,62.5,56.5,69.5,
+SF @ LAC,LAC,Omarion Hampton,rec_yds,7.92,9.43,4.5,3.5,6.5,
+SF @ LAC,LAC,Omarion Hampton,receptions,1.33,1.40,1.5,0.5,1.5,
+SF @ LAC,LAC,Omarion Hampton,anytime_td,0.48,0.70,40% (+148),,,
+SF @ LAC,LAC,Justin Herbert,pass_yds,199.27,73.19,199.5,187.5,211.5,
+SF @ LAC,LAC,Justin Herbert,pass_tds,1.08,1.14,0.5,0.5,1.5,
+SF @ LAC,LAC,Justin Herbert,rush_yds,31.53,23.62,31.5,27.5,35.5,
+SF @ LAC,LAC,Ladd McConkey,rec_yds,56.16,38.78,56.5,49.5,62.5,
+SF @ LAC,LAC,Ladd McConkey,receptions,3.84,2.16,3.5,2.5,4.5,
+SF @ LAC,LAC,Ladd McConkey,anytime_td,0.44,0.72,37% (+172),,,
+SF @ LAC,LAC,Tre' Harris,rec_yds,37.91,30.20,37.5,32.5,43.5,Questionable
+SF @ LAC,LAC,Tre' Harris,receptions,3.21,1.83,3.5,2.5,3.5,Questionable
+SF @ LAC,LAC,Keaton Mitchell,rush_yds,13.31,19.10,13.5,9.5,16.5,
+SF @ LAC,LAC,Keaton Mitchell,rec_yds,8.70,11.49,4.5,2.5,6.5,
+SF @ LAC,LAC,Keaton Mitchell,receptions,1.39,1.49,1.5,0.5,1.5,
+SF @ LAC,LAC,Quentin Johnston,rec_yds,44.97,45.76,44.5,37.5,52.5,
+SF @ LAC,LAC,Quentin Johnston,receptions,2.20,1.67,1.5,1.5,2.5,
+SF @ LAC,LAC,David Njoku,rec_yds,21.18,20.05,21.5,17.5,24.5,Questionable
+SF @ LAC,LAC,David Njoku,receptions,2.19,1.90,1.5,1.5,2.5,Questionable
 SF @ LAC,SF,Christian McCaffrey,rush_yds,66.46,32.44,66.5,60.5,72.5,
 SF @ LAC,SF,Christian McCaffrey,rec_yds,46.15,43.00,46.5,38.5,53.5,
 SF @ LAC,SF,Christian McCaffrey,receptions,4.29,2.11,4.5,3.5,4.5,
 SF @ LAC,SF,Christian McCaffrey,anytime_td,1.23,1.12,66% (-196),,,
-SF @ LAC,SF,Brock Purdy,pass_yds,273.24,93.22,273.5,257.5,288.5,
+SF @ LAC,SF,Brock Purdy,pass_yds,273.25,93.22,273.5,257.5,288.5,
 SF @ LAC,SF,Brock Purdy,pass_tds,2.56,1.66,2.5,1.5,3.5,
 SF @ LAC,SF,Brock Purdy,rush_yds,20.61,16.20,20.5,17.5,23.5,
 SF @ LAC,SF,Deebo Samuel Sr.,rec_yds,51.33,33.64,51.5,45.5,57.5,Questionable
@@ -40,5 +40,5 @@ SF @ LAC,SF,Kaelon Black,receptions,0.72,0.86,0.5,,1.5,
 SF @ LAC,SF,Kaelon Black,anytime_td,0.31,0.57,31% (+219),,,
 SF @ LAC,SF,Ricky Pearsall,rec_yds,59.68,48.37,59.5,51.5,67.5,
 SF @ LAC,SF,Ricky Pearsall,receptions,4.04,2.21,3.5,2.5,4.5,
-SF @ LAC,SF,Keenan Allen,rec_yds,48.22,33.16,48.5,42.5,53.5,
+SF @ LAC,SF,Keenan Allen,rec_yds,48.22,33.17,48.5,42.5,53.5,
 SF @ LAC,SF,Keenan Allen,receptions,4.53,2.23,4.5,3.5,5.5,

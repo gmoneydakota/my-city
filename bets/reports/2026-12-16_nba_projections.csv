@@ -1,0 +1,2160 @@
+game,team,player,stat,proj,sd,fair_line,higher_if_line_le,lower_if_line_ge,status
+WSH @ BOS,BOS,Jayson Tatum,points,27.11,8.64,27.5,25.5,28.5,
+WSH @ BOS,BOS,Jayson Tatum,rebounds,8.65,3.68,8.5,7.5,9.5,
+WSH @ BOS,BOS,Jayson Tatum,assists,7.09,2.71,6.5,5.5,7.5,
+WSH @ BOS,BOS,Jayson Tatum,threes,3.10,2.21,2.5,1.5,3.5,
+WSH @ BOS,BOS,Jayson Tatum,pra,42.82,9.44,42.5,40.5,44.5,
+WSH @ BOS,BOS,Derrick White,points,15.40,5.83,15.5,13.5,16.5,Day-To-Day
+WSH @ BOS,BOS,Derrick White,rebounds,3.17,1.99,2.5,2.5,3.5,Day-To-Day
+WSH @ BOS,BOS,Derrick White,assists,5.21,2.60,4.5,4.5,5.5,Day-To-Day
+WSH @ BOS,BOS,Derrick White,threes,2.38,1.58,2.5,1.5,2.5,Day-To-Day
+WSH @ BOS,BOS,Derrick White,pra,23.73,7.05,23.5,22.5,25.5,Day-To-Day
+WSH @ BOS,BOS,Paul George,points,17.61,8.33,17.5,15.5,19.5,
+WSH @ BOS,BOS,Paul George,rebounds,5.05,2.43,4.5,3.5,5.5,
+WSH @ BOS,BOS,Paul George,assists,4.15,2.37,3.5,2.5,4.5,
+WSH @ BOS,BOS,Paul George,threes,2.74,1.96,2.5,1.5,3.5,
+WSH @ BOS,BOS,Paul George,pra,26.77,9.56,26.5,24.5,28.5,
+WSH @ BOS,BOS,Payton Pritchard,points,14.29,6.86,14.5,12.5,15.5,Day-To-Day
+WSH @ BOS,BOS,Payton Pritchard,rebounds,2.61,1.87,2.5,1.5,3.5,Day-To-Day
+WSH @ BOS,BOS,Payton Pritchard,assists,4.38,2.22,4.5,3.5,5.5,Day-To-Day
+WSH @ BOS,BOS,Payton Pritchard,threes,2.31,1.63,2.5,1.5,2.5,Day-To-Day
+WSH @ BOS,BOS,Payton Pritchard,pra,21.23,7.66,21.5,19.5,22.5,Day-To-Day
+WSH @ BOS,BOS,Neemias Queta,points,11.24,4.77,10.5,9.5,11.5,
+WSH @ BOS,BOS,Neemias Queta,rebounds,7.27,4.03,6.5,5.5,7.5,
+WSH @ BOS,BOS,Neemias Queta,assists,2.24,1.52,2.5,1.5,2.5,
+WSH @ BOS,BOS,Neemias Queta,threes,0.42,0.67,0.5,,0.5,
+WSH @ BOS,BOS,Neemias Queta,pra,20.80,7.07,20.5,19.5,22.5,
+WSH @ BOS,BOS,Baylor Scheierman,points,9.36,7.50,7.5,6.5,9.5,
+WSH @ BOS,BOS,Baylor Scheierman,rebounds,5.34,3.71,4.5,3.5,5.5,
+WSH @ BOS,BOS,Baylor Scheierman,assists,2.14,1.56,1.5,1.5,2.5,
+WSH @ BOS,BOS,Baylor Scheierman,threes,2.02,1.83,1.5,0.5,2.5,
+WSH @ BOS,BOS,Baylor Scheierman,pra,16.87,11.62,16.5,14.5,19.5,
+WSH @ BOS,BOS,Mitchell Robinson,points,5.83,3.30,5.5,4.5,6.5,
+WSH @ BOS,BOS,Mitchell Robinson,rebounds,7.20,3.41,6.5,5.5,7.5,
+WSH @ BOS,BOS,Mitchell Robinson,assists,0.64,0.87,0.5,,1.5,
+WSH @ BOS,BOS,Mitchell Robinson,pra,13.75,5.30,13.5,12.5,15.5,
+WSH @ BOS,BOS,Sam Hauser,points,7.79,4.73,7.5,5.5,8.5,
+WSH @ BOS,BOS,Sam Hauser,rebounds,2.61,1.74,2.5,1.5,3.5,
+WSH @ BOS,BOS,Sam Hauser,assists,1.36,1.27,1.5,0.5,1.5,
+WSH @ BOS,BOS,Sam Hauser,threes,2.13,1.51,1.5,1.5,2.5,
+WSH @ BOS,BOS,Sam Hauser,pra,11.76,5.82,11.5,10.5,13.5,
+WSH @ BOS,WSH,Anthony Davis,points,21.93,8.35,21.5,20.5,23.5,
+WSH @ BOS,WSH,Anthony Davis,rebounds,11.00,3.43,10.5,9.5,11.5,
+WSH @ BOS,WSH,Anthony Davis,assists,2.56,1.95,2.5,1.5,3.5,
+WSH @ BOS,WSH,Anthony Davis,threes,0.43,0.78,0.5,,0.5,
+WSH @ BOS,WSH,Anthony Davis,pra,35.45,10.45,35.5,33.5,37.5,
+WSH @ BOS,WSH,AJ Dybantsa,points,15.81,4.77,15.5,14.5,17.5,
+WSH @ BOS,WSH,AJ Dybantsa,rebounds,7.67,2.98,7.5,6.5,8.5,
+WSH @ BOS,WSH,AJ Dybantsa,assists,2.88,1.73,2.5,1.5,3.5,
+WSH @ BOS,WSH,AJ Dybantsa,threes,1.09,1.07,0.5,0.5,1.5,
+WSH @ BOS,WSH,AJ Dybantsa,pra,26.32,7.06,26.5,24.5,27.5,
+WSH @ BOS,WSH,Kyshawn George,points,15.26,6.50,15.5,13.5,16.5,
+WSH @ BOS,WSH,Kyshawn George,rebounds,5.11,2.56,4.5,3.5,5.5,
+WSH @ BOS,WSH,Kyshawn George,assists,4.09,2.06,3.5,3.5,4.5,
+WSH @ BOS,WSH,Kyshawn George,threes,2.30,1.71,2.5,1.5,2.5,
+WSH @ BOS,WSH,Kyshawn George,pra,24.50,7.62,24.5,22.5,26.5,
+WSH @ BOS,WSH,Trae Young,points,15.54,6.63,15.5,13.5,17.5,
+WSH @ BOS,WSH,Trae Young,rebounds,2.33,1.58,2.5,1.5,2.5,
+WSH @ BOS,WSH,Trae Young,assists,7.84,2.98,7.5,6.5,8.5,
+WSH @ BOS,WSH,Trae Young,threes,2.30,1.55,2.5,1.5,2.5,
+WSH @ BOS,WSH,Trae Young,pra,25.82,8.61,25.5,23.5,27.5,
+WSH @ BOS,WSH,Alex Sarr,points,9.42,6.26,8.5,6.5,9.5,Day-To-Day
+WSH @ BOS,WSH,Alex Sarr,rebounds,5.39,2.72,5.5,4.5,6.5,Day-To-Day
+WSH @ BOS,WSH,Alex Sarr,assists,1.59,1.30,1.5,0.5,2.5,Day-To-Day
+WSH @ BOS,WSH,Alex Sarr,threes,1.12,1.08,0.5,0.5,1.5,Day-To-Day
+WSH @ BOS,WSH,Alex Sarr,pra,16.36,7.79,16.5,14.5,18.5,Day-To-Day
+WSH @ BOS,WSH,Bilal Coulibaly,points,5.38,4.72,4.5,3.5,5.5,
+WSH @ BOS,WSH,Bilal Coulibaly,rebounds,2.95,1.85,2.5,1.5,3.5,
+WSH @ BOS,WSH,Bilal Coulibaly,assists,0.76,0.89,0.5,,1.5,
+WSH @ BOS,WSH,Bilal Coulibaly,threes,0.75,1.09,0.5,,1.5,
+WSH @ BOS,WSH,Bilal Coulibaly,pra,9.07,5.30,8.5,6.5,9.5,
+WSH @ BOS,WSH,Will Riley,points,5.75,5.09,4.5,3.5,5.5,
+WSH @ BOS,WSH,Will Riley,rebounds,1.74,1.54,1.5,0.5,2.5,
+WSH @ BOS,WSH,Will Riley,assists,0.96,1.19,0.5,,1.5,
+WSH @ BOS,WSH,Will Riley,threes,0.76,0.89,0.5,,1.5,
+WSH @ BOS,WSH,Will Riley,pra,8.47,6.63,6.5,5.5,8.5,
+LAC @ CHA,CHA,Naz Reid,points,17.07,7.55,17.5,15.5,18.5,
+LAC @ CHA,CHA,Naz Reid,rebounds,8.71,3.55,8.5,7.5,9.5,
+LAC @ CHA,CHA,Naz Reid,assists,2.33,1.56,2.5,1.5,2.5,
+LAC @ CHA,CHA,Naz Reid,threes,2.21,1.52,2.5,1.5,2.5,
+LAC @ CHA,CHA,Naz Reid,pra,28.14,9.12,28.5,26.5,30.5,
+LAC @ CHA,CHA,Brandon Miller,points,19.87,9.38,19.5,17.5,21.5,
+LAC @ CHA,CHA,Brandon Miller,rebounds,4.46,2.70,4.5,3.5,4.5,
+LAC @ CHA,CHA,Brandon Miller,assists,3.03,1.77,2.5,2.5,3.5,
+LAC @ CHA,CHA,Brandon Miller,threes,2.87,1.74,2.5,1.5,3.5,
+LAC @ CHA,CHA,Brandon Miller,pra,27.32,10.89,27.5,25.5,29.5,
+LAC @ CHA,CHA,Coby White,points,21.78,9.02,21.5,19.5,23.5,
+LAC @ CHA,CHA,Coby White,rebounds,3.14,1.83,2.5,2.5,3.5,
+LAC @ CHA,CHA,Coby White,assists,5.29,2.94,4.5,3.5,5.5,
+LAC @ CHA,CHA,Coby White,threes,2.98,2.22,2.5,1.5,3.5,
+LAC @ CHA,CHA,Coby White,pra,30.15,9.70,30.5,28.5,32.5,
+LAC @ CHA,CHA,Moussa Diabate,points,10.96,4.84,10.5,9.5,11.5,
+LAC @ CHA,CHA,Moussa Diabate,rebounds,10.92,3.52,10.5,9.5,11.5,
+LAC @ CHA,CHA,Moussa Diabate,assists,2.43,1.59,2.5,1.5,2.5,
+LAC @ CHA,CHA,Moussa Diabate,pra,24.39,7.04,24.5,22.5,26.5,
+LAC @ CHA,CHA,Grayson Allen,points,14.75,6.50,14.5,13.5,16.5,
+LAC @ CHA,CHA,Grayson Allen,rebounds,3.38,2.23,3.5,2.5,3.5,
+LAC @ CHA,CHA,Grayson Allen,assists,3.12,1.80,2.5,2.5,3.5,
+LAC @ CHA,CHA,Grayson Allen,threes,3.02,1.78,2.5,2.5,3.5,
+LAC @ CHA,CHA,Grayson Allen,pra,21.22,7.55,21.5,19.5,22.5,
+LAC @ CHA,CHA,Grant Williams,points,7.24,4.67,6.5,5.5,7.5,
+LAC @ CHA,CHA,Grant Williams,rebounds,2.81,1.96,2.5,1.5,3.5,
+LAC @ CHA,CHA,Grant Williams,assists,0.96,1.28,0.5,,1.5,
+LAC @ CHA,CHA,Grant Williams,threes,1.56,1.28,1.5,0.5,2.5,
+LAC @ CHA,CHA,Grant Williams,pra,11.02,5.04,10.5,9.5,11.5,
+LAC @ CHA,CHA,Royce O'Neale,points,4.33,4.95,2.5,1.5,3.5,returning from injury (missed last 6 team games)
+LAC @ CHA,CHA,Royce O'Neale,rebounds,2.66,2.01,2.5,1.5,3.5,returning from injury (missed last 6 team games)
+LAC @ CHA,CHA,Royce O'Neale,assists,0.78,1.07,0.5,,1.5,returning from injury (missed last 6 team games)
+LAC @ CHA,CHA,Royce O'Neale,threes,1.19,1.51,0.5,0.5,1.5,returning from injury (missed last 6 team games)
+LAC @ CHA,CHA,Royce O'Neale,pra,7.78,5.99,6.5,5.5,7.5,returning from injury (missed last 6 team games)
+LAC @ CHA,CHA,Dennis Schroder,points,7.07,5.82,5.5,4.5,7.5,
+LAC @ CHA,CHA,Dennis Schroder,rebounds,2.20,1.60,1.5,1.5,2.5,
+LAC @ CHA,CHA,Dennis Schroder,assists,3.45,2.14,3.5,2.5,4.5,
+LAC @ CHA,CHA,Dennis Schroder,threes,0.64,0.90,0.5,,0.5,
+LAC @ CHA,CHA,Dennis Schroder,pra,12.70,7.52,12.5,11.5,14.5,
+LAC @ CHA,LAC,Brandon Ingram,points,18.93,7.81,18.5,17.5,20.5,
+LAC @ CHA,LAC,Brandon Ingram,rebounds,5.36,2.39,5.5,4.5,6.5,
+LAC @ CHA,LAC,Brandon Ingram,assists,4.72,2.31,4.5,3.5,5.5,
+LAC @ CHA,LAC,Brandon Ingram,threes,1.44,1.33,1.5,0.5,1.5,
+LAC @ CHA,LAC,Brandon Ingram,pra,29.06,8.84,29.5,27.5,30.5,
+LAC @ CHA,LAC,Darius Garland,points,18.39,6.56,18.5,16.5,19.5,
+LAC @ CHA,LAC,Darius Garland,rebounds,2.12,1.62,1.5,1.5,2.5,
+LAC @ CHA,LAC,Darius Garland,assists,6.42,2.58,6.5,5.5,7.5,
+LAC @ CHA,LAC,Darius Garland,threes,2.19,1.51,2.5,1.5,2.5,
+LAC @ CHA,LAC,Darius Garland,pra,27.05,7.55,27.5,25.5,28.5,
+LAC @ CHA,LAC,Rui Hachimura,points,13.84,5.13,13.5,12.5,15.5,
+LAC @ CHA,LAC,Rui Hachimura,rebounds,6.14,3.28,5.5,4.5,6.5,
+LAC @ CHA,LAC,Rui Hachimura,assists,1.56,1.64,1.5,0.5,1.5,
+LAC @ CHA,LAC,Rui Hachimura,threes,2.19,1.52,2.5,1.5,2.5,
+LAC @ CHA,LAC,Rui Hachimura,pra,21.54,7.65,21.5,19.5,23.5,
+LAC @ CHA,LAC,Derrick Jones Jr.,points,10.45,5.55,9.5,8.5,11.5,
+LAC @ CHA,LAC,Derrick Jones Jr.,rebounds,4.32,2.15,4.5,3.5,4.5,
+LAC @ CHA,LAC,Derrick Jones Jr.,assists,1.06,1.15,0.5,0.5,1.5,
+LAC @ CHA,LAC,Derrick Jones Jr.,threes,1.34,1.44,1.5,0.5,1.5,
+LAC @ CHA,LAC,Derrick Jones Jr.,pra,15.84,6.25,15.5,14.5,17.5,
+LAC @ CHA,LAC,Max Strus,points,6.74,4.81,5.5,4.5,7.5,
+LAC @ CHA,LAC,Max Strus,rebounds,4.41,2.20,4.5,3.5,5.5,
+LAC @ CHA,LAC,Max Strus,assists,2.62,1.65,2.5,1.5,3.5,
+LAC @ CHA,LAC,Max Strus,threes,1.63,1.45,1.5,0.5,2.5,
+LAC @ CHA,LAC,Max Strus,pra,13.72,5.66,13.5,12.5,15.5,
+LAC @ CHA,LAC,Brook Lopez,points,10.99,7.96,9.5,7.5,10.5,
+LAC @ CHA,LAC,Brook Lopez,rebounds,4.87,2.60,4.5,3.5,5.5,
+LAC @ CHA,LAC,Brook Lopez,assists,1.67,1.51,1.5,0.5,2.5,
+LAC @ CHA,LAC,Brook Lopez,threes,1.39,1.37,1.5,0.5,1.5,
+LAC @ CHA,LAC,Brook Lopez,pra,17.53,9.77,17.5,15.5,19.5,
+LAC @ CHA,LAC,Kris Dunn,points,4.54,3.48,3.5,2.5,4.5,
+LAC @ CHA,LAC,Kris Dunn,rebounds,3.21,1.96,2.5,2.5,3.5,
+LAC @ CHA,LAC,Kris Dunn,assists,2.80,1.71,2.5,1.5,3.5,
+LAC @ CHA,LAC,Kris Dunn,threes,0.39,0.64,0.5,,0.5,
+LAC @ CHA,LAC,Kris Dunn,pra,10.51,4.48,10.5,8.5,11.5,
+PHX @ DET,DET,Daniss Jenkins,points,17.09,7.68,17.5,15.5,18.5,+6% with teammates out
+PHX @ DET,DET,Daniss Jenkins,rebounds,3.33,1.89,3.5,2.5,3.5,+6% with teammates out
+PHX @ DET,DET,Daniss Jenkins,assists,4.66,2.51,4.5,3.5,5.5,+6% with teammates out
+PHX @ DET,DET,Daniss Jenkins,threes,2.72,1.91,2.5,1.5,3.5,+6% with teammates out
+PHX @ DET,DET,Daniss Jenkins,pra,25.08,8.83,25.5,23.5,26.5,+6% with teammates out
+PHX @ DET,DET,Isaiah Joe,points,17.65,7.21,17.5,16.5,19.5,+6% with teammates out
+PHX @ DET,DET,Isaiah Joe,rebounds,3.32,2.31,2.5,2.5,3.5,+6% with teammates out
+PHX @ DET,DET,Isaiah Joe,assists,3.89,3.34,3.5,2.5,4.5,+6% with teammates out
+PHX @ DET,DET,Isaiah Joe,threes,3.69,1.97,3.5,2.5,4.5,+6% with teammates out
+PHX @ DET,DET,Isaiah Joe,pra,24.87,9.46,24.5,22.5,26.5,+6% with teammates out
+PHX @ DET,DET,Ausar Thompson,points,12.12,3.85,11.5,10.5,12.5,+6% with teammates out
+PHX @ DET,DET,Ausar Thompson,rebounds,8.74,3.43,8.5,7.5,9.5,+6% with teammates out
+PHX @ DET,DET,Ausar Thompson,assists,6.10,2.74,5.5,4.5,6.5,+6% with teammates out
+PHX @ DET,DET,Ausar Thompson,pra,26.94,7.97,26.5,25.5,28.5,+6% with teammates out
+PHX @ DET,DET,Duncan Robinson,points,15.02,5.78,15.5,13.5,16.5,+6% with teammates out
+PHX @ DET,DET,Duncan Robinson,rebounds,2.11,1.50,1.5,1.5,2.5,+6% with teammates out
+PHX @ DET,DET,Duncan Robinson,assists,2.14,1.49,1.5,1.5,2.5,+6% with teammates out
+PHX @ DET,DET,Duncan Robinson,threes,2.97,1.77,2.5,2.5,3.5,+6% with teammates out
+PHX @ DET,DET,Duncan Robinson,pra,19.29,6.32,19.5,17.5,20.5,+6% with teammates out
+PHX @ DET,DET,Kevin Huerter,points,9.93,5.00,9.5,8.5,10.5,+6% with teammates out
+PHX @ DET,DET,Kevin Huerter,rebounds,3.33,2.40,2.5,2.5,3.5,+6% with teammates out
+PHX @ DET,DET,Kevin Huerter,assists,3.19,1.88,2.5,2.5,3.5,+6% with teammates out
+PHX @ DET,DET,Kevin Huerter,threes,1.21,1.19,1.5,0.5,1.5,+6% with teammates out
+PHX @ DET,DET,Kevin Huerter,pra,16.45,6.62,16.5,14.5,17.5,+6% with teammates out
+PHX @ DET,DET,John Collins,points,13.42,7.67,13.5,11.5,15.5,+6% with teammates out
+PHX @ DET,DET,John Collins,rebounds,5.07,2.87,4.5,3.5,5.5,+6% with teammates out
+PHX @ DET,DET,John Collins,assists,0.95,0.99,0.5,0.5,1.5,+6% with teammates out
+PHX @ DET,DET,John Collins,threes,1.74,1.78,1.5,0.5,2.5,+6% with teammates out
+PHX @ DET,DET,John Collins,pra,19.46,9.02,19.5,17.5,21.5,+6% with teammates out
+PHX @ DET,PHX,Devin Booker,points,25.54,7.64,25.5,23.5,27.5,+9% with teammates out
+PHX @ DET,PHX,Devin Booker,rebounds,2.65,1.93,2.5,1.5,3.5,+9% with teammates out
+PHX @ DET,PHX,Devin Booker,assists,5.10,2.30,4.5,4.5,5.5,+9% with teammates out
+PHX @ DET,PHX,Devin Booker,threes,2.13,1.49,1.5,1.5,2.5,+9% with teammates out
+PHX @ DET,PHX,Devin Booker,pra,33.54,8.27,33.5,31.5,35.5,+9% with teammates out
+PHX @ DET,PHX,Dillon Brooks,points,19.90,8.48,19.5,18.5,21.5,+9% with teammates out
+PHX @ DET,PHX,Dillon Brooks,rebounds,3.72,1.99,3.5,2.5,4.5,+9% with teammates out
+PHX @ DET,PHX,Dillon Brooks,assists,2.42,1.88,2.5,1.5,2.5,+9% with teammates out
+PHX @ DET,PHX,Dillon Brooks,threes,2.30,1.57,2.5,1.5,2.5,+9% with teammates out
+PHX @ DET,PHX,Dillon Brooks,pra,26.19,8.79,26.5,24.5,28.5,+9% with teammates out
+PHX @ DET,PHX,Miles Bridges,points,15.12,5.60,15.5,13.5,16.5,+9% with teammates out
+PHX @ DET,PHX,Miles Bridges,rebounds,7.00,2.74,6.5,5.5,7.5,+9% with teammates out
+PHX @ DET,PHX,Miles Bridges,assists,2.89,1.73,2.5,1.5,3.5,+9% with teammates out
+PHX @ DET,PHX,Miles Bridges,threes,1.65,1.32,1.5,0.5,2.5,+9% with teammates out
+PHX @ DET,PHX,Miles Bridges,pra,25.00,7.34,25.5,23.5,26.5,+9% with teammates out
+PHX @ DET,PHX,Khaman Maluach,points,8.22,3.98,7.5,6.5,8.5,+9% with teammates out
+PHX @ DET,PHX,Khaman Maluach,rebounds,7.73,3.08,7.5,6.5,8.5,+9% with teammates out
+PHX @ DET,PHX,Khaman Maluach,assists,0.89,1.23,0.5,,1.5,+9% with teammates out
+PHX @ DET,PHX,Khaman Maluach,pra,16.72,6.42,16.5,15.5,18.5,+9% with teammates out
+PHX @ DET,PHX,Jordan Goodwin,points,7.20,5.07,6.5,4.5,7.5,+9% with teammates out
+PHX @ DET,PHX,Jordan Goodwin,rebounds,4.61,2.29,4.5,3.5,5.5,+9% with teammates out
+PHX @ DET,PHX,Jordan Goodwin,assists,2.48,1.93,2.5,1.5,2.5,+9% with teammates out
+PHX @ DET,PHX,Jordan Goodwin,threes,1.46,1.33,1.5,0.5,1.5,+9% with teammates out
+PHX @ DET,PHX,Jordan Goodwin,pra,14.24,6.40,14.5,12.5,15.5,+9% with teammates out
+PHX @ DET,PHX,Dejounte Murray,points,11.19,5.59,10.5,9.5,11.5,+9% with teammates out
+PHX @ DET,PHX,Dejounte Murray,rebounds,3.97,2.29,3.5,2.5,4.5,+9% with teammates out
+PHX @ DET,PHX,Dejounte Murray,assists,3.64,2.18,3.5,2.5,4.5,+9% with teammates out
+PHX @ DET,PHX,Dejounte Murray,threes,0.80,0.91,0.5,,1.5,+9% with teammates out
+PHX @ DET,PHX,Dejounte Murray,pra,18.82,7.78,18.5,17.5,20.5,+9% with teammates out
+GS @ IND,IND,Aaron Nesmith,points,14.62,8.65,14.5,12.5,16.5,+5% with teammates out
+GS @ IND,IND,Aaron Nesmith,rebounds,4.46,2.49,4.5,3.5,5.5,+5% with teammates out
+GS @ IND,IND,Aaron Nesmith,assists,2.89,1.82,2.5,1.5,3.5,+5% with teammates out
+GS @ IND,IND,Aaron Nesmith,threes,2.05,1.87,1.5,0.5,2.5,+5% with teammates out
+GS @ IND,IND,Aaron Nesmith,pra,21.95,9.62,21.5,19.5,23.5,+5% with teammates out
+GS @ IND,IND,Andrew Nembhard,points,12.88,5.95,12.5,11.5,14.5,+5% with teammates out
+GS @ IND,IND,Andrew Nembhard,rebounds,2.56,1.66,2.5,1.5,3.5,+5% with teammates out
+GS @ IND,IND,Andrew Nembhard,assists,7.82,3.30,7.5,6.5,8.5,+5% with teammates out
+GS @ IND,IND,Andrew Nembhard,threes,1.89,1.41,1.5,0.5,2.5,+5% with teammates out
+GS @ IND,IND,Andrew Nembhard,pra,23.20,7.36,23.5,21.5,24.5,+5% with teammates out
+GS @ IND,IND,Kelly Oubre Jr.,points,15.36,5.45,15.5,13.5,16.5,+5% with teammates out
+GS @ IND,IND,Kelly Oubre Jr.,rebounds,4.58,2.21,4.5,3.5,5.5,+5% with teammates out
+GS @ IND,IND,Kelly Oubre Jr.,assists,1.19,1.11,1.5,0.5,1.5,+5% with teammates out
+GS @ IND,IND,Kelly Oubre Jr.,threes,1.96,1.45,1.5,1.5,2.5,+5% with teammates out
+GS @ IND,IND,Kelly Oubre Jr.,pra,21.12,6.41,21.5,19.5,22.5,+5% with teammates out
+GS @ IND,IND,Pascal Siakam,points,22.67,7.20,22.5,21.5,24.5,+5% with teammates out
+GS @ IND,IND,Pascal Siakam,rebounds,5.21,2.83,4.5,3.5,5.5,+5% with teammates out
+GS @ IND,IND,Pascal Siakam,assists,3.42,1.89,3.5,2.5,4.5,+5% with teammates out
+GS @ IND,IND,Pascal Siakam,threes,2.09,1.48,1.5,1.5,2.5,+5% with teammates out
+GS @ IND,IND,Pascal Siakam,pra,31.23,8.52,31.5,29.5,33.5,+5% with teammates out
+GS @ IND,IND,Ivica Zubac,points,14.58,7.49,14.5,12.5,16.5,+5% with teammates out
+GS @ IND,IND,Ivica Zubac,rebounds,12.07,4.95,11.5,10.5,12.5,+5% with teammates out
+GS @ IND,IND,Ivica Zubac,assists,2.37,1.57,2.5,1.5,2.5,+5% with teammates out
+GS @ IND,IND,Ivica Zubac,pra,29.15,11.07,29.5,26.5,31.5,+5% with teammates out
+GS @ IND,IND,Tyrese Haliburton,points,21.30,7.72,21.5,19.5,23.5,Day-To-Day
+GS @ IND,IND,Tyrese Haliburton,rebounds,3.49,1.97,3.5,2.5,4.5,Day-To-Day
+GS @ IND,IND,Tyrese Haliburton,assists,7.97,2.91,7.5,6.5,8.5,Day-To-Day
+GS @ IND,IND,Tyrese Haliburton,threes,3.02,2.01,2.5,1.5,3.5,Day-To-Day
+GS @ IND,IND,Tyrese Haliburton,pra,32.65,9.51,32.5,30.5,34.5,Day-To-Day
+GS @ IND,IND,Obi Toppin,points,11.34,4.85,10.5,9.5,12.5,+5% with teammates out
+GS @ IND,IND,Obi Toppin,rebounds,4.09,2.09,3.5,3.5,4.5,+5% with teammates out
+GS @ IND,IND,Obi Toppin,assists,1.63,1.38,1.5,0.5,2.5,+5% with teammates out
+GS @ IND,IND,Obi Toppin,threes,1.41,1.31,1.5,0.5,1.5,+5% with teammates out
+GS @ IND,IND,Obi Toppin,pra,17.06,6.23,17.5,15.5,18.5,+5% with teammates out
+GS @ IND,GS,Brandin Podziemski,points,16.95,6.78,16.5,15.5,18.5,
+GS @ IND,GS,Brandin Podziemski,rebounds,5.09,2.43,4.5,3.5,5.5,
+GS @ IND,GS,Brandin Podziemski,assists,4.00,2.19,3.5,2.5,4.5,
+GS @ IND,GS,Brandin Podziemski,threes,2.82,1.72,2.5,1.5,3.5,
+GS @ IND,GS,Brandin Podziemski,pra,26.03,8.00,26.5,24.5,27.5,
+GS @ IND,GS,Yaxel Lendeborg,points,19.10,8.30,19.5,17.5,20.5,
+GS @ IND,GS,Yaxel Lendeborg,rebounds,7.72,2.87,7.5,6.5,8.5,
+GS @ IND,GS,Yaxel Lendeborg,assists,4.32,2.55,3.5,3.5,4.5,
+GS @ IND,GS,Yaxel Lendeborg,threes,1.74,1.61,1.5,0.5,2.5,
+GS @ IND,GS,Yaxel Lendeborg,pra,31.15,10.53,31.5,28.5,33.5,
+GS @ IND,GS,Draymond Green,points,5.20,3.11,4.5,3.5,5.5,Day-To-Day
+GS @ IND,GS,Draymond Green,rebounds,4.68,2.59,4.5,3.5,5.5,Day-To-Day
+GS @ IND,GS,Draymond Green,assists,5.71,3.41,5.5,4.5,6.5,Day-To-Day
+GS @ IND,GS,Draymond Green,threes,0.81,1.00,0.5,,1.5,Day-To-Day
+GS @ IND,GS,Draymond Green,pra,15.59,5.74,15.5,14.5,17.5,Day-To-Day
+GS @ IND,GS,Stephen Curry,points,28.30,11.77,28.5,25.5,30.5,
+GS @ IND,GS,Stephen Curry,rebounds,3.22,2.15,2.5,2.5,3.5,
+GS @ IND,GS,Stephen Curry,assists,3.78,2.23,3.5,2.5,4.5,
+GS @ IND,GS,Stephen Curry,threes,4.88,2.45,4.5,3.5,5.5,
+GS @ IND,GS,Stephen Curry,pra,35.22,13.75,35.5,32.5,37.5,
+GS @ IND,GS,De'Anthony Melton,points,10.92,7.33,9.5,7.5,11.5,
+GS @ IND,GS,De'Anthony Melton,rebounds,3.72,2.13,3.5,2.5,4.5,
+GS @ IND,GS,De'Anthony Melton,assists,3.61,2.26,3.5,2.5,4.5,
+GS @ IND,GS,De'Anthony Melton,threes,2.36,2.26,1.5,0.5,2.5,
+GS @ IND,GS,De'Anthony Melton,pra,18.24,8.23,18.5,16.5,20.5,
+GS @ IND,GS,Gui Santos,points,9.37,5.90,8.5,6.5,9.5,
+GS @ IND,GS,Gui Santos,rebounds,3.70,2.44,3.5,2.5,4.5,
+GS @ IND,GS,Gui Santos,assists,2.54,1.96,2.5,1.5,3.5,
+GS @ IND,GS,Gui Santos,threes,1.05,1.27,0.5,0.5,1.5,
+GS @ IND,GS,Gui Santos,pra,15.62,7.27,15.5,13.5,17.5,
+CLE @ ORL,ORL,Desmond Bane,points,20.01,5.96,20.5,18.5,21.5,+10% with teammates out
+CLE @ ORL,ORL,Desmond Bane,rebounds,3.60,1.98,3.5,2.5,4.5,+10% with teammates out
+CLE @ ORL,ORL,Desmond Bane,assists,3.39,1.88,3.5,2.5,4.5,+10% with teammates out
+CLE @ ORL,ORL,Desmond Bane,threes,4.22,2.10,4.5,3.5,4.5,+10% with teammates out
+CLE @ ORL,ORL,Desmond Bane,pra,27.01,6.96,27.5,25.5,28.5,+10% with teammates out
+CLE @ ORL,ORL,Tristan da Silva,points,15.46,6.16,15.5,13.5,16.5,+10% with teammates out
+CLE @ ORL,ORL,Tristan da Silva,rebounds,4.13,2.40,3.5,2.5,4.5,+10% with teammates out
+CLE @ ORL,ORL,Tristan da Silva,assists,1.89,1.51,1.5,0.5,2.5,+10% with teammates out
+CLE @ ORL,ORL,Tristan da Silva,threes,3.75,1.98,3.5,2.5,4.5,+10% with teammates out
+CLE @ ORL,ORL,Tristan da Silva,pra,21.49,8.18,21.5,19.5,23.5,+10% with teammates out
+CLE @ ORL,ORL,Wendell Carter Jr.,points,12.03,5.67,11.5,9.5,12.5,+10% with teammates out
+CLE @ ORL,ORL,Wendell Carter Jr.,rebounds,9.05,3.11,8.5,7.5,9.5,+10% with teammates out
+CLE @ ORL,ORL,Wendell Carter Jr.,assists,1.58,1.29,1.5,0.5,2.5,+10% with teammates out
+CLE @ ORL,ORL,Wendell Carter Jr.,threes,0.80,0.91,0.5,,1.5,+10% with teammates out
+CLE @ ORL,ORL,Wendell Carter Jr.,pra,22.66,6.79,22.5,21.5,24.5,+10% with teammates out
+CLE @ ORL,ORL,Anthony Black,points,13.82,7.23,13.5,12.5,15.5,+10% with teammates out
+CLE @ ORL,ORL,Anthony Black,rebounds,5.21,2.57,4.5,4.5,5.5,+10% with teammates out
+CLE @ ORL,ORL,Anthony Black,assists,5.48,2.40,5.5,4.5,6.5,+10% with teammates out
+CLE @ ORL,ORL,Anthony Black,threes,1.72,1.58,1.5,0.5,2.5,+10% with teammates out
+CLE @ ORL,ORL,Anthony Black,pra,24.51,9.15,24.5,22.5,26.5,+10% with teammates out
+CLE @ ORL,ORL,Goga Bitadze,points,8.14,4.79,7.5,6.5,8.5,+10% with teammates out
+CLE @ ORL,ORL,Goga Bitadze,rebounds,8.33,3.87,7.5,6.5,9.5,+10% with teammates out
+CLE @ ORL,ORL,Goga Bitadze,assists,1.60,1.39,1.5,0.5,2.5,+10% with teammates out
+CLE @ ORL,ORL,Goga Bitadze,pra,18.08,7.62,18.5,16.5,19.5,+10% with teammates out
+CLE @ ORL,ORL,Jalen Suggs,points,12.18,7.40,10.5,9.5,12.5,+10% with teammates out
+CLE @ ORL,ORL,Jalen Suggs,rebounds,5.80,2.53,5.5,4.5,6.5,+10% with teammates out
+CLE @ ORL,ORL,Jalen Suggs,assists,4.96,2.61,4.5,3.5,5.5,+10% with teammates out
+CLE @ ORL,ORL,Jalen Suggs,threes,2.05,1.70,1.5,0.5,2.5,+10% with teammates out
+CLE @ ORL,ORL,Jalen Suggs,pra,22.94,10.05,22.5,20.5,25.5,+10% with teammates out
+CLE @ ORL,CLE,Donovan Mitchell,points,24.84,7.51,24.5,23.5,26.5,
+CLE @ ORL,CLE,Donovan Mitchell,rebounds,4.33,2.15,4.5,3.5,4.5,
+CLE @ ORL,CLE,Donovan Mitchell,assists,4.96,2.27,4.5,3.5,5.5,
+CLE @ ORL,CLE,Donovan Mitchell,threes,2.40,1.59,2.5,1.5,2.5,
+CLE @ ORL,CLE,Donovan Mitchell,pra,34.29,8.48,34.5,32.5,36.5,
+CLE @ ORL,CLE,James Harden,points,18.54,8.52,18.5,16.5,20.5,
+CLE @ ORL,CLE,James Harden,rebounds,4.41,2.17,4.5,3.5,5.5,
+CLE @ ORL,CLE,James Harden,assists,6.43,2.59,6.5,5.5,7.5,
+CLE @ ORL,CLE,James Harden,threes,2.73,1.69,2.5,1.5,3.5,
+CLE @ ORL,CLE,James Harden,pra,29.46,9.29,29.5,27.5,31.5,
+CLE @ ORL,CLE,Evan Mobley,points,13.97,7.70,13.5,12.5,15.5,3 games back from a 11-game absence
+CLE @ ORL,CLE,Evan Mobley,rebounds,7.02,3.53,6.5,5.5,7.5,3 games back from a 11-game absence
+CLE @ ORL,CLE,Evan Mobley,assists,3.07,2.05,2.5,1.5,3.5,3 games back from a 11-game absence
+CLE @ ORL,CLE,Evan Mobley,threes,1.24,1.46,0.5,0.5,1.5,3 games back from a 11-game absence
+CLE @ ORL,CLE,Evan Mobley,pra,24.03,10.36,24.5,21.5,26.5,3 games back from a 11-game absence
+CLE @ ORL,CLE,Jarrett Allen,points,12.28,5.95,12.5,10.5,13.5,
+CLE @ ORL,CLE,Jarrett Allen,rebounds,8.37,3.64,8.5,6.5,9.5,
+CLE @ ORL,CLE,Jarrett Allen,assists,1.71,1.39,1.5,0.5,2.5,
+CLE @ ORL,CLE,Jarrett Allen,pra,22.28,9.09,22.5,20.5,24.5,
+CLE @ ORL,CLE,Peyton Watson,points,10.26,5.38,9.5,8.5,10.5,
+CLE @ ORL,CLE,Peyton Watson,rebounds,3.92,2.14,3.5,2.5,4.5,
+CLE @ ORL,CLE,Peyton Watson,assists,1.89,1.46,1.5,0.5,2.5,
+CLE @ ORL,CLE,Peyton Watson,threes,1.12,1.17,0.5,0.5,1.5,
+CLE @ ORL,CLE,Peyton Watson,pra,16.09,6.06,16.5,14.5,17.5,
+CLE @ ORL,CLE,Sam Merrill,points,8.23,5.02,7.5,6.5,8.5,
+CLE @ ORL,CLE,Sam Merrill,rebounds,2.53,1.80,2.5,1.5,3.5,
+CLE @ ORL,CLE,Sam Merrill,assists,2.02,1.45,1.5,1.5,2.5,
+CLE @ ORL,CLE,Sam Merrill,threes,1.73,1.59,1.5,0.5,2.5,
+CLE @ ORL,CLE,Sam Merrill,pra,12.80,6.15,12.5,11.5,14.5,
+CLE @ ORL,CLE,Jaylon Tyson,points,6.85,5.49,5.5,4.5,6.5,
+CLE @ ORL,CLE,Jaylon Tyson,rebounds,3.23,2.33,2.5,1.5,3.5,
+CLE @ ORL,CLE,Jaylon Tyson,assists,1.88,1.48,1.5,0.5,2.5,
+CLE @ ORL,CLE,Jaylon Tyson,threes,1.20,1.24,0.5,0.5,1.5,
+CLE @ ORL,CLE,Jaylon Tyson,pra,11.95,7.45,11.5,10.5,13.5,
+DAL @ BKN,BKN,Julius Randle,points,23.31,6.43,23.5,21.5,24.5,
+DAL @ BKN,BKN,Julius Randle,rebounds,6.45,2.70,6.5,5.5,7.5,
+DAL @ BKN,BKN,Julius Randle,assists,4.16,2.08,3.5,3.5,4.5,
+DAL @ BKN,BKN,Julius Randle,threes,1.75,1.36,1.5,0.5,2.5,
+DAL @ BKN,BKN,Julius Randle,pra,33.94,7.72,33.5,32.5,35.5,
+DAL @ BKN,BKN,Trey Murphy III,points,17.19,7.13,17.5,15.5,18.5,
+DAL @ BKN,BKN,Trey Murphy III,rebounds,4.62,2.22,4.5,3.5,5.5,
+DAL @ BKN,BKN,Trey Murphy III,assists,2.76,1.69,2.5,1.5,3.5,
+DAL @ BKN,BKN,Trey Murphy III,threes,2.57,1.64,2.5,1.5,3.5,
+DAL @ BKN,BKN,Trey Murphy III,pra,24.58,8.08,24.5,22.5,26.5,
+DAL @ BKN,BKN,Mikel Brown Jr.,points,16.61,7.44,16.5,14.5,18.5,
+DAL @ BKN,BKN,Mikel Brown Jr.,rebounds,2.40,1.88,2.5,1.5,2.5,
+DAL @ BKN,BKN,Mikel Brown Jr.,assists,4.46,2.15,4.5,3.5,5.5,
+DAL @ BKN,BKN,Mikel Brown Jr.,threes,2.84,1.73,2.5,1.5,3.5,
+DAL @ BKN,BKN,Mikel Brown Jr.,pra,23.48,8.87,23.5,21.5,25.5,
+DAL @ BKN,BKN,Noah Clowney,points,11.05,5.83,10.5,8.5,11.5,
+DAL @ BKN,BKN,Noah Clowney,rebounds,4.26,2.18,4.5,3.5,4.5,
+DAL @ BKN,BKN,Noah Clowney,assists,1.58,1.28,1.5,0.5,2.5,
+DAL @ BKN,BKN,Noah Clowney,threes,1.76,1.36,1.5,0.5,2.5,
+DAL @ BKN,BKN,Noah Clowney,pra,16.90,6.48,16.5,15.5,18.5,
+DAL @ BKN,BKN,Day'Ron Sharpe,points,9.56,5.31,8.5,7.5,10.5,Day-To-Day
+DAL @ BKN,BKN,Day'Ron Sharpe,rebounds,8.43,3.46,8.5,7.5,9.5,Day-To-Day
+DAL @ BKN,BKN,Day'Ron Sharpe,assists,4.06,2.76,3.5,2.5,4.5,Day-To-Day
+DAL @ BKN,BKN,Day'Ron Sharpe,pra,22.02,7.59,22.5,20.5,23.5,Day-To-Day
+DAL @ BKN,BKN,Danny Wolf,points,9.60,6.62,8.5,6.5,9.5,
+DAL @ BKN,BKN,Danny Wolf,rebounds,5.91,3.51,5.5,4.5,6.5,
+DAL @ BKN,BKN,Danny Wolf,assists,2.34,1.61,2.5,1.5,2.5,
+DAL @ BKN,BKN,Danny Wolf,threes,2.18,1.84,1.5,1.5,2.5,
+DAL @ BKN,BKN,Danny Wolf,pra,17.84,10.23,17.5,15.5,19.5,
+DAL @ BKN,BKN,Egor Demin,points,9.42,5.96,8.5,6.5,9.5,
+DAL @ BKN,BKN,Egor Demin,rebounds,1.95,1.60,1.5,0.5,2.5,
+DAL @ BKN,BKN,Egor Demin,assists,2.83,1.71,2.5,1.5,3.5,
+DAL @ BKN,BKN,Egor Demin,threes,1.44,1.41,1.5,0.5,1.5,
+DAL @ BKN,BKN,Egor Demin,pra,14.20,7.09,14.5,12.5,15.5,
+DAL @ BKN,DAL,Cooper Flagg,points,27.47,9.21,27.5,25.5,29.5,
+DAL @ BKN,DAL,Cooper Flagg,rebounds,6.90,2.72,6.5,5.5,7.5,
+DAL @ BKN,DAL,Cooper Flagg,assists,7.82,3.04,7.5,6.5,8.5,
+DAL @ BKN,DAL,Cooper Flagg,threes,1.58,1.29,1.5,0.5,2.5,
+DAL @ BKN,DAL,Cooper Flagg,pra,42.16,11.73,42.5,39.5,44.5,
+DAL @ BKN,DAL,Kyrie Irving,points,19.44,7.77,19.5,17.5,21.5,Day-To-Day
+DAL @ BKN,DAL,Kyrie Irving,rebounds,3.81,2.04,3.5,2.5,4.5,Day-To-Day
+DAL @ BKN,DAL,Kyrie Irving,assists,5.35,2.36,5.5,4.5,6.5,Day-To-Day
+DAL @ BKN,DAL,Kyrie Irving,threes,2.37,2.16,1.5,1.5,2.5,Day-To-Day
+DAL @ BKN,DAL,Kyrie Irving,pra,28.57,8.85,28.5,26.5,30.5,Day-To-Day
+DAL @ BKN,DAL,P.J. Washington,points,13.64,5.52,13.5,12.5,15.5,Day-To-Day
+DAL @ BKN,DAL,P.J. Washington,rebounds,6.31,2.60,6.5,5.5,7.5,Day-To-Day
+DAL @ BKN,DAL,P.J. Washington,assists,1.13,1.12,0.5,0.5,1.5,Day-To-Day
+DAL @ BKN,DAL,P.J. Washington,threes,2.21,1.56,2.5,1.5,2.5,Day-To-Day
+DAL @ BKN,DAL,P.J. Washington,pra,21.10,6.92,21.5,19.5,22.5,Day-To-Day
+DAL @ BKN,DAL,Daniel Gafford,points,12.98,8.71,12.5,11.5,14.5,
+DAL @ BKN,DAL,Daniel Gafford,rebounds,7.38,3.56,6.5,5.5,8.5,
+DAL @ BKN,DAL,Daniel Gafford,assists,2.24,1.58,2.5,1.5,2.5,
+DAL @ BKN,DAL,Daniel Gafford,threes,0.54,0.96,0.5,,0.5,
+DAL @ BKN,DAL,Daniel Gafford,pra,22.61,11.61,22.5,20.5,24.5,
+DAL @ BKN,DAL,Caleb Martin,points,6.67,5.67,5.5,4.5,6.5,2 games back from a 3-game absence
+DAL @ BKN,DAL,Caleb Martin,rebounds,3.50,2.40,3.5,2.5,3.5,2 games back from a 3-game absence
+DAL @ BKN,DAL,Caleb Martin,assists,2.96,2.13,2.5,1.5,3.5,2 games back from a 3-game absence
+DAL @ BKN,DAL,Caleb Martin,threes,1.19,1.47,0.5,0.5,1.5,2 games back from a 3-game absence
+DAL @ BKN,DAL,Caleb Martin,pra,13.14,7.77,13.5,11.5,14.5,2 games back from a 3-game absence
+DAL @ BKN,DAL,Zaccharie Risacher,points,8.96,5.90,7.5,6.5,9.5,
+DAL @ BKN,DAL,Zaccharie Risacher,rebounds,4.11,2.32,3.5,2.5,4.5,
+DAL @ BKN,DAL,Zaccharie Risacher,assists,0.99,1.02,0.5,0.5,1.5,
+DAL @ BKN,DAL,Zaccharie Risacher,threes,0.96,1.02,0.5,0.5,1.5,
+DAL @ BKN,DAL,Zaccharie Risacher,pra,14.07,7.36,14.5,12.5,15.5,
+DAL @ BKN,DAL,Santi Aldama,points,6.85,5.83,5.5,4.5,6.5,
+DAL @ BKN,DAL,Santi Aldama,rebounds,3.37,3.10,2.5,1.5,3.5,
+DAL @ BKN,DAL,Santi Aldama,assists,1.26,1.41,0.5,0.5,1.5,
+DAL @ BKN,DAL,Santi Aldama,threes,0.85,1.02,0.5,,1.5,
+DAL @ BKN,DAL,Santi Aldama,pra,11.49,8.15,9.5,8.5,11.5,
+DAL @ BKN,DAL,Morez Johnson Jr.,points,6.32,3.59,5.5,4.5,6.5,
+DAL @ BKN,DAL,Morez Johnson Jr.,rebounds,4.78,3.44,4.5,3.5,5.5,
+DAL @ BKN,DAL,Morez Johnson Jr.,assists,1.58,1.28,1.5,0.5,2.5,
+DAL @ BKN,DAL,Morez Johnson Jr.,pra,12.70,5.73,12.5,11.5,14.5,
+SA @ TOR,TOR,Scottie Barnes,points,28.10,11.27,28.5,25.5,30.5,
+SA @ TOR,TOR,Scottie Barnes,rebounds,6.90,3.63,6.5,5.5,7.5,
+SA @ TOR,TOR,Scottie Barnes,assists,6.11,2.56,5.5,5.5,6.5,
+SA @ TOR,TOR,Scottie Barnes,threes,0.89,1.05,0.5,,1.5,
+SA @ TOR,TOR,Scottie Barnes,pra,41.20,12.94,41.5,38.5,43.5,
+SA @ TOR,TOR,RJ Barrett,points,17.59,6.59,17.5,16.5,19.5,2 games back from a 8-game absence
+SA @ TOR,TOR,RJ Barrett,rebounds,5.13,3.49,4.5,3.5,5.5,2 games back from a 8-game absence
+SA @ TOR,TOR,RJ Barrett,assists,3.73,2.26,3.5,2.5,4.5,2 games back from a 8-game absence
+SA @ TOR,TOR,RJ Barrett,threes,1.41,1.47,1.5,0.5,1.5,2 games back from a 8-game absence
+SA @ TOR,TOR,RJ Barrett,pra,26.49,9.32,26.5,24.5,28.5,2 games back from a 8-game absence
+SA @ TOR,TOR,Immanuel Quickley,points,15.56,5.39,15.5,14.5,16.5,
+SA @ TOR,TOR,Immanuel Quickley,rebounds,4.05,2.26,3.5,2.5,4.5,
+SA @ TOR,TOR,Immanuel Quickley,assists,7.45,3.52,7.5,6.5,8.5,
+SA @ TOR,TOR,Immanuel Quickley,threes,2.19,1.51,2.5,1.5,2.5,
+SA @ TOR,TOR,Immanuel Quickley,pra,27.09,7.71,27.5,25.5,28.5,
+SA @ TOR,TOR,Jakob Poeltl,points,11.38,5.05,10.5,9.5,12.5,
+SA @ TOR,TOR,Jakob Poeltl,rebounds,8.08,3.48,7.5,6.5,8.5,
+SA @ TOR,TOR,Jakob Poeltl,assists,1.95,1.55,1.5,0.5,2.5,
+SA @ TOR,TOR,Jakob Poeltl,pra,21.35,8.25,21.5,19.5,23.5,
+SA @ TOR,TOR,Ja'Kobe Walter,points,9.93,6.07,8.5,7.5,10.5,
+SA @ TOR,TOR,Ja'Kobe Walter,rebounds,3.61,1.96,3.5,2.5,4.5,
+SA @ TOR,TOR,Ja'Kobe Walter,assists,1.79,1.37,1.5,0.5,2.5,
+SA @ TOR,TOR,Ja'Kobe Walter,threes,1.78,1.58,1.5,0.5,2.5,
+SA @ TOR,TOR,Ja'Kobe Walter,pra,15.34,6.98,15.5,13.5,16.5,
+SA @ TOR,TOR,Jamison Battle,points,10.75,6.53,9.5,8.5,11.5,
+SA @ TOR,TOR,Jamison Battle,rebounds,3.97,2.96,3.5,2.5,4.5,
+SA @ TOR,TOR,Jamison Battle,assists,0.61,0.84,0.5,,0.5,
+SA @ TOR,TOR,Jamison Battle,threes,2.27,1.93,1.5,1.5,2.5,
+SA @ TOR,TOR,Jamison Battle,pra,15.33,8.04,15.5,13.5,17.5,
+SA @ TOR,TOR,Jamal Shead,points,7.35,5.68,6.5,4.5,7.5,
+SA @ TOR,TOR,Jamal Shead,rebounds,1.45,1.25,1.5,0.5,1.5,
+SA @ TOR,TOR,Jamal Shead,assists,5.01,2.93,4.5,3.5,5.5,
+SA @ TOR,TOR,Jamal Shead,threes,0.94,1.01,0.5,0.5,1.5,
+SA @ TOR,TOR,Jamal Shead,pra,13.83,7.42,13.5,12.5,15.5,
+SA @ TOR,SA,Victor Wembanyama,points,37.53,11.07,37.5,35.5,39.5,+10% with teammates out
+SA @ TOR,SA,Victor Wembanyama,rebounds,14.33,4.16,14.5,13.5,15.5,+10% with teammates out
+SA @ TOR,SA,Victor Wembanyama,assists,3.44,2.20,3.5,2.5,3.5,+10% with teammates out
+SA @ TOR,SA,Victor Wembanyama,threes,2.56,1.64,2.5,1.5,3.5,+10% with teammates out
+SA @ TOR,SA,Victor Wembanyama,pra,55.35,13.55,55.5,52.5,57.5,+10% with teammates out
+SA @ TOR,SA,Stephon Castle,points,20.69,6.92,20.5,19.5,22.5,+10% with teammates out
+SA @ TOR,SA,Stephon Castle,rebounds,6.55,2.67,6.5,5.5,7.5,+10% with teammates out
+SA @ TOR,SA,Stephon Castle,assists,8.22,3.32,7.5,6.5,8.5,+10% with teammates out
+SA @ TOR,SA,Stephon Castle,threes,2.84,1.72,2.5,1.5,3.5,+10% with teammates out
+SA @ TOR,SA,Stephon Castle,pra,35.49,10.07,35.5,33.5,37.5,+10% with teammates out
+SA @ TOR,SA,Devin Vassell,points,13.71,4.93,13.5,12.5,14.5,+10% with teammates out
+SA @ TOR,SA,Devin Vassell,rebounds,4.29,2.14,4.5,3.5,4.5,+10% with teammates out
+SA @ TOR,SA,Devin Vassell,assists,3.11,2.18,2.5,1.5,3.5,+10% with teammates out
+SA @ TOR,SA,Devin Vassell,threes,2.29,1.55,2.5,1.5,2.5,+10% with teammates out
+SA @ TOR,SA,Devin Vassell,pra,21.14,6.03,21.5,19.5,22.5,+10% with teammates out
+SA @ TOR,SA,Julian Champagnie,points,10.24,7.12,8.5,7.5,10.5,+10% with teammates out
+SA @ TOR,SA,Julian Champagnie,rebounds,5.34,2.39,5.5,4.5,6.5,+10% with teammates out
+SA @ TOR,SA,Julian Champagnie,assists,1.96,1.43,1.5,1.5,2.5,+10% with teammates out
+SA @ TOR,SA,Julian Champagnie,threes,2.38,1.99,2.5,1.5,2.5,+10% with teammates out
+SA @ TOR,SA,Julian Champagnie,pra,17.52,8.09,17.5,15.5,19.5,+10% with teammates out
+SA @ TOR,SA,Carter Bryant,points,6.01,4.30,5.5,4.5,6.5,+10% with teammates out
+SA @ TOR,SA,Carter Bryant,rebounds,4.08,2.80,3.5,2.5,4.5,+10% with teammates out
+SA @ TOR,SA,Carter Bryant,assists,1.49,1.32,1.5,0.5,1.5,+10% with teammates out
+SA @ TOR,SA,Carter Bryant,threes,1.35,1.19,1.5,0.5,1.5,+10% with teammates out
+SA @ TOR,SA,Carter Bryant,pra,11.54,6.71,10.5,8.5,11.5,+10% with teammates out
+UTAH @ CHI,CHI,Norman Powell,points,21.32,9.38,21.5,19.5,23.5,3 games back from a 7-game absence
+UTAH @ CHI,CHI,Norman Powell,rebounds,2.67,1.94,2.5,1.5,3.5,3 games back from a 7-game absence
+UTAH @ CHI,CHI,Norman Powell,assists,2.43,1.91,2.5,1.5,2.5,3 games back from a 7-game absence
+UTAH @ CHI,CHI,Norman Powell,threes,2.41,2.13,1.5,1.5,2.5,3 games back from a 7-game absence
+UTAH @ CHI,CHI,Norman Powell,pra,26.29,10.56,26.5,24.5,28.5,3 games back from a 7-game absence
+UTAH @ CHI,CHI,Josh Giddey,points,11.70,5.98,10.5,9.5,12.5,
+UTAH @ CHI,CHI,Josh Giddey,rebounds,6.64,3.68,6.5,5.5,7.5,
+UTAH @ CHI,CHI,Josh Giddey,assists,9.19,4.31,8.5,7.5,9.5,
+UTAH @ CHI,CHI,Josh Giddey,threes,1.33,1.18,1.5,0.5,1.5,
+UTAH @ CHI,CHI,Josh Giddey,pra,27.55,11.23,27.5,25.5,29.5,
+UTAH @ CHI,CHI,Matas Buzelis,points,16.46,6.54,16.5,14.5,17.5,
+UTAH @ CHI,CHI,Matas Buzelis,rebounds,5.03,2.32,4.5,3.5,5.5,
+UTAH @ CHI,CHI,Matas Buzelis,assists,1.99,1.60,1.5,0.5,2.5,
+UTAH @ CHI,CHI,Matas Buzelis,threes,2.14,1.51,1.5,1.5,2.5,
+UTAH @ CHI,CHI,Matas Buzelis,pra,23.46,7.40,23.5,21.5,25.5,
+UTAH @ CHI,CHI,Isaac Okoro,points,8.85,5.34,7.5,6.5,9.5,
+UTAH @ CHI,CHI,Isaac Okoro,rebounds,3.35,2.20,3.5,2.5,3.5,
+UTAH @ CHI,CHI,Isaac Okoro,assists,2.01,1.44,1.5,1.5,2.5,
+UTAH @ CHI,CHI,Isaac Okoro,threes,1.11,1.30,0.5,0.5,1.5,
+UTAH @ CHI,CHI,Isaac Okoro,pra,14.21,6.65,14.5,12.5,15.5,
+UTAH @ CHI,CHI,Jalen Smith,points,12.49,7.43,12.5,10.5,14.5,
+UTAH @ CHI,CHI,Jalen Smith,rebounds,7.44,3.42,7.5,6.5,8.5,
+UTAH @ CHI,CHI,Jalen Smith,assists,2.53,1.62,2.5,1.5,3.5,
+UTAH @ CHI,CHI,Jalen Smith,threes,2.08,1.85,1.5,0.5,2.5,
+UTAH @ CHI,CHI,Jalen Smith,pra,22.53,8.16,22.5,20.5,24.5,
+UTAH @ CHI,CHI,Nic Claxton,points,8.81,4.72,8.5,6.5,9.5,
+UTAH @ CHI,CHI,Nic Claxton,rebounds,4.69,2.24,4.5,3.5,5.5,
+UTAH @ CHI,CHI,Nic Claxton,assists,1.52,1.53,1.5,0.5,1.5,
+UTAH @ CHI,CHI,Nic Claxton,pra,15.05,5.39,15.5,13.5,16.5,
+UTAH @ CHI,CHI,Jordan Hawkins,points,10.01,7.98,8.5,6.5,9.5,
+UTAH @ CHI,CHI,Jordan Hawkins,rebounds,1.95,1.70,1.5,0.5,2.5,
+UTAH @ CHI,CHI,Jordan Hawkins,assists,1.58,1.40,1.5,0.5,2.5,
+UTAH @ CHI,CHI,Jordan Hawkins,threes,1.85,1.87,1.5,0.5,2.5,
+UTAH @ CHI,CHI,Jordan Hawkins,pra,13.49,9.11,13.5,11.5,15.5,
+UTAH @ CHI,UTAH,Keyonte George,points,24.47,8.62,24.5,22.5,26.5,+10% with teammates out
+UTAH @ CHI,UTAH,Keyonte George,rebounds,3.99,2.07,3.5,2.5,4.5,+10% with teammates out
+UTAH @ CHI,UTAH,Keyonte George,assists,7.79,3.30,7.5,6.5,8.5,+10% with teammates out
+UTAH @ CHI,UTAH,Keyonte George,threes,2.79,2.14,2.5,1.5,3.5,+10% with teammates out
+UTAH @ CHI,UTAH,Keyonte George,pra,36.12,10.20,36.5,34.5,38.5,+10% with teammates out
+UTAH @ CHI,UTAH,Lauri Markkanen,points,20.37,9.39,20.5,18.5,22.5,3 games back from a 15-game absence; +10% with teammates out
+UTAH @ CHI,UTAH,Lauri Markkanen,rebounds,6.33,3.29,5.5,4.5,6.5,3 games back from a 15-game absence; +10% with teammates out
+UTAH @ CHI,UTAH,Lauri Markkanen,assists,1.72,1.67,1.5,0.5,2.5,3 games back from a 15-game absence; +10% with teammates out
+UTAH @ CHI,UTAH,Lauri Markkanen,threes,3.25,2.63,2.5,1.5,3.5,3 games back from a 15-game absence; +10% with teammates out
+UTAH @ CHI,UTAH,Lauri Markkanen,pra,28.39,12.00,28.5,25.5,30.5,3 games back from a 15-game absence; +10% with teammates out
+UTAH @ CHI,UTAH,Ace Bailey,points,16.77,6.91,16.5,15.5,18.5,+10% with teammates out
+UTAH @ CHI,UTAH,Ace Bailey,rebounds,5.60,2.58,5.5,4.5,6.5,+10% with teammates out
+UTAH @ CHI,UTAH,Ace Bailey,assists,2.06,1.46,1.5,1.5,2.5,+10% with teammates out
+UTAH @ CHI,UTAH,Ace Bailey,threes,2.03,1.46,1.5,1.5,2.5,+10% with teammates out
+UTAH @ CHI,UTAH,Ace Bailey,pra,24.41,8.10,24.5,22.5,26.5,+10% with teammates out
+UTAH @ CHI,UTAH,Brice Sensabaugh,points,17.67,10.84,17.5,15.5,19.5,+10% with teammates out
+UTAH @ CHI,UTAH,Brice Sensabaugh,rebounds,4.80,2.80,4.5,3.5,5.5,+10% with teammates out
+UTAH @ CHI,UTAH,Brice Sensabaugh,assists,2.38,1.95,2.5,1.5,2.5,+10% with teammates out
+UTAH @ CHI,UTAH,Brice Sensabaugh,threes,3.04,2.28,2.5,1.5,3.5,+10% with teammates out
+UTAH @ CHI,UTAH,Brice Sensabaugh,pra,24.81,12.91,24.5,22.5,27.5,+10% with teammates out
+UTAH @ CHI,UTAH,Svi Mykhailiuk,points,11.10,11.75,7.5,5.5,9.5,2 games back from a 5-game absence; +10% with teammates out
+UTAH @ CHI,UTAH,Svi Mykhailiuk,rebounds,2.87,2.66,2.5,1.5,3.5,2 games back from a 5-game absence; +10% with teammates out
+UTAH @ CHI,UTAH,Svi Mykhailiuk,assists,2.21,2.02,1.5,0.5,2.5,2 games back from a 5-game absence; +10% with teammates out
+UTAH @ CHI,UTAH,Svi Mykhailiuk,threes,2.53,3.15,1.5,0.5,2.5,2 games back from a 5-game absence; +10% with teammates out
+UTAH @ CHI,UTAH,Svi Mykhailiuk,pra,16.15,13.64,16.5,13.5,18.5,2 games back from a 5-game absence; +10% with teammates out
+UTAH @ CHI,UTAH,Jaren Jackson Jr.,points,14.44,7.23,14.5,12.5,16.5,1 game back from a 22-game absence; +10% with teammates out
+UTAH @ CHI,UTAH,Jaren Jackson Jr.,rebounds,4.09,2.90,3.5,2.5,4.5,1 game back from a 22-game absence; +10% with teammates out
+UTAH @ CHI,UTAH,Jaren Jackson Jr.,assists,1.64,1.50,1.5,0.5,2.5,1 game back from a 22-game absence; +10% with teammates out
+UTAH @ CHI,UTAH,Jaren Jackson Jr.,threes,1.19,1.28,0.5,0.5,1.5,1 game back from a 22-game absence; +10% with teammates out
+UTAH @ CHI,UTAH,Jaren Jackson Jr.,pra,20.14,9.10,20.5,18.5,22.5,1 game back from a 22-game absence; +10% with teammates out
+UTAH @ CHI,UTAH,Jaxson Hayes,points,11.97,6.45,10.5,9.5,12.5,+10% with teammates out
+UTAH @ CHI,UTAH,Jaxson Hayes,rebounds,6.91,3.35,6.5,5.5,7.5,+10% with teammates out
+UTAH @ CHI,UTAH,Jaxson Hayes,assists,1.93,1.42,1.5,1.5,2.5,+10% with teammates out
+UTAH @ CHI,UTAH,Jaxson Hayes,pra,20.86,7.51,20.5,19.5,22.5,+10% with teammates out
+MIA @ MEM,MEM,Cam Spencer,points,17.02,7.23,17.5,15.5,18.5,+7% with teammates out
+MIA @ MEM,MEM,Cam Spencer,rebounds,3.74,2.48,3.5,2.5,4.5,+7% with teammates out
+MIA @ MEM,MEM,Cam Spencer,assists,7.10,2.73,6.5,5.5,7.5,+7% with teammates out
+MIA @ MEM,MEM,Cam Spencer,threes,2.68,1.68,2.5,1.5,3.5,+7% with teammates out
+MIA @ MEM,MEM,Cam Spencer,pra,27.85,8.43,27.5,26.5,29.5,+7% with teammates out
+MIA @ MEM,MEM,Cedric Coward,points,20.64,9.72,20.5,18.5,22.5,+7% with teammates out
+MIA @ MEM,MEM,Cedric Coward,rebounds,8.54,3.30,8.5,7.5,9.5,+7% with teammates out
+MIA @ MEM,MEM,Cedric Coward,assists,4.12,2.07,3.5,3.5,4.5,+7% with teammates out
+MIA @ MEM,MEM,Cedric Coward,threes,2.84,1.87,2.5,1.5,3.5,+7% with teammates out
+MIA @ MEM,MEM,Cedric Coward,pra,33.30,11.12,33.5,31.5,35.5,+7% with teammates out
+MIA @ MEM,MEM,Kris Murray,points,7.14,4.63,6.5,5.5,7.5,+7% with teammates out
+MIA @ MEM,MEM,Kris Murray,rebounds,4.92,3.34,4.5,3.5,5.5,+7% with teammates out
+MIA @ MEM,MEM,Kris Murray,assists,2.42,1.80,2.5,1.5,2.5,+7% with teammates out
+MIA @ MEM,MEM,Kris Murray,threes,0.70,0.86,0.5,,1.5,+7% with teammates out
+MIA @ MEM,MEM,Kris Murray,pra,14.48,7.59,14.5,12.5,16.5,+7% with teammates out
+MIA @ MEM,MEM,Jaylen Wells,points,10.01,5.20,9.5,8.5,10.5,+7% with teammates out
+MIA @ MEM,MEM,Jaylen Wells,rebounds,3.29,1.96,3.5,2.5,3.5,+7% with teammates out
+MIA @ MEM,MEM,Jaylen Wells,assists,1.34,1.18,1.5,0.5,1.5,+7% with teammates out
+MIA @ MEM,MEM,Jaylen Wells,threes,1.83,1.39,1.5,0.5,2.5,+7% with teammates out
+MIA @ MEM,MEM,Jaylen Wells,pra,14.65,6.17,14.5,13.5,16.5,+7% with teammates out
+MIA @ MEM,MEM,Zach Edey,points,10.04,5.52,9.5,7.5,10.5,+7% with teammates out
+MIA @ MEM,MEM,Zach Edey,rebounds,7.58,3.40,7.5,6.5,8.5,+7% with teammates out
+MIA @ MEM,MEM,Zach Edey,assists,1.06,1.05,0.5,0.5,1.5,+7% with teammates out
+MIA @ MEM,MEM,Zach Edey,pra,18.69,7.50,18.5,17.5,20.5,+7% with teammates out
+MIA @ MEM,MEM,Taylor Hendricks,points,9.59,4.95,8.5,7.5,10.5,+7% with teammates out
+MIA @ MEM,MEM,Taylor Hendricks,rebounds,4.17,2.65,3.5,2.5,4.5,+7% with teammates out
+MIA @ MEM,MEM,Taylor Hendricks,assists,0.88,1.10,0.5,,1.5,+7% with teammates out
+MIA @ MEM,MEM,Taylor Hendricks,threes,1.12,1.10,0.5,0.5,1.5,+7% with teammates out
+MIA @ MEM,MEM,Taylor Hendricks,pra,14.65,7.00,14.5,13.5,16.5,+7% with teammates out
+MIA @ MEM,MIA,Davion Mitchell,points,14.05,4.84,14.5,12.5,15.5,
+MIA @ MEM,MIA,Davion Mitchell,rebounds,2.43,1.61,2.5,1.5,2.5,
+MIA @ MEM,MIA,Davion Mitchell,assists,8.40,3.24,8.5,7.5,9.5,
+MIA @ MEM,MIA,Davion Mitchell,threes,1.90,1.41,1.5,0.5,2.5,
+MIA @ MEM,MIA,Davion Mitchell,pra,24.89,6.89,24.5,23.5,26.5,
+MIA @ MEM,MIA,Giannis Antetokounmpo,points,26.52,6.54,26.5,24.5,28.5,
+MIA @ MEM,MIA,Giannis Antetokounmpo,rebounds,12.13,4.45,12.5,10.5,13.5,
+MIA @ MEM,MIA,Giannis Antetokounmpo,assists,5.48,2.65,5.5,4.5,6.5,
+MIA @ MEM,MIA,Giannis Antetokounmpo,threes,0.48,0.71,0.5,,0.5,
+MIA @ MEM,MIA,Giannis Antetokounmpo,pra,44.13,9.36,44.5,42.5,46.5,
+MIA @ MEM,MIA,Bam Adebayo,points,19.01,8.40,19.5,17.5,20.5,
+MIA @ MEM,MIA,Bam Adebayo,rebounds,8.63,3.88,8.5,7.5,9.5,
+MIA @ MEM,MIA,Bam Adebayo,assists,3.51,2.70,3.5,2.5,3.5,
+MIA @ MEM,MIA,Bam Adebayo,threes,1.12,1.10,0.5,0.5,1.5,
+MIA @ MEM,MIA,Bam Adebayo,pra,31.14,10.90,31.5,28.5,33.5,
+MIA @ MEM,MIA,Pelle Larsson,points,9.81,5.06,9.5,7.5,10.5,
+MIA @ MEM,MIA,Pelle Larsson,rebounds,2.71,1.99,2.5,1.5,3.5,
+MIA @ MEM,MIA,Pelle Larsson,assists,2.74,1.69,2.5,1.5,3.5,
+MIA @ MEM,MIA,Pelle Larsson,threes,0.91,1.01,0.5,0.5,1.5,
+MIA @ MEM,MIA,Pelle Larsson,pra,15.27,6.78,15.5,13.5,16.5,
+MIA @ MEM,MIA,Klay Thompson,points,13.97,6.87,13.5,12.5,15.5,
+MIA @ MEM,MIA,Klay Thompson,rebounds,2.05,1.66,1.5,1.5,2.5,
+MIA @ MEM,MIA,Klay Thompson,assists,2.36,1.82,2.5,1.5,2.5,
+MIA @ MEM,MIA,Klay Thompson,threes,3.41,2.03,3.5,2.5,3.5,
+MIA @ MEM,MIA,Klay Thompson,pra,18.40,7.37,18.5,16.5,20.5,
+MIA @ MEM,MIA,Ryan Conwell,points,9.79,5.41,8.5,7.5,10.5,
+MIA @ MEM,MIA,Ryan Conwell,rebounds,2.11,1.69,1.5,1.5,2.5,
+MIA @ MEM,MIA,Ryan Conwell,assists,1.50,1.25,1.5,0.5,2.5,
+MIA @ MEM,MIA,Ryan Conwell,threes,2.15,1.50,1.5,1.5,2.5,
+MIA @ MEM,MIA,Ryan Conwell,pra,13.42,5.79,13.5,12.5,14.5,
+MIA @ MEM,MIA,Andrew Wiggins,points,7.38,3.94,6.5,5.5,7.5,
+MIA @ MEM,MIA,Andrew Wiggins,rebounds,2.36,1.74,2.5,1.5,2.5,
+MIA @ MEM,MIA,Andrew Wiggins,assists,1.23,1.13,1.5,0.5,1.5,
+MIA @ MEM,MIA,Andrew Wiggins,threes,1.03,1.04,0.5,0.5,1.5,
+MIA @ MEM,MIA,Andrew Wiggins,pra,10.97,4.95,10.5,9.5,11.5,
+MIA @ MEM,MIA,Nikola Jovic,points,6.12,5.48,4.5,3.5,6.5,Day-To-Day
+MIA @ MEM,MIA,Nikola Jovic,rebounds,2.87,2.11,2.5,1.5,3.5,Day-To-Day
+MIA @ MEM,MIA,Nikola Jovic,assists,2.19,2.33,1.5,0.5,2.5,Day-To-Day
+MIA @ MEM,MIA,Nikola Jovic,threes,1.21,1.37,0.5,0.5,1.5,Day-To-Day
+MIA @ MEM,MIA,Nikola Jovic,pra,11.18,7.78,9.5,7.5,11.5,Day-To-Day
+NY @ NO,NO,Michael Porter Jr.,points,19.23,8.29,19.5,17.5,21.5,3 games back from a 12-game absence
+NY @ NO,NO,Michael Porter Jr.,rebounds,6.43,3.73,5.5,4.5,6.5,3 games back from a 12-game absence
+NY @ NO,NO,Michael Porter Jr.,assists,1.84,1.67,1.5,0.5,2.5,3 games back from a 12-game absence
+NY @ NO,NO,Michael Porter Jr.,threes,3.15,2.09,2.5,2.5,3.5,3 games back from a 12-game absence
+NY @ NO,NO,Michael Porter Jr.,pra,27.54,10.73,27.5,25.5,29.5,3 games back from a 12-game absence
+NY @ NO,NO,Zion Williamson,points,23.31,5.90,23.5,21.5,24.5,
+NY @ NO,NO,Zion Williamson,rebounds,5.89,2.55,5.5,4.5,6.5,
+NY @ NO,NO,Zion Williamson,assists,3.32,1.86,3.5,2.5,3.5,
+NY @ NO,NO,Zion Williamson,threes,0.60,0.86,0.5,,0.5,
+NY @ NO,NO,Zion Williamson,pra,32.60,8.05,32.5,30.5,34.5,
+NY @ NO,NO,Jalen Green,points,13.55,6.53,13.5,12.5,15.5,
+NY @ NO,NO,Jalen Green,rebounds,3.73,2.00,3.5,2.5,4.5,
+NY @ NO,NO,Jalen Green,assists,2.82,2.01,2.5,1.5,3.5,
+NY @ NO,NO,Jalen Green,threes,1.26,1.35,0.5,0.5,1.5,
+NY @ NO,NO,Jalen Green,pra,20.13,8.20,20.5,18.5,21.5,
+NY @ NO,NO,Jeremiah Fears,points,13.81,6.31,13.5,12.5,15.5,
+NY @ NO,NO,Jeremiah Fears,rebounds,3.92,2.28,3.5,2.5,4.5,
+NY @ NO,NO,Jeremiah Fears,assists,4.92,2.62,4.5,3.5,5.5,
+NY @ NO,NO,Jeremiah Fears,threes,1.04,1.04,0.5,0.5,1.5,
+NY @ NO,NO,Jeremiah Fears,pra,22.67,8.91,22.5,20.5,24.5,
+NY @ NO,NO,Saddiq Bey,points,11.17,6.49,10.5,8.5,11.5,
+NY @ NO,NO,Saddiq Bey,rebounds,3.88,2.04,3.5,2.5,4.5,
+NY @ NO,NO,Saddiq Bey,assists,2.22,1.52,2.5,1.5,2.5,
+NY @ NO,NO,Saddiq Bey,threes,1.69,1.35,1.5,0.5,2.5,
+NY @ NO,NO,Saddiq Bey,pra,17.29,7.50,17.5,15.5,18.5,
+NY @ NO,NO,Bryce McGowens,points,8.17,6.69,6.5,5.5,8.5,
+NY @ NO,NO,Bryce McGowens,rebounds,1.89,1.72,1.5,0.5,2.5,
+NY @ NO,NO,Bryce McGowens,assists,1.23,1.23,1.5,0.5,1.5,
+NY @ NO,NO,Bryce McGowens,threes,1.11,1.33,0.5,0.5,1.5,
+NY @ NO,NO,Bryce McGowens,pra,11.32,8.57,9.5,7.5,11.5,
+NY @ NO,NO,Herbert Jones,points,5.30,3.96,4.5,3.5,5.5,
+NY @ NO,NO,Herbert Jones,rebounds,2.79,1.73,2.5,1.5,3.5,
+NY @ NO,NO,Herbert Jones,assists,1.71,1.33,1.5,0.5,2.5,
+NY @ NO,NO,Herbert Jones,threes,0.93,1.08,0.5,0.5,1.5,
+NY @ NO,NO,Herbert Jones,pra,9.79,4.84,9.5,7.5,10.5,
+NY @ NO,NO,Derik Queen,points,11.94,4.47,11.5,10.5,13.5,
+NY @ NO,NO,Derik Queen,rebounds,7.28,3.40,6.5,5.5,7.5,
+NY @ NO,NO,Derik Queen,assists,2.12,1.63,1.5,1.5,2.5,
+NY @ NO,NO,Derik Queen,threes,0.42,0.87,0.5,,0.5,
+NY @ NO,NO,Derik Queen,pra,21.30,7.38,21.5,19.5,22.5,
+NY @ NO,NY,Jalen Brunson,points,25.91,7.67,25.5,24.5,27.5,
+NY @ NO,NY,Jalen Brunson,rebounds,3.03,1.80,2.5,2.5,3.5,
+NY @ NO,NY,Jalen Brunson,assists,6.33,2.56,6.5,5.5,7.5,
+NY @ NO,NY,Jalen Brunson,threes,2.37,1.64,2.5,1.5,2.5,
+NY @ NO,NY,Jalen Brunson,pra,35.07,9.08,35.5,33.5,37.5,
+NY @ NO,NY,Mikal Bridges,points,15.84,8.39,15.5,14.5,17.5,
+NY @ NO,NY,Mikal Bridges,rebounds,4.31,2.22,4.5,3.5,4.5,
+NY @ NO,NY,Mikal Bridges,assists,3.64,2.26,3.5,2.5,4.5,
+NY @ NO,NY,Mikal Bridges,threes,2.25,1.91,1.5,1.5,2.5,
+NY @ NO,NY,Mikal Bridges,pra,23.73,9.53,23.5,21.5,25.5,
+NY @ NO,NY,Karl-Anthony Towns,points,21.84,6.71,21.5,20.5,23.5,
+NY @ NO,NY,Karl-Anthony Towns,rebounds,12.64,2.94,12.5,11.5,13.5,
+NY @ NO,NY,Karl-Anthony Towns,assists,4.11,2.30,3.5,2.5,4.5,
+NY @ NO,NY,Karl-Anthony Towns,threes,1.69,1.33,1.5,0.5,2.5,
+NY @ NO,NY,Karl-Anthony Towns,pra,38.72,8.60,38.5,36.5,40.5,
+NY @ NO,NY,OG Anunoby,points,17.09,5.22,17.5,15.5,18.5,
+NY @ NO,NY,OG Anunoby,rebounds,5.61,2.95,5.5,4.5,6.5,
+NY @ NO,NY,OG Anunoby,assists,2.17,1.94,1.5,0.5,2.5,
+NY @ NO,NY,OG Anunoby,threes,2.56,1.96,2.5,1.5,3.5,
+NY @ NO,NY,OG Anunoby,pra,24.85,8.02,24.5,23.5,26.5,
+NY @ NO,NY,Landry Shamet,points,12.88,6.12,12.5,11.5,14.5,
+NY @ NO,NY,Landry Shamet,rebounds,2.90,2.15,2.5,1.5,3.5,
+NY @ NO,NY,Landry Shamet,assists,2.05,1.56,1.5,1.5,2.5,
+NY @ NO,NY,Landry Shamet,threes,2.85,1.73,2.5,1.5,3.5,
+NY @ NO,NY,Landry Shamet,pra,17.78,7.26,17.5,16.5,19.5,
+NY @ NO,NY,Josh Hart,points,8.55,6.07,7.5,5.5,8.5,
+NY @ NO,NY,Josh Hart,rebounds,6.43,2.62,6.5,5.5,7.5,
+NY @ NO,NY,Josh Hart,assists,5.07,3.07,4.5,3.5,5.5,
+NY @ NO,NY,Josh Hart,threes,1.35,1.56,0.5,0.5,1.5,
+NY @ NO,NY,Josh Hart,pra,20.14,8.12,20.5,18.5,21.5,
+SAC @ OKC,OKC,Shai Gilgeous-Alexander,points,33.95,8.10,33.5,32.5,35.5,
+SAC @ OKC,OKC,Shai Gilgeous-Alexander,rebounds,4.39,2.54,4.5,3.5,4.5,
+SAC @ OKC,OKC,Shai Gilgeous-Alexander,assists,6.12,3.27,5.5,4.5,6.5,
+SAC @ OKC,OKC,Shai Gilgeous-Alexander,threes,2.31,1.63,2.5,1.5,2.5,
+SAC @ OKC,OKC,Shai Gilgeous-Alexander,pra,44.14,9.34,44.5,42.5,46.5,
+SAC @ OKC,OKC,Ajay Mitchell,points,19.41,7.88,19.5,17.5,21.5,
+SAC @ OKC,OKC,Ajay Mitchell,rebounds,3.84,2.03,3.5,2.5,4.5,
+SAC @ OKC,OKC,Ajay Mitchell,assists,4.57,2.18,4.5,3.5,5.5,
+SAC @ OKC,OKC,Ajay Mitchell,threes,1.27,1.15,1.5,0.5,1.5,
+SAC @ OKC,OKC,Ajay Mitchell,pra,27.68,8.57,27.5,25.5,29.5,
+SAC @ OKC,OKC,Isaiah Hartenstein,points,8.52,6.09,7.5,5.5,8.5,Day-To-Day
+SAC @ OKC,OKC,Isaiah Hartenstein,rebounds,12.25,3.60,12.5,11.5,13.5,Day-To-Day
+SAC @ OKC,OKC,Isaiah Hartenstein,assists,3.83,2.28,3.5,2.5,4.5,Day-To-Day
+SAC @ OKC,OKC,Isaiah Hartenstein,pra,24.93,8.43,24.5,23.5,26.5,Day-To-Day
+SAC @ OKC,OKC,Jared McCain,points,16.80,6.39,16.5,15.5,18.5,
+SAC @ OKC,OKC,Jared McCain,rebounds,2.93,2.02,2.5,1.5,3.5,
+SAC @ OKC,OKC,Jared McCain,assists,1.73,1.34,1.5,0.5,2.5,
+SAC @ OKC,OKC,Jared McCain,threes,2.60,1.84,2.5,1.5,3.5,
+SAC @ OKC,OKC,Jared McCain,pra,21.34,7.22,21.5,19.5,22.5,
+SAC @ OKC,OKC,Alex Caruso,points,11.13,5.54,10.5,9.5,11.5,
+SAC @ OKC,OKC,Alex Caruso,rebounds,3.98,2.31,3.5,2.5,4.5,
+SAC @ OKC,OKC,Alex Caruso,assists,3.31,1.86,3.5,2.5,3.5,
+SAC @ OKC,OKC,Alex Caruso,threes,1.85,1.39,1.5,0.5,2.5,
+SAC @ OKC,OKC,Alex Caruso,pra,18.41,7.09,18.5,16.5,20.5,
+SAC @ OKC,OKC,Aday Mara,points,13.64,5.44,13.5,12.5,14.5,
+SAC @ OKC,OKC,Aday Mara,rebounds,9.81,4.27,9.5,8.5,10.5,
+SAC @ OKC,OKC,Aday Mara,assists,2.52,2.07,2.5,1.5,2.5,
+SAC @ OKC,OKC,Aday Mara,pra,26.14,9.86,26.5,24.5,28.5,
+SAC @ OKC,SAC,Darius Acuff Jr.,points,25.39,7.74,25.5,23.5,27.5,
+SAC @ OKC,SAC,Darius Acuff Jr.,rebounds,3.83,2.10,3.5,2.5,4.5,
+SAC @ OKC,SAC,Darius Acuff Jr.,assists,6.53,2.60,6.5,5.5,7.5,
+SAC @ OKC,SAC,Darius Acuff Jr.,threes,3.14,1.96,2.5,2.5,3.5,
+SAC @ OKC,SAC,Darius Acuff Jr.,pra,35.79,9.60,35.5,33.5,37.5,
+SAC @ OKC,SAC,De'Andre Hunter,points,15.31,7.87,15.5,13.5,17.5,
+SAC @ OKC,SAC,De'Andre Hunter,rebounds,4.42,2.62,4.5,3.5,4.5,
+SAC @ OKC,SAC,De'Andre Hunter,assists,2.24,1.73,1.5,1.5,2.5,
+SAC @ OKC,SAC,De'Andre Hunter,threes,2.00,1.47,1.5,1.5,2.5,
+SAC @ OKC,SAC,De'Andre Hunter,pra,21.99,9.84,21.5,19.5,24.5,
+SAC @ OKC,SAC,Zach LaVine,points,17.08,7.49,17.5,15.5,18.5,1 game back from a 6-game absence
+SAC @ OKC,SAC,Zach LaVine,rebounds,3.71,2.35,3.5,2.5,4.5,1 game back from a 6-game absence
+SAC @ OKC,SAC,Zach LaVine,assists,2.27,1.84,1.5,1.5,2.5,1 game back from a 6-game absence
+SAC @ OKC,SAC,Zach LaVine,threes,2.27,1.77,1.5,1.5,2.5,1 game back from a 6-game absence
+SAC @ OKC,SAC,Zach LaVine,pra,23.10,8.75,23.5,21.5,24.5,1 game back from a 6-game absence
+SAC @ OKC,SAC,Keegan Murray,points,12.18,5.40,12.5,10.5,13.5,Day-To-Day
+SAC @ OKC,SAC,Keegan Murray,rebounds,5.38,3.13,4.5,3.5,5.5,Day-To-Day
+SAC @ OKC,SAC,Keegan Murray,assists,1.72,1.36,1.5,0.5,2.5,Day-To-Day
+SAC @ OKC,SAC,Keegan Murray,threes,1.42,1.46,1.5,0.5,1.5,Day-To-Day
+SAC @ OKC,SAC,Keegan Murray,pra,19.29,7.86,19.5,17.5,21.5,Day-To-Day
+SAC @ OKC,SAC,Domantas Sabonis,points,11.79,6.71,11.5,10.5,13.5,
+SAC @ OKC,SAC,Domantas Sabonis,rebounds,10.97,3.93,10.5,9.5,11.5,
+SAC @ OKC,SAC,Domantas Sabonis,assists,3.78,2.41,3.5,2.5,4.5,
+SAC @ OKC,SAC,Domantas Sabonis,pra,26.50,10.32,26.5,24.5,28.5,
+SAC @ OKC,SAC,Precious Achiuwa,points,8.58,5.25,7.5,6.5,8.5,
+SAC @ OKC,SAC,Precious Achiuwa,rebounds,5.11,3.11,4.5,3.5,5.5,
+SAC @ OKC,SAC,Precious Achiuwa,assists,1.05,1.18,0.5,0.5,1.5,
+SAC @ OKC,SAC,Precious Achiuwa,pra,14.73,7.69,14.5,13.5,16.5,
+SAC @ OKC,SAC,Maxime Raynaud,points,9.32,6.00,8.5,6.5,9.5,
+SAC @ OKC,SAC,Maxime Raynaud,rebounds,4.39,3.06,3.5,2.5,4.5,
+SAC @ OKC,SAC,Maxime Raynaud,assists,1.88,1.47,1.5,0.5,2.5,
+SAC @ OKC,SAC,Maxime Raynaud,threes,0.42,0.83,0.5,,0.5,
+SAC @ OKC,SAC,Maxime Raynaud,pra,15.59,7.95,15.5,13.5,17.5,
+SAC @ OKC,SAC,Leaky Black,points,3.25,3.56,2.5,1.5,3.5,
+SAC @ OKC,SAC,Leaky Black,rebounds,2.70,2.08,2.5,1.5,3.5,
+SAC @ OKC,SAC,Leaky Black,assists,1.30,1.28,1.5,0.5,1.5,
+SAC @ OKC,SAC,Leaky Black,threes,0.65,1.13,0.5,,0.5,
+SAC @ OKC,SAC,Leaky Black,pra,7.24,5.22,6.5,4.5,7.5,
+MIL @ HOU,HOU,Kevin Durant,points,23.41,6.88,23.5,21.5,24.5,
+MIL @ HOU,HOU,Kevin Durant,rebounds,5.07,3.03,4.5,3.5,5.5,
+MIL @ HOU,HOU,Kevin Durant,assists,4.48,2.48,4.5,3.5,5.5,
+MIL @ HOU,HOU,Kevin Durant,threes,1.97,1.54,1.5,0.5,2.5,
+MIL @ HOU,HOU,Kevin Durant,pra,32.85,9.61,32.5,30.5,34.5,
+MIL @ HOU,HOU,Alperen Sengun,points,23.06,8.18,23.5,21.5,24.5,Day-To-Day
+MIL @ HOU,HOU,Alperen Sengun,rebounds,8.95,3.09,8.5,7.5,9.5,Day-To-Day
+MIL @ HOU,HOU,Alperen Sengun,assists,7.89,3.06,7.5,6.5,8.5,Day-To-Day
+MIL @ HOU,HOU,Alperen Sengun,threes,0.82,0.92,0.5,,1.5,Day-To-Day
+MIL @ HOU,HOU,Alperen Sengun,pra,39.89,10.94,39.5,37.5,42.5,Day-To-Day
+MIL @ HOU,HOU,Amen Thompson,points,19.48,7.02,19.5,17.5,21.5,
+MIL @ HOU,HOU,Amen Thompson,rebounds,7.60,3.74,7.5,6.5,8.5,
+MIL @ HOU,HOU,Amen Thompson,assists,3.38,2.22,3.5,2.5,3.5,
+MIL @ HOU,HOU,Amen Thompson,threes,0.68,0.99,0.5,,0.5,
+MIL @ HOU,HOU,Amen Thompson,pra,30.47,9.73,30.5,28.5,32.5,
+MIL @ HOU,HOU,Jabari Smith Jr.,points,15.86,5.38,15.5,14.5,17.5,
+MIL @ HOU,HOU,Jabari Smith Jr.,rebounds,6.46,2.69,6.5,5.5,7.5,
+MIL @ HOU,HOU,Jabari Smith Jr.,assists,1.92,1.56,1.5,0.5,2.5,
+MIL @ HOU,HOU,Jabari Smith Jr.,threes,2.20,1.58,2.5,1.5,2.5,
+MIL @ HOU,HOU,Jabari Smith Jr.,pra,24.25,7.00,24.5,22.5,25.5,
+MIL @ HOU,HOU,Fred VanVleet,points,11.95,6.06,11.5,10.5,13.5,
+MIL @ HOU,HOU,Fred VanVleet,rebounds,2.37,1.59,2.5,1.5,2.5,
+MIL @ HOU,HOU,Fred VanVleet,assists,6.11,2.52,5.5,5.5,6.5,
+MIL @ HOU,HOU,Fred VanVleet,threes,2.46,1.61,2.5,1.5,3.5,
+MIL @ HOU,HOU,Fred VanVleet,pra,20.36,6.68,20.5,18.5,21.5,
+MIL @ HOU,HOU,Tari Eason,points,10.75,5.31,10.5,8.5,11.5,
+MIL @ HOU,HOU,Tari Eason,rebounds,5.80,2.74,5.5,4.5,6.5,
+MIL @ HOU,HOU,Tari Eason,assists,1.74,1.44,1.5,0.5,2.5,
+MIL @ HOU,HOU,Tari Eason,threes,1.24,1.21,1.5,0.5,1.5,
+MIL @ HOU,HOU,Tari Eason,pra,18.34,7.22,18.5,16.5,19.5,
+MIL @ HOU,HOU,Marcus Smart,points,7.05,4.76,6.5,4.5,7.5,
+MIL @ HOU,HOU,Marcus Smart,rebounds,2.91,1.76,2.5,1.5,3.5,
+MIL @ HOU,HOU,Marcus Smart,assists,3.35,1.86,3.5,2.5,3.5,
+MIL @ HOU,HOU,Marcus Smart,threes,1.03,1.39,0.5,,1.5,
+MIL @ HOU,HOU,Marcus Smart,pra,13.31,5.71,13.5,11.5,14.5,
+MIL @ HOU,HOU,Reed Sheppard,points,8.44,6.43,7.5,5.5,8.5,
+MIL @ HOU,HOU,Reed Sheppard,rebounds,1.53,1.40,1.5,0.5,1.5,
+MIL @ HOU,HOU,Reed Sheppard,assists,2.08,2.05,1.5,0.5,2.5,
+MIL @ HOU,HOU,Reed Sheppard,threes,1.96,1.71,1.5,0.5,2.5,
+MIL @ HOU,HOU,Reed Sheppard,pra,12.00,7.87,11.5,10.5,13.5,
+MIL @ HOU,MIL,Tyler Herro,points,21.74,9.52,21.5,19.5,23.5,+10% with teammates out
+MIL @ HOU,MIL,Tyler Herro,rebounds,4.30,2.54,3.5,3.5,4.5,+10% with teammates out
+MIL @ HOU,MIL,Tyler Herro,assists,5.23,2.33,5.5,4.5,5.5,+10% with teammates out
+MIL @ HOU,MIL,Tyler Herro,threes,3.12,1.81,2.5,2.5,3.5,+10% with teammates out
+MIL @ HOU,MIL,Tyler Herro,pra,31.36,12.25,31.5,28.5,33.5,+10% with teammates out
+MIL @ HOU,MIL,Kel'el Ware,points,13.96,6.98,13.5,12.5,15.5,+10% with teammates out
+MIL @ HOU,MIL,Kel'el Ware,rebounds,10.42,4.14,10.5,8.5,11.5,+10% with teammates out
+MIL @ HOU,MIL,Kel'el Ware,assists,1.77,1.46,1.5,0.5,2.5,+10% with teammates out
+MIL @ HOU,MIL,Kel'el Ware,threes,1.35,1.19,1.5,0.5,1.5,+10% with teammates out
+MIL @ HOU,MIL,Kel'el Ware,pra,26.06,10.66,26.5,23.5,28.5,+10% with teammates out
+MIL @ HOU,MIL,Ryan Rollins,points,13.25,7.47,13.5,11.5,14.5,+10% with teammates out
+MIL @ HOU,MIL,Ryan Rollins,rebounds,4.19,2.62,3.5,2.5,4.5,+10% with teammates out
+MIL @ HOU,MIL,Ryan Rollins,assists,4.55,2.20,4.5,3.5,5.5,+10% with teammates out
+MIL @ HOU,MIL,Ryan Rollins,threes,1.95,1.85,1.5,0.5,2.5,+10% with teammates out
+MIL @ HOU,MIL,Ryan Rollins,pra,22.02,9.60,22.5,19.5,24.5,+10% with teammates out
+MIL @ HOU,MIL,Kyle Kuzma,points,13.34,6.71,13.5,11.5,14.5,Day-To-Day
+MIL @ HOU,MIL,Kyle Kuzma,rebounds,4.69,2.79,4.5,3.5,5.5,Day-To-Day
+MIL @ HOU,MIL,Kyle Kuzma,assists,2.29,1.54,2.5,1.5,2.5,Day-To-Day
+MIL @ HOU,MIL,Kyle Kuzma,threes,1.83,1.40,1.5,0.5,2.5,Day-To-Day
+MIL @ HOU,MIL,Kyle Kuzma,pra,20.33,8.75,20.5,18.5,22.5,Day-To-Day
+MIL @ HOU,MIL,Brayden Burries,points,13.41,6.57,13.5,11.5,14.5,+10% with teammates out
+MIL @ HOU,MIL,Brayden Burries,rebounds,6.03,2.84,5.5,4.5,6.5,+10% with teammates out
+MIL @ HOU,MIL,Brayden Burries,assists,3.12,1.80,2.5,2.5,3.5,+10% with teammates out
+MIL @ HOU,MIL,Brayden Burries,threes,1.35,1.19,1.5,0.5,1.5,+10% with teammates out
+MIL @ HOU,MIL,Brayden Burries,pra,22.55,8.53,22.5,20.5,24.5,+10% with teammates out
+MIL @ HOU,MIL,Pete Nance,points,7.09,4.39,6.5,5.5,7.5,+10% with teammates out
+MIL @ HOU,MIL,Pete Nance,rebounds,3.20,2.08,2.5,2.5,3.5,+10% with teammates out
+MIL @ HOU,MIL,Pete Nance,assists,1.91,1.43,1.5,0.5,2.5,+10% with teammates out
+MIL @ HOU,MIL,Pete Nance,threes,1.49,1.32,1.5,0.5,1.5,+10% with teammates out
+MIL @ HOU,MIL,Pete Nance,pra,12.20,6.35,11.5,9.5,12.5,+10% with teammates out
+LAL @ MIN,MIN,Jaden McDaniels,points,16.56,7.43,16.5,14.5,18.5,
+LAL @ MIN,MIN,Jaden McDaniels,rebounds,6.76,3.11,6.5,5.5,7.5,
+LAL @ MIN,MIN,Jaden McDaniels,assists,4.12,2.07,3.5,3.5,4.5,
+LAL @ MIN,MIN,Jaden McDaniels,threes,1.55,1.33,1.5,0.5,2.5,
+LAL @ MIN,MIN,Jaden McDaniels,pra,27.44,10.03,27.5,25.5,29.5,
+LAL @ MIN,MIN,Ayo Dosunmu,points,18.48,7.98,18.5,16.5,20.5,
+LAL @ MIN,MIN,Ayo Dosunmu,rebounds,3.88,2.25,3.5,2.5,4.5,
+LAL @ MIN,MIN,Ayo Dosunmu,assists,3.68,2.58,3.5,2.5,4.5,
+LAL @ MIN,MIN,Ayo Dosunmu,threes,2.29,1.75,2.5,1.5,2.5,
+LAL @ MIN,MIN,Ayo Dosunmu,pra,26.05,10.19,26.5,23.5,28.5,
+LAL @ MIN,MIN,Rudy Gobert,points,9.87,4.33,9.5,8.5,10.5,
+LAL @ MIN,MIN,Rudy Gobert,rebounds,10.35,3.69,10.5,8.5,11.5,
+LAL @ MIN,MIN,Rudy Gobert,assists,2.36,1.80,2.5,1.5,2.5,
+LAL @ MIN,MIN,Rudy Gobert,pra,22.57,6.98,22.5,20.5,24.5,
+LAL @ MIN,MIN,Jonathan Kuminga,points,14.55,6.22,14.5,13.5,16.5,
+LAL @ MIN,MIN,Jonathan Kuminga,rebounds,5.42,2.52,5.5,4.5,6.5,
+LAL @ MIN,MIN,Jonathan Kuminga,assists,2.54,1.62,2.5,1.5,3.5,
+LAL @ MIN,MIN,Jonathan Kuminga,threes,1.60,1.33,1.5,0.5,2.5,
+LAL @ MIN,MIN,Jonathan Kuminga,pra,22.51,8.22,22.5,20.5,24.5,
+LAL @ MIN,MIN,LaMelo Ball,points,16.97,7.95,16.5,15.5,18.5,1 game back from a 7-game absence
+LAL @ MIN,MIN,LaMelo Ball,rebounds,4.28,2.79,3.5,2.5,4.5,1 game back from a 7-game absence
+LAL @ MIN,MIN,LaMelo Ball,assists,5.35,2.84,5.5,4.5,5.5,1 game back from a 7-game absence
+LAL @ MIN,MIN,LaMelo Ball,threes,3.32,2.21,3.5,2.5,3.5,1 game back from a 7-game absence
+LAL @ MIN,MIN,LaMelo Ball,pra,26.61,9.56,26.5,24.5,28.5,1 game back from a 7-game absence
+LAL @ MIN,MIN,Terrence Shannon Jr.,points,15.10,7.17,15.5,13.5,16.5,Day-To-Day
+LAL @ MIN,MIN,Terrence Shannon Jr.,rebounds,2.90,1.98,2.5,1.5,3.5,Day-To-Day
+LAL @ MIN,MIN,Terrence Shannon Jr.,assists,3.21,1.83,3.5,2.5,3.5,Day-To-Day
+LAL @ MIN,MIN,Terrence Shannon Jr.,threes,1.73,1.43,1.5,0.5,2.5,Day-To-Day
+LAL @ MIN,MIN,Terrence Shannon Jr.,pra,21.22,8.34,21.5,19.5,23.5,Day-To-Day
+LAL @ MIN,MIN,Bones Hyland,points,18.58,8.91,18.5,16.5,20.5,
+LAL @ MIN,MIN,Bones Hyland,rebounds,3.56,2.41,3.5,2.5,4.5,
+LAL @ MIN,MIN,Bones Hyland,assists,4.48,2.49,4.5,3.5,5.5,
+LAL @ MIN,MIN,Bones Hyland,threes,4.00,2.47,3.5,2.5,4.5,
+LAL @ MIN,MIN,Bones Hyland,pra,26.62,11.55,26.5,24.5,28.5,
+LAL @ MIN,LAL,Austin Reaves,points,23.85,7.30,23.5,22.5,25.5,
+LAL @ MIN,LAL,Austin Reaves,rebounds,3.80,2.18,3.5,2.5,4.5,
+LAL @ MIN,LAL,Austin Reaves,assists,4.97,2.41,4.5,3.5,5.5,
+LAL @ MIN,LAL,Austin Reaves,threes,2.05,1.47,1.5,1.5,2.5,
+LAL @ MIN,LAL,Austin Reaves,pra,32.71,9.13,32.5,30.5,34.5,
+LAL @ MIN,LAL,Luka Doncic,points,33.50,9.50,33.5,31.5,35.5,Day-To-Day
+LAL @ MIN,LAL,Luka Doncic,rebounds,6.59,3.20,6.5,5.5,7.5,Day-To-Day
+LAL @ MIN,LAL,Luka Doncic,assists,7.72,2.83,7.5,6.5,8.5,Day-To-Day
+LAL @ MIN,LAL,Luka Doncic,threes,4.10,2.11,3.5,3.5,4.5,Day-To-Day
+LAL @ MIN,LAL,Luka Doncic,pra,47.90,12.11,47.5,45.5,50.5,Day-To-Day
+LAL @ MIN,LAL,Walker Kessler,points,11.75,4.40,11.5,10.5,12.5,
+LAL @ MIN,LAL,Walker Kessler,rebounds,11.38,3.49,11.5,10.5,12.5,
+LAL @ MIN,LAL,Walker Kessler,assists,2.24,1.73,1.5,1.5,2.5,
+LAL @ MIN,LAL,Walker Kessler,pra,25.29,6.03,25.5,23.5,26.5,
+LAL @ MIN,LAL,Quentin Grimes,points,13.76,9.34,13.5,11.5,15.5,
+LAL @ MIN,LAL,Quentin Grimes,rebounds,3.12,2.52,2.5,1.5,3.5,
+LAL @ MIN,LAL,Quentin Grimes,assists,3.18,2.13,2.5,2.5,3.5,
+LAL @ MIN,LAL,Quentin Grimes,threes,2.12,2.12,1.5,0.5,2.5,
+LAL @ MIN,LAL,Quentin Grimes,pra,20.08,11.46,20.5,17.5,22.5,
+LAL @ MIN,LAL,Jake LaRavia,points,6.55,4.46,5.5,4.5,6.5,
+LAL @ MIN,LAL,Jake LaRavia,rebounds,4.64,2.63,4.5,3.5,5.5,
+LAL @ MIN,LAL,Jake LaRavia,assists,1.89,1.40,1.5,0.5,2.5,
+LAL @ MIN,LAL,Jake LaRavia,threes,0.92,0.98,0.5,0.5,1.5,
+LAL @ MIN,LAL,Jake LaRavia,pra,13.05,5.58,13.5,11.5,14.5,
+LAL @ MIN,LAL,Matisse Thybulle,points,6.68,4.51,5.5,4.5,7.5,
+LAL @ MIN,LAL,Matisse Thybulle,rebounds,2.53,1.85,2.5,1.5,3.5,
+LAL @ MIN,LAL,Matisse Thybulle,assists,0.93,1.10,0.5,,1.5,
+LAL @ MIN,LAL,Matisse Thybulle,threes,1.27,1.15,1.5,0.5,1.5,
+LAL @ MIN,LAL,Matisse Thybulle,pra,10.14,5.30,9.5,8.5,10.5,
+LAL @ MIN,LAL,Ziaire Williams,points,7.93,5.32,6.5,5.5,8.5,
+LAL @ MIN,LAL,Ziaire Williams,rebounds,2.46,1.62,2.5,1.5,3.5,
+LAL @ MIN,LAL,Ziaire Williams,assists,1.31,1.37,1.5,0.5,1.5,
+LAL @ MIN,LAL,Ziaire Williams,threes,1.50,1.53,1.5,0.5,1.5,
+LAL @ MIN,LAL,Ziaire Williams,pra,11.71,5.77,10.5,9.5,12.5,
+LAL @ MIN,LAL,Sandro Mamukelashvili,points,7.34,5.36,6.5,4.5,7.5,
+LAL @ MIN,LAL,Sandro Mamukelashvili,rebounds,3.49,2.11,3.5,2.5,4.5,
+LAL @ MIN,LAL,Sandro Mamukelashvili,assists,1.15,1.09,0.5,0.5,1.5,
+LAL @ MIN,LAL,Sandro Mamukelashvili,threes,1.08,1.46,0.5,,1.5,
+LAL @ MIN,LAL,Sandro Mamukelashvili,pra,11.97,6.56,11.5,10.5,13.5,
+POR @ IND,IND,Aaron Nesmith,points,14.02,8.29,14.5,12.5,15.5,+5% with teammates out
+POR @ IND,IND,Aaron Nesmith,rebounds,4.41,2.46,4.5,3.5,4.5,+5% with teammates out
+POR @ IND,IND,Aaron Nesmith,assists,2.80,1.76,2.5,1.5,3.5,+5% with teammates out
+POR @ IND,IND,Aaron Nesmith,threes,1.96,1.80,1.5,0.5,2.5,+5% with teammates out
+POR @ IND,IND,Aaron Nesmith,pra,21.23,9.30,21.5,19.5,23.5,+5% with teammates out
+POR @ IND,IND,Andrew Nembhard,points,12.36,5.71,12.5,10.5,13.5,+5% with teammates out
+POR @ IND,IND,Andrew Nembhard,rebounds,2.53,1.65,2.5,1.5,3.5,+5% with teammates out
+POR @ IND,IND,Andrew Nembhard,assists,7.56,3.20,7.5,6.5,8.5,+5% with teammates out
+POR @ IND,IND,Andrew Nembhard,threes,1.81,1.38,1.5,0.5,2.5,+5% with teammates out
+POR @ IND,IND,Andrew Nembhard,pra,22.44,7.11,22.5,20.5,24.5,+5% with teammates out
+POR @ IND,IND,Kelly Oubre Jr.,points,14.73,5.23,14.5,13.5,16.5,+5% with teammates out
+POR @ IND,IND,Kelly Oubre Jr.,rebounds,4.53,2.20,4.5,3.5,5.5,+5% with teammates out
+POR @ IND,IND,Kelly Oubre Jr.,assists,1.15,1.10,0.5,0.5,1.5,+5% with teammates out
+POR @ IND,IND,Kelly Oubre Jr.,threes,1.88,1.41,1.5,0.5,2.5,+5% with teammates out
+POR @ IND,IND,Kelly Oubre Jr.,pra,20.42,6.20,20.5,18.5,21.5,+5% with teammates out
+POR @ IND,IND,Pascal Siakam,points,21.74,6.91,21.5,20.5,23.5,+5% with teammates out
+POR @ IND,IND,Pascal Siakam,rebounds,5.14,2.80,4.5,3.5,5.5,+5% with teammates out
+POR @ IND,IND,Pascal Siakam,assists,3.31,1.85,3.5,2.5,3.5,+5% with teammates out
+POR @ IND,IND,Pascal Siakam,threes,2.00,1.45,1.5,1.5,2.5,+5% with teammates out
+POR @ IND,IND,Pascal Siakam,pra,30.21,8.24,30.5,28.5,32.5,+5% with teammates out
+POR @ IND,IND,Ivica Zubac,points,13.99,7.18,13.5,12.5,15.5,+5% with teammates out
+POR @ IND,IND,Ivica Zubac,rebounds,11.92,4.89,11.5,10.5,12.5,+5% with teammates out
+POR @ IND,IND,Ivica Zubac,assists,2.29,1.54,2.5,1.5,2.5,+5% with teammates out
+POR @ IND,IND,Ivica Zubac,pra,28.19,10.71,28.5,25.5,30.5,+5% with teammates out
+POR @ IND,IND,Tyrese Haliburton,points,20.43,7.40,20.5,18.5,22.5,Day-To-Day
+POR @ IND,IND,Tyrese Haliburton,rebounds,3.44,1.95,3.5,2.5,4.5,Day-To-Day
+POR @ IND,IND,Tyrese Haliburton,assists,7.71,2.84,7.5,6.5,8.5,Day-To-Day
+POR @ IND,IND,Tyrese Haliburton,threes,2.89,1.95,2.5,1.5,3.5,Day-To-Day
+POR @ IND,IND,Tyrese Haliburton,pra,31.58,9.20,31.5,29.5,33.5,Day-To-Day
+POR @ IND,IND,Obi Toppin,points,10.88,4.67,10.5,9.5,11.5,+5% with teammates out
+POR @ IND,IND,Obi Toppin,rebounds,4.04,2.08,3.5,3.5,4.5,+5% with teammates out
+POR @ IND,IND,Obi Toppin,assists,1.58,1.34,1.5,0.5,2.5,+5% with teammates out
+POR @ IND,IND,Obi Toppin,threes,1.35,1.26,1.5,0.5,1.5,+5% with teammates out
+POR @ IND,IND,Obi Toppin,pra,16.50,6.02,16.5,15.5,17.5,+5% with teammates out
+POR @ IND,POR,Deni Avdija,points,26.31,7.19,26.5,24.5,27.5,+8% with teammates out
+POR @ IND,POR,Deni Avdija,rebounds,7.93,3.32,7.5,6.5,8.5,+8% with teammates out
+POR @ IND,POR,Deni Avdija,assists,6.86,3.17,6.5,5.5,7.5,+8% with teammates out
+POR @ IND,POR,Deni Avdija,threes,2.41,1.69,2.5,1.5,2.5,+8% with teammates out
+POR @ IND,POR,Deni Avdija,pra,41.09,10.09,41.5,38.5,43.5,+8% with teammates out
+POR @ IND,POR,Toumani Camara,points,14.75,6.94,14.5,13.5,16.5,+8% with teammates out
+POR @ IND,POR,Toumani Camara,rebounds,5.16,2.35,4.5,4.5,5.5,+8% with teammates out
+POR @ IND,POR,Toumani Camara,assists,1.92,1.41,1.5,1.5,2.5,+8% with teammates out
+POR @ IND,POR,Toumani Camara,threes,3.01,1.89,2.5,1.5,3.5,+8% with teammates out
+POR @ IND,POR,Toumani Camara,pra,21.84,7.76,21.5,20.5,23.5,+8% with teammates out
+POR @ IND,POR,Ja Morant,points,20.40,6.77,20.5,18.5,21.5,+8% with teammates out
+POR @ IND,POR,Ja Morant,rebounds,3.39,2.15,3.5,2.5,3.5,+8% with teammates out
+POR @ IND,POR,Ja Morant,assists,5.81,3.52,5.5,4.5,6.5,+8% with teammates out
+POR @ IND,POR,Ja Morant,threes,1.71,1.34,1.5,0.5,2.5,+8% with teammates out
+POR @ IND,POR,Ja Morant,pra,29.58,8.85,29.5,27.5,31.5,+8% with teammates out
+POR @ IND,POR,Donovan Clingan,points,12.60,5.16,12.5,10.5,13.5,+8% with teammates out
+POR @ IND,POR,Donovan Clingan,rebounds,12.26,3.62,12.5,10.5,13.5,+8% with teammates out
+POR @ IND,POR,Donovan Clingan,assists,2.64,1.66,2.5,1.5,3.5,+8% with teammates out
+POR @ IND,POR,Donovan Clingan,threes,0.83,1.05,0.5,,1.5,+8% with teammates out
+POR @ IND,POR,Donovan Clingan,pra,27.52,7.95,27.5,25.5,29.5,+8% with teammates out
+POR @ IND,POR,Scoot Henderson,points,15.05,6.97,15.5,13.5,16.5,+8% with teammates out
+POR @ IND,POR,Scoot Henderson,rebounds,3.42,1.91,3.5,2.5,4.5,+8% with teammates out
+POR @ IND,POR,Scoot Henderson,assists,2.64,1.70,2.5,1.5,3.5,+8% with teammates out
+POR @ IND,POR,Scoot Henderson,threes,2.14,1.73,1.5,1.5,2.5,+8% with teammates out
+POR @ IND,POR,Scoot Henderson,pra,21.10,8.82,21.5,19.5,22.5,+8% with teammates out
+POR @ IND,POR,Sidy Cissoko,points,8.42,5.92,7.5,5.5,8.5,+8% with teammates out
+POR @ IND,POR,Sidy Cissoko,rebounds,4.28,2.14,4.5,3.5,4.5,+8% with teammates out
+POR @ IND,POR,Sidy Cissoko,assists,2.08,1.62,1.5,1.5,2.5,+8% with teammates out
+POR @ IND,POR,Sidy Cissoko,threes,1.40,1.49,1.5,0.5,1.5,+8% with teammates out
+POR @ IND,POR,Sidy Cissoko,pra,14.78,6.18,14.5,13.5,16.5,+8% with teammates out
+DAL @ PHI,PHI,Tyrese Maxey,points,22.95,6.86,22.5,21.5,24.5,+4% with teammates out
+DAL @ PHI,PHI,Tyrese Maxey,rebounds,3.32,2.37,2.5,2.5,3.5,+4% with teammates out
+DAL @ PHI,PHI,Tyrese Maxey,assists,5.05,2.29,4.5,4.5,5.5,+4% with teammates out
+DAL @ PHI,PHI,Tyrese Maxey,threes,1.64,1.48,1.5,0.5,2.5,+4% with teammates out
+DAL @ PHI,PHI,Tyrese Maxey,pra,31.30,8.51,31.5,29.5,33.5,+4% with teammates out
+DAL @ PHI,PHI,VJ Edgecombe,points,13.47,6.04,13.5,12.5,14.5,+4% with teammates out
+DAL @ PHI,PHI,VJ Edgecombe,rebounds,5.36,2.39,5.5,4.5,6.5,+4% with teammates out
+DAL @ PHI,PHI,VJ Edgecombe,assists,5.03,2.29,4.5,3.5,5.5,+4% with teammates out
+DAL @ PHI,PHI,VJ Edgecombe,threes,1.56,1.42,1.5,0.5,1.5,+4% with teammates out
+DAL @ PHI,PHI,VJ Edgecombe,pra,23.86,7.46,23.5,22.5,25.5,+4% with teammates out
+DAL @ PHI,PHI,LeBron James,points,18.59,5.91,18.5,17.5,20.5,+4% with teammates out
+DAL @ PHI,PHI,LeBron James,rebounds,6.19,2.76,5.5,5.5,6.5,+4% with teammates out
+DAL @ PHI,PHI,LeBron James,assists,6.52,2.74,6.5,5.5,7.5,+4% with teammates out
+DAL @ PHI,PHI,LeBron James,threes,1.90,1.57,1.5,0.5,2.5,+4% with teammates out
+DAL @ PHI,PHI,LeBron James,pra,31.29,8.20,31.5,29.5,33.5,+4% with teammates out
+DAL @ PHI,PHI,Joel Embiid,points,21.07,8.10,21.5,19.5,22.5,+4% with teammates out
+DAL @ PHI,PHI,Joel Embiid,rebounds,9.20,3.36,8.5,7.5,9.5,+4% with teammates out
+DAL @ PHI,PHI,Joel Embiid,assists,4.75,2.93,4.5,3.5,5.5,+4% with teammates out
+DAL @ PHI,PHI,Joel Embiid,threes,0.56,0.89,0.5,,0.5,+4% with teammates out
+DAL @ PHI,PHI,Joel Embiid,pra,35.03,10.17,35.5,32.5,37.5,+4% with teammates out
+DAL @ PHI,PHI,Kentavious Caldwell-Pope,points,7.06,4.01,6.5,5.5,7.5,+4% with teammates out
+DAL @ PHI,PHI,Kentavious Caldwell-Pope,rebounds,2.51,1.93,2.5,1.5,2.5,+4% with teammates out
+DAL @ PHI,PHI,Kentavious Caldwell-Pope,assists,1.57,1.42,1.5,0.5,2.5,+4% with teammates out
+DAL @ PHI,PHI,Kentavious Caldwell-Pope,threes,1.46,1.24,1.5,0.5,1.5,+4% with teammates out
+DAL @ PHI,PHI,Kentavious Caldwell-Pope,pra,11.13,5.24,10.5,9.5,11.5,+4% with teammates out
+DAL @ PHI,PHI,Anfernee Simons,points,9.49,6.63,8.5,6.5,9.5,+4% with teammates out
+DAL @ PHI,PHI,Anfernee Simons,rebounds,1.47,1.25,1.5,0.5,1.5,+4% with teammates out
+DAL @ PHI,PHI,Anfernee Simons,assists,1.18,1.11,1.5,0.5,1.5,+4% with teammates out
+DAL @ PHI,PHI,Anfernee Simons,threes,2.10,1.79,1.5,0.5,2.5,+4% with teammates out
+DAL @ PHI,PHI,Anfernee Simons,pra,12.14,7.14,10.5,9.5,12.5,+4% with teammates out
+DAL @ PHI,DAL,Cooper Flagg,points,26.92,9.03,26.5,24.5,28.5,
+DAL @ PHI,DAL,Cooper Flagg,rebounds,6.86,2.71,6.5,5.5,7.5,
+DAL @ PHI,DAL,Cooper Flagg,assists,7.69,3.00,7.5,6.5,8.5,
+DAL @ PHI,DAL,Cooper Flagg,threes,1.55,1.27,1.5,0.5,2.5,
+DAL @ PHI,DAL,Cooper Flagg,pra,41.48,11.54,41.5,39.5,43.5,
+DAL @ PHI,DAL,Kyrie Irving,points,19.05,7.61,19.5,17.5,20.5,Day-To-Day
+DAL @ PHI,DAL,Kyrie Irving,rebounds,3.79,2.03,3.5,2.5,4.5,Day-To-Day
+DAL @ PHI,DAL,Kyrie Irving,assists,5.26,2.34,5.5,4.5,5.5,Day-To-Day
+DAL @ PHI,DAL,Kyrie Irving,threes,2.33,2.12,1.5,1.5,2.5,Day-To-Day
+DAL @ PHI,DAL,Kyrie Irving,pra,28.11,8.70,28.5,26.5,29.5,Day-To-Day
+DAL @ PHI,DAL,P.J. Washington,points,13.36,5.41,13.5,12.5,14.5,Day-To-Day
+DAL @ PHI,DAL,P.J. Washington,rebounds,6.28,2.59,6.5,5.5,6.5,Day-To-Day
+DAL @ PHI,DAL,P.J. Washington,assists,1.11,1.10,0.5,0.5,1.5,Day-To-Day
+DAL @ PHI,DAL,P.J. Washington,threes,2.17,1.53,1.5,1.5,2.5,Day-To-Day
+DAL @ PHI,DAL,P.J. Washington,pra,20.76,6.81,20.5,19.5,22.5,Day-To-Day
+DAL @ PHI,DAL,Daniel Gafford,points,12.72,8.53,12.5,10.5,14.5,
+DAL @ PHI,DAL,Daniel Gafford,rebounds,7.33,3.54,6.5,5.5,7.5,
+DAL @ PHI,DAL,Daniel Gafford,assists,2.20,1.55,2.5,1.5,2.5,
+DAL @ PHI,DAL,Daniel Gafford,threes,0.53,0.94,0.5,,0.5,
+DAL @ PHI,DAL,Daniel Gafford,pra,22.24,11.42,22.5,19.5,24.5,
+DAL @ PHI,DAL,Caleb Martin,points,6.54,5.56,5.5,3.5,6.5,2 games back from a 3-game absence
+DAL @ PHI,DAL,Caleb Martin,rebounds,3.48,2.38,3.5,2.5,3.5,2 games back from a 3-game absence
+DAL @ PHI,DAL,Caleb Martin,assists,2.91,2.10,2.5,1.5,3.5,2 games back from a 3-game absence
+DAL @ PHI,DAL,Caleb Martin,threes,1.17,1.44,0.5,0.5,1.5,2 games back from a 3-game absence
+DAL @ PHI,DAL,Caleb Martin,pra,12.93,7.65,12.5,11.5,14.5,2 games back from a 3-game absence
+DAL @ PHI,DAL,Zaccharie Risacher,points,8.78,5.79,7.5,6.5,9.5,
+DAL @ PHI,DAL,Zaccharie Risacher,rebounds,4.09,2.31,3.5,2.5,4.5,
+DAL @ PHI,DAL,Zaccharie Risacher,assists,0.98,1.01,0.5,0.5,1.5,
+DAL @ PHI,DAL,Zaccharie Risacher,threes,0.94,1.00,0.5,0.5,1.5,
+DAL @ PHI,DAL,Zaccharie Risacher,pra,13.84,7.24,13.5,12.5,15.5,
+DAL @ PHI,DAL,Santi Aldama,points,6.72,5.71,5.5,4.5,6.5,
+DAL @ PHI,DAL,Santi Aldama,rebounds,3.35,3.09,2.5,1.5,3.5,
+DAL @ PHI,DAL,Santi Aldama,assists,1.24,1.39,0.5,0.5,1.5,
+DAL @ PHI,DAL,Santi Aldama,threes,0.84,1.00,0.5,,1.5,
+DAL @ PHI,DAL,Santi Aldama,pra,11.30,8.02,9.5,7.5,11.5,
+DAL @ PHI,DAL,Morez Johnson Jr.,points,6.20,3.52,5.5,4.5,6.5,
+DAL @ PHI,DAL,Morez Johnson Jr.,rebounds,4.75,3.42,4.5,3.5,5.5,
+DAL @ PHI,DAL,Morez Johnson Jr.,assists,1.55,1.27,1.5,0.5,2.5,
+DAL @ PHI,DAL,Morez Johnson Jr.,pra,12.49,5.64,12.5,11.5,13.5,
+ATL @ DEN,DEN,Nikola Jokic,points,23.31,6.80,23.5,21.5,24.5,
+ATL @ DEN,DEN,Nikola Jokic,rebounds,9.74,4.35,9.5,8.5,10.5,
+ATL @ DEN,DEN,Nikola Jokic,assists,8.45,3.02,8.5,7.5,9.5,
+ATL @ DEN,DEN,Nikola Jokic,threes,1.26,1.15,1.5,0.5,1.5,
+ATL @ DEN,DEN,Nikola Jokic,pra,41.49,10.66,41.5,39.5,43.5,
+ATL @ DEN,DEN,Jamal Murray,points,24.53,10.40,24.5,22.5,26.5,
+ATL @ DEN,DEN,Jamal Murray,rebounds,3.79,2.06,3.5,2.5,4.5,
+ATL @ DEN,DEN,Jamal Murray,assists,4.78,2.45,4.5,3.5,5.5,
+ATL @ DEN,DEN,Jamal Murray,threes,2.84,2.29,2.5,1.5,3.5,
+ATL @ DEN,DEN,Jamal Murray,pra,33.04,10.96,33.5,30.5,35.5,
+ATL @ DEN,DEN,Christian Braun,points,12.68,5.80,12.5,11.5,14.5,
+ATL @ DEN,DEN,Christian Braun,rebounds,4.39,2.21,4.5,3.5,5.5,
+ATL @ DEN,DEN,Christian Braun,assists,2.52,1.62,2.5,1.5,3.5,
+ATL @ DEN,DEN,Christian Braun,threes,1.54,1.37,1.5,0.5,1.5,
+ATL @ DEN,DEN,Christian Braun,pra,19.59,6.70,19.5,18.5,21.5,
+ATL @ DEN,DEN,Aaron Gordon,points,8.98,5.66,7.5,6.5,9.5,
+ATL @ DEN,DEN,Aaron Gordon,rebounds,4.62,2.38,4.5,3.5,5.5,
+ATL @ DEN,DEN,Aaron Gordon,assists,2.46,1.62,2.5,1.5,3.5,
+ATL @ DEN,DEN,Aaron Gordon,threes,0.75,0.89,0.5,,1.5,
+ATL @ DEN,DEN,Aaron Gordon,pra,16.07,6.82,16.5,14.5,17.5,
+ATL @ DEN,DEN,Cameron Johnson,points,11.47,4.84,10.5,9.5,12.5,
+ATL @ DEN,DEN,Cameron Johnson,rebounds,3.02,1.80,2.5,2.5,3.5,
+ATL @ DEN,DEN,Cameron Johnson,assists,2.53,2.03,2.5,1.5,2.5,
+ATL @ DEN,DEN,Cameron Johnson,threes,1.89,1.41,1.5,0.5,2.5,
+ATL @ DEN,DEN,Cameron Johnson,pra,17.01,6.37,17.5,15.5,18.5,
+ATL @ DEN,DEN,DeMar DeRozan,points,10.95,6.15,9.5,8.5,11.5,
+ATL @ DEN,DEN,DeMar DeRozan,rebounds,2.11,1.63,1.5,1.5,2.5,
+ATL @ DEN,DEN,DeMar DeRozan,assists,2.16,1.80,1.5,1.5,2.5,
+ATL @ DEN,DEN,DeMar DeRozan,pra,15.19,7.56,15.5,13.5,16.5,
+ATL @ DEN,DEN,Trevon Brazile,points,5.99,4.40,5.5,3.5,6.5,
+ATL @ DEN,DEN,Trevon Brazile,rebounds,4.07,2.95,3.5,2.5,4.5,
+ATL @ DEN,DEN,Trevon Brazile,threes,0.75,0.88,0.5,,1.5,
+ATL @ DEN,DEN,Trevon Brazile,pra,10.38,5.45,9.5,8.5,10.5,
+ATL @ DEN,ATL,Dyson Daniels,points,10.12,5.62,9.5,7.5,10.5,+10% with teammates out
+ATL @ DEN,ATL,Dyson Daniels,rebounds,9.49,3.70,9.5,8.5,10.5,+10% with teammates out
+ATL @ DEN,ATL,Dyson Daniels,assists,6.36,2.85,6.5,5.5,7.5,+10% with teammates out
+ATL @ DEN,ATL,Dyson Daniels,threes,0.47,0.97,0.5,,0.5,+10% with teammates out
+ATL @ DEN,ATL,Dyson Daniels,pra,25.96,8.39,25.5,24.5,27.5,+10% with teammates out
+ATL @ DEN,ATL,Nickeil Alexander-Walker,points,21.27,6.27,21.5,19.5,22.5,+10% with teammates out
+ATL @ DEN,ATL,Nickeil Alexander-Walker,rebounds,3.44,1.92,3.5,2.5,4.5,+10% with teammates out
+ATL @ DEN,ATL,Nickeil Alexander-Walker,assists,3.11,1.80,2.5,2.5,3.5,+10% with teammates out
+ATL @ DEN,ATL,Nickeil Alexander-Walker,threes,3.07,1.94,2.5,2.5,3.5,+10% with teammates out
+ATL @ DEN,ATL,Nickeil Alexander-Walker,pra,27.82,7.08,27.5,26.5,29.5,+10% with teammates out
+ATL @ DEN,ATL,Kingston Flemings,points,10.08,6.68,8.5,7.5,10.5,+10% with teammates out
+ATL @ DEN,ATL,Kingston Flemings,rebounds,3.57,2.08,3.5,2.5,4.5,+10% with teammates out
+ATL @ DEN,ATL,Kingston Flemings,assists,6.76,4.28,6.5,4.5,7.5,+10% with teammates out
+ATL @ DEN,ATL,Kingston Flemings,threes,0.51,0.80,0.5,,0.5,+10% with teammates out
+ATL @ DEN,ATL,Kingston Flemings,pra,20.39,10.15,20.5,18.5,22.5,+10% with teammates out
+ATL @ DEN,ATL,Aaron Wiggins,points,16.06,5.01,16.5,14.5,17.5,+10% with teammates out
+ATL @ DEN,ATL,Aaron Wiggins,rebounds,3.79,2.46,3.5,2.5,4.5,+10% with teammates out
+ATL @ DEN,ATL,Aaron Wiggins,assists,2.50,1.61,2.5,1.5,3.5,+10% with teammates out
+ATL @ DEN,ATL,Aaron Wiggins,threes,3.13,1.81,2.5,2.5,3.5,+10% with teammates out
+ATL @ DEN,ATL,Aaron Wiggins,pra,22.35,6.33,22.5,20.5,23.5,+10% with teammates out
+ATL @ DEN,ATL,Onyeka Okongwu,points,15.35,6.42,15.5,13.5,16.5,+10% with teammates out
+ATL @ DEN,ATL,Onyeka Okongwu,rebounds,8.03,3.55,7.5,6.5,8.5,+10% with teammates out
+ATL @ DEN,ATL,Onyeka Okongwu,assists,2.81,2.05,2.5,1.5,3.5,+10% with teammates out
+ATL @ DEN,ATL,Onyeka Okongwu,threes,2.09,1.63,1.5,1.5,2.5,+10% with teammates out
+ATL @ DEN,ATL,Onyeka Okongwu,pra,26.20,8.69,26.5,24.5,28.5,+10% with teammates out
+ATL @ DEN,ATL,Luguentz Dort,points,9.94,6.07,8.5,7.5,10.5,+10% with teammates out
+ATL @ DEN,ATL,Luguentz Dort,rebounds,3.05,2.13,2.5,1.5,3.5,+10% with teammates out
+ATL @ DEN,ATL,Luguentz Dort,assists,1.15,1.10,0.5,0.5,1.5,+10% with teammates out
+ATL @ DEN,ATL,Luguentz Dort,threes,1.68,1.33,1.5,0.5,2.5,+10% with teammates out
+ATL @ DEN,ATL,Luguentz Dort,pra,14.15,7.74,14.5,12.5,15.5,+10% with teammates out
+OKC @ CHA,CHA,Naz Reid,points,16.67,7.37,16.5,15.5,18.5,
+OKC @ CHA,CHA,Naz Reid,rebounds,8.65,3.52,8.5,7.5,9.5,
+OKC @ CHA,CHA,Naz Reid,assists,2.29,1.54,2.5,1.5,2.5,
+OKC @ CHA,CHA,Naz Reid,threes,2.16,1.51,1.5,1.5,2.5,
+OKC @ CHA,CHA,Naz Reid,pra,27.62,8.95,27.5,25.5,29.5,
+OKC @ CHA,CHA,Brandon Miller,points,19.41,9.17,19.5,17.5,21.5,
+OKC @ CHA,CHA,Brandon Miller,rebounds,4.43,2.68,4.5,3.5,4.5,
+OKC @ CHA,CHA,Brandon Miller,assists,2.97,1.76,2.5,2.5,3.5,
+OKC @ CHA,CHA,Brandon Miller,threes,2.81,1.72,2.5,1.5,3.5,
+OKC @ CHA,CHA,Brandon Miller,pra,26.82,10.69,26.5,24.5,29.5,
+OKC @ CHA,CHA,Coby White,points,21.27,8.81,21.5,19.5,23.5,
+OKC @ CHA,CHA,Coby White,rebounds,3.12,1.83,2.5,2.5,3.5,
+OKC @ CHA,CHA,Coby White,assists,5.20,2.89,4.5,3.5,5.5,
+OKC @ CHA,CHA,Coby White,threes,2.91,2.17,2.5,1.5,3.5,
+OKC @ CHA,CHA,Coby White,pra,29.59,9.52,29.5,27.5,31.5,
+OKC @ CHA,CHA,Moussa Diabate,points,10.71,4.73,10.5,8.5,11.5,
+OKC @ CHA,CHA,Moussa Diabate,rebounds,10.84,3.50,10.5,9.5,11.5,
+OKC @ CHA,CHA,Moussa Diabate,assists,2.38,1.57,2.5,1.5,2.5,
+OKC @ CHA,CHA,Moussa Diabate,pra,23.93,6.91,23.5,22.5,25.5,
+OKC @ CHA,CHA,Grayson Allen,points,14.41,6.35,14.5,12.5,15.5,
+OKC @ CHA,CHA,Grayson Allen,rebounds,3.35,2.22,3.5,2.5,3.5,
+OKC @ CHA,CHA,Grayson Allen,assists,3.06,1.78,2.5,2.5,3.5,
+OKC @ CHA,CHA,Grayson Allen,threes,2.95,1.76,2.5,1.5,3.5,
+OKC @ CHA,CHA,Grayson Allen,pra,20.83,7.41,20.5,19.5,22.5,
+OKC @ CHA,CHA,Grant Williams,points,7.08,4.57,6.5,5.5,7.5,
+OKC @ CHA,CHA,Grant Williams,rebounds,2.79,1.95,2.5,1.5,3.5,
+OKC @ CHA,CHA,Grant Williams,assists,0.94,1.26,0.5,,1.5,
+OKC @ CHA,CHA,Grant Williams,threes,1.53,1.27,1.5,0.5,2.5,
+OKC @ CHA,CHA,Grant Williams,pra,10.82,4.95,10.5,8.5,11.5,
+OKC @ CHA,CHA,Royce O'Neale,points,4.23,4.84,2.5,1.5,3.5,returning from injury (missed last 6 team games)
+OKC @ CHA,CHA,Royce O'Neale,rebounds,2.64,2.00,2.5,1.5,3.5,returning from injury (missed last 6 team games)
+OKC @ CHA,CHA,Royce O'Neale,assists,0.77,1.05,0.5,,1.5,returning from injury (missed last 6 team games)
+OKC @ CHA,CHA,Royce O'Neale,threes,1.16,1.47,0.5,0.5,1.5,returning from injury (missed last 6 team games)
+OKC @ CHA,CHA,Royce O'Neale,pra,7.64,5.88,6.5,5.5,7.5,returning from injury (missed last 6 team games)
+OKC @ CHA,CHA,Dennis Schroder,points,6.90,5.69,5.5,4.5,6.5,
+OKC @ CHA,CHA,Dennis Schroder,rebounds,2.18,1.59,1.5,1.5,2.5,
+OKC @ CHA,CHA,Dennis Schroder,assists,3.38,2.10,3.5,2.5,3.5,
+OKC @ CHA,CHA,Dennis Schroder,threes,0.62,0.88,0.5,,0.5,
+OKC @ CHA,CHA,Dennis Schroder,pra,12.46,7.38,12.5,10.5,14.5,
+OKC @ CHA,OKC,Shai Gilgeous-Alexander,points,30.67,7.32,30.5,29.5,32.5,
+OKC @ CHA,OKC,Shai Gilgeous-Alexander,rebounds,4.26,2.47,3.5,3.5,4.5,
+OKC @ CHA,OKC,Shai Gilgeous-Alexander,assists,5.64,3.03,5.5,4.5,6.5,
+OKC @ CHA,OKC,Shai Gilgeous-Alexander,threes,2.09,1.49,1.5,1.5,2.5,
+OKC @ CHA,OKC,Shai Gilgeous-Alexander,pra,40.70,8.61,40.5,38.5,42.5,
+OKC @ CHA,OKC,Ajay Mitchell,points,17.53,7.12,17.5,15.5,19.5,
+OKC @ CHA,OKC,Ajay Mitchell,rebounds,3.72,2.00,3.5,2.5,4.5,
+OKC @ CHA,OKC,Ajay Mitchell,assists,4.21,2.09,4.5,3.5,4.5,
+OKC @ CHA,OKC,Ajay Mitchell,threes,1.15,1.10,0.5,0.5,1.5,
+OKC @ CHA,OKC,Ajay Mitchell,pra,25.52,7.90,25.5,23.5,27.5,
+OKC @ CHA,OKC,Isaiah Hartenstein,points,7.70,5.52,6.5,5.5,7.5,Day-To-Day
+OKC @ CHA,OKC,Isaiah Hartenstein,rebounds,11.88,3.49,11.5,10.5,12.5,Day-To-Day
+OKC @ CHA,OKC,Isaiah Hartenstein,assists,3.53,2.12,3.5,2.5,4.5,Day-To-Day
+OKC @ CHA,OKC,Isaiah Hartenstein,pra,22.98,7.78,22.5,21.5,24.5,Day-To-Day
+OKC @ CHA,OKC,Jared McCain,points,15.18,5.77,15.5,13.5,16.5,
+OKC @ CHA,OKC,Jared McCain,rebounds,2.84,1.96,2.5,1.5,3.5,
+OKC @ CHA,OKC,Jared McCain,assists,1.60,1.29,1.5,0.5,2.5,
+OKC @ CHA,OKC,Jared McCain,threes,2.35,1.68,2.5,1.5,2.5,
+OKC @ CHA,OKC,Jared McCain,pra,19.67,6.65,19.5,18.5,21.5,
+OKC @ CHA,OKC,Alex Caruso,points,10.06,5.03,9.5,8.5,10.5,
+OKC @ CHA,OKC,Alex Caruso,rebounds,3.86,2.25,3.5,2.5,4.5,
+OKC @ CHA,OKC,Alex Caruso,assists,3.05,1.78,2.5,2.5,3.5,
+OKC @ CHA,OKC,Alex Caruso,threes,1.67,1.32,1.5,0.5,2.5,
+OKC @ CHA,OKC,Alex Caruso,pra,16.98,6.53,16.5,15.5,18.5,
+OKC @ CHA,OKC,Aday Mara,points,12.32,4.92,12.5,11.5,13.5,
+OKC @ CHA,OKC,Aday Mara,rebounds,9.51,4.15,9.5,7.5,10.5,
+OKC @ CHA,OKC,Aday Mara,assists,2.32,1.92,1.5,1.5,2.5,
+OKC @ CHA,OKC,Aday Mara,pra,24.10,9.09,24.5,22.5,26.5,
+NY @ WSH,WSH,Anthony Davis,points,22.65,8.62,22.5,20.5,24.5,
+NY @ WSH,WSH,Anthony Davis,rebounds,11.11,3.45,10.5,9.5,11.5,
+NY @ WSH,WSH,Anthony Davis,assists,2.63,1.99,2.5,1.5,3.5,
+NY @ WSH,WSH,Anthony Davis,threes,0.45,0.80,0.5,,0.5,
+NY @ WSH,WSH,Anthony Davis,pra,36.37,10.72,36.5,34.5,38.5,
+NY @ WSH,WSH,AJ Dybantsa,points,16.33,4.93,16.5,15.5,17.5,
+NY @ WSH,WSH,AJ Dybantsa,rebounds,7.74,3.01,7.5,6.5,8.5,
+NY @ WSH,WSH,AJ Dybantsa,assists,2.95,1.75,2.5,1.5,3.5,
+NY @ WSH,WSH,AJ Dybantsa,threes,1.13,1.09,0.5,0.5,1.5,
+NY @ WSH,WSH,AJ Dybantsa,pra,27.01,7.24,27.5,25.5,28.5,
+NY @ WSH,WSH,Kyshawn George,points,15.76,6.71,15.5,14.5,17.5,
+NY @ WSH,WSH,Kyshawn George,rebounds,5.16,2.59,4.5,3.5,5.5,
+NY @ WSH,WSH,Kyshawn George,assists,4.20,2.09,4.5,3.5,4.5,
+NY @ WSH,WSH,Kyshawn George,threes,2.37,1.76,2.5,1.5,2.5,
+NY @ WSH,WSH,Kyshawn George,pra,25.14,7.82,25.5,23.5,26.5,
+NY @ WSH,WSH,Trae Young,points,16.05,6.85,16.5,14.5,17.5,
+NY @ WSH,WSH,Trae Young,rebounds,2.35,1.58,2.5,1.5,2.5,
+NY @ WSH,WSH,Trae Young,assists,8.04,3.05,7.5,6.5,8.5,
+NY @ WSH,WSH,Trae Young,threes,2.37,1.58,2.5,1.5,2.5,
+NY @ WSH,WSH,Trae Young,pra,26.49,8.84,26.5,24.5,28.5,
+NY @ WSH,WSH,Alex Sarr,points,9.73,6.45,8.5,7.5,9.5,Day-To-Day
+NY @ WSH,WSH,Alex Sarr,rebounds,5.44,2.75,5.5,4.5,6.5,Day-To-Day
+NY @ WSH,WSH,Alex Sarr,assists,1.63,1.33,1.5,0.5,2.5,Day-To-Day
+NY @ WSH,WSH,Alex Sarr,threes,1.16,1.10,0.5,0.5,1.5,Day-To-Day
+NY @ WSH,WSH,Alex Sarr,pra,16.79,7.99,16.5,15.5,18.5,Day-To-Day
+NY @ WSH,WSH,Bilal Coulibaly,points,5.55,4.87,4.5,3.5,5.5,
+NY @ WSH,WSH,Bilal Coulibaly,rebounds,2.98,1.87,2.5,1.5,3.5,
+NY @ WSH,WSH,Bilal Coulibaly,assists,0.78,0.91,0.5,,1.5,
+NY @ WSH,WSH,Bilal Coulibaly,threes,0.78,1.12,0.5,,1.5,
+NY @ WSH,WSH,Bilal Coulibaly,pra,9.30,5.43,8.5,7.5,9.5,
+NY @ WSH,WSH,Will Riley,points,5.93,5.25,4.5,3.5,5.5,
+NY @ WSH,WSH,Will Riley,rebounds,1.76,1.55,1.5,0.5,2.5,
+NY @ WSH,WSH,Will Riley,assists,0.98,1.22,0.5,,1.5,
+NY @ WSH,WSH,Will Riley,threes,0.78,0.90,0.5,,1.5,
+NY @ WSH,WSH,Will Riley,pra,8.69,6.79,7.5,5.5,8.5,
+NY @ WSH,NY,Jalen Brunson,points,25.11,7.43,25.5,23.5,26.5,
+NY @ WSH,NY,Jalen Brunson,rebounds,3.00,1.79,2.5,2.5,3.5,
+NY @ WSH,NY,Jalen Brunson,assists,6.18,2.53,5.5,5.5,6.5,
+NY @ WSH,NY,Jalen Brunson,threes,2.30,1.60,2.5,1.5,2.5,
+NY @ WSH,NY,Jalen Brunson,pra,34.20,8.86,34.5,32.5,36.5,
+NY @ WSH,NY,Mikal Bridges,points,15.36,8.13,15.5,13.5,17.5,
+NY @ WSH,NY,Mikal Bridges,rebounds,4.27,2.20,4.5,3.5,4.5,
+NY @ WSH,NY,Mikal Bridges,assists,3.55,2.21,3.5,2.5,4.5,
+NY @ WSH,NY,Mikal Bridges,threes,2.18,1.85,1.5,1.5,2.5,
+NY @ WSH,NY,Mikal Bridges,pra,23.15,9.29,23.5,21.5,25.5,
+NY @ WSH,NY,Karl-Anthony Towns,points,21.16,6.50,21.5,19.5,22.5,
+NY @ WSH,NY,Karl-Anthony Towns,rebounds,12.53,2.91,12.5,11.5,13.5,
+NY @ WSH,NY,Karl-Anthony Towns,assists,4.01,2.24,3.5,2.5,4.5,
+NY @ WSH,NY,Karl-Anthony Towns,threes,1.64,1.31,1.5,0.5,2.5,
+NY @ WSH,NY,Karl-Anthony Towns,pra,37.76,8.38,37.5,35.5,39.5,
+NY @ WSH,NY,OG Anunoby,points,16.57,5.06,16.5,15.5,17.5,
+NY @ WSH,NY,OG Anunoby,rebounds,5.55,2.92,5.5,4.5,6.5,
+NY @ WSH,NY,OG Anunoby,assists,2.12,1.89,1.5,0.5,2.5,
+NY @ WSH,NY,OG Anunoby,threes,2.48,1.91,2.5,1.5,2.5,
+NY @ WSH,NY,OG Anunoby,pra,24.23,7.82,24.5,22.5,25.5,
+NY @ WSH,NY,Landry Shamet,points,12.49,5.94,12.5,11.5,13.5,
+NY @ WSH,NY,Landry Shamet,rebounds,2.87,2.13,2.5,1.5,3.5,
+NY @ WSH,NY,Landry Shamet,assists,2.00,1.52,1.5,1.5,2.5,
+NY @ WSH,NY,Landry Shamet,threes,2.76,1.70,2.5,1.5,3.5,
+NY @ WSH,NY,Landry Shamet,pra,17.34,7.08,17.5,15.5,18.5,
+NY @ WSH,NY,Josh Hart,points,8.29,5.89,7.5,5.5,8.5,
+NY @ WSH,NY,Josh Hart,rebounds,6.37,2.61,6.5,5.5,7.5,
+NY @ WSH,NY,Josh Hart,assists,4.95,2.99,4.5,3.5,5.5,
+NY @ WSH,NY,Josh Hart,threes,1.31,1.52,0.5,0.5,1.5,
+NY @ WSH,NY,Josh Hart,pra,19.64,7.92,19.5,17.5,21.5,
+GS @ TOR,TOR,Scottie Barnes,points,29.56,11.86,29.5,27.5,31.5,
+GS @ TOR,TOR,Scottie Barnes,rebounds,7.01,3.68,6.5,5.5,7.5,
+GS @ TOR,TOR,Scottie Barnes,assists,6.37,2.65,6.5,5.5,7.5,
+GS @ TOR,TOR,Scottie Barnes,threes,0.93,1.10,0.5,,1.5,
+GS @ TOR,TOR,Scottie Barnes,pra,42.91,13.47,42.5,40.5,45.5,
+GS @ TOR,TOR,RJ Barrett,points,18.51,6.93,18.5,16.5,20.5,2 games back from a 8-game absence
+GS @ TOR,TOR,RJ Barrett,rebounds,5.21,3.54,4.5,3.5,5.5,2 games back from a 8-game absence
+GS @ TOR,TOR,RJ Barrett,assists,3.88,2.31,3.5,2.5,4.5,2 games back from a 8-game absence
+GS @ TOR,TOR,RJ Barrett,threes,1.49,1.53,1.5,0.5,1.5,2 games back from a 8-game absence
+GS @ TOR,TOR,RJ Barrett,pra,27.59,9.71,27.5,25.5,29.5,2 games back from a 8-game absence
+GS @ TOR,TOR,Immanuel Quickley,points,16.37,5.67,16.5,14.5,17.5,
+GS @ TOR,TOR,Immanuel Quickley,rebounds,4.11,2.29,3.5,2.5,4.5,
+GS @ TOR,TOR,Immanuel Quickley,assists,7.76,3.65,7.5,6.5,8.5,
+GS @ TOR,TOR,Immanuel Quickley,threes,2.30,1.55,2.5,1.5,2.5,
+GS @ TOR,TOR,Immanuel Quickley,pra,28.21,8.03,28.5,26.5,29.5,
+GS @ TOR,TOR,Jakob Poeltl,points,11.97,5.30,11.5,10.5,13.5,
+GS @ TOR,TOR,Jakob Poeltl,rebounds,8.21,3.53,7.5,6.5,8.5,
+GS @ TOR,TOR,Jakob Poeltl,assists,2.03,1.61,1.5,1.5,2.5,
+GS @ TOR,TOR,Jakob Poeltl,pra,22.24,8.59,22.5,20.5,24.5,
+GS @ TOR,TOR,Ja'Kobe Walter,points,10.45,6.38,9.5,7.5,10.5,
+GS @ TOR,TOR,Ja'Kobe Walter,rebounds,3.66,1.98,3.5,2.5,4.5,
+GS @ TOR,TOR,Ja'Kobe Walter,assists,1.86,1.43,1.5,0.5,2.5,
+GS @ TOR,TOR,Ja'Kobe Walter,threes,1.87,1.65,1.5,0.5,2.5,
+GS @ TOR,TOR,Ja'Kobe Walter,pra,15.98,7.27,15.5,14.5,17.5,
+GS @ TOR,TOR,Jamison Battle,points,11.31,6.86,10.5,8.5,11.5,
+GS @ TOR,TOR,Jamison Battle,rebounds,4.03,3.00,3.5,2.5,4.5,
+GS @ TOR,TOR,Jamison Battle,assists,0.63,0.87,0.5,,1.5,
+GS @ TOR,TOR,Jamison Battle,threes,2.39,2.02,2.5,1.5,2.5,
+GS @ TOR,TOR,Jamison Battle,pra,15.97,8.37,15.5,14.5,17.5,
+GS @ TOR,TOR,Jamal Shead,points,7.73,5.96,6.5,5.5,7.5,
+GS @ TOR,TOR,Jamal Shead,rebounds,1.48,1.26,1.5,0.5,1.5,
+GS @ TOR,TOR,Jamal Shead,assists,5.22,3.04,4.5,3.5,5.5,
+GS @ TOR,TOR,Jamal Shead,threes,0.98,1.05,0.5,0.5,1.5,
+GS @ TOR,TOR,Jamal Shead,pra,14.41,7.73,14.5,12.5,16.5,
+GS @ TOR,GS,Brandin Podziemski,points,16.45,6.58,16.5,14.5,17.5,
+GS @ TOR,GS,Brandin Podziemski,rebounds,5.04,2.41,4.5,3.5,5.5,
+GS @ TOR,GS,Brandin Podziemski,assists,3.91,2.14,3.5,2.5,4.5,
+GS @ TOR,GS,Brandin Podziemski,threes,2.74,1.70,2.5,1.5,3.5,
+GS @ TOR,GS,Brandin Podziemski,pra,25.41,7.81,25.5,23.5,27.5,
+GS @ TOR,GS,Yaxel Lendeborg,points,18.54,8.06,18.5,16.5,20.5,
+GS @ TOR,GS,Yaxel Lendeborg,rebounds,7.65,2.86,7.5,6.5,8.5,
+GS @ TOR,GS,Yaxel Lendeborg,assists,4.22,2.50,3.5,3.5,4.5,
+GS @ TOR,GS,Yaxel Lendeborg,threes,1.69,1.56,1.5,0.5,2.5,
+GS @ TOR,GS,Yaxel Lendeborg,pra,30.41,10.28,30.5,28.5,32.5,
+GS @ TOR,GS,Draymond Green,points,5.04,3.02,4.5,3.5,5.5,Day-To-Day
+GS @ TOR,GS,Draymond Green,rebounds,4.63,2.56,4.5,3.5,5.5,Day-To-Day
+GS @ TOR,GS,Draymond Green,assists,5.57,3.34,5.5,4.5,6.5,Day-To-Day
+GS @ TOR,GS,Draymond Green,threes,0.79,0.97,0.5,,1.5,Day-To-Day
+GS @ TOR,GS,Draymond Green,pra,15.22,5.60,15.5,13.5,16.5,Day-To-Day
+GS @ TOR,GS,Stephen Curry,points,27.46,11.42,27.5,25.5,29.5,
+GS @ TOR,GS,Stephen Curry,rebounds,3.19,2.13,2.5,2.5,3.5,
+GS @ TOR,GS,Stephen Curry,assists,3.69,2.18,3.5,2.5,4.5,
+GS @ TOR,GS,Stephen Curry,threes,4.74,2.39,4.5,3.5,5.5,
+GS @ TOR,GS,Stephen Curry,pra,34.38,13.43,34.5,31.5,37.5,
+GS @ TOR,GS,De'Anthony Melton,points,10.60,7.12,9.5,7.5,10.5,
+GS @ TOR,GS,De'Anthony Melton,rebounds,3.68,2.11,3.5,2.5,4.5,
+GS @ TOR,GS,De'Anthony Melton,assists,3.53,2.21,3.5,2.5,4.5,
+GS @ TOR,GS,De'Anthony Melton,threes,2.29,2.20,1.5,0.5,2.5,
+GS @ TOR,GS,De'Anthony Melton,pra,17.81,8.03,17.5,16.5,19.5,
+GS @ TOR,GS,Gui Santos,points,9.10,5.74,8.5,6.5,9.5,
+GS @ TOR,GS,Gui Santos,rebounds,3.67,2.42,3.5,2.5,4.5,
+GS @ TOR,GS,Gui Santos,assists,2.48,1.91,2.5,1.5,2.5,
+GS @ TOR,GS,Gui Santos,threes,1.02,1.24,0.5,,1.5,
+GS @ TOR,GS,Gui Santos,pra,15.25,7.09,15.5,13.5,16.5,
+UTAH @ BOS,BOS,Jayson Tatum,points,26.75,8.52,26.5,24.5,28.5,
+UTAH @ BOS,BOS,Jayson Tatum,rebounds,8.61,3.67,8.5,7.5,9.5,
+UTAH @ BOS,BOS,Jayson Tatum,assists,7.02,2.70,6.5,5.5,7.5,
+UTAH @ BOS,BOS,Jayson Tatum,threes,3.05,2.18,2.5,1.5,3.5,
+UTAH @ BOS,BOS,Jayson Tatum,pra,42.36,9.34,42.5,40.5,44.5,
+UTAH @ BOS,BOS,Derrick White,points,15.19,5.75,15.5,13.5,16.5,Day-To-Day
+UTAH @ BOS,BOS,Derrick White,rebounds,3.15,1.98,2.5,2.5,3.5,Day-To-Day
+UTAH @ BOS,BOS,Derrick White,assists,5.16,2.58,4.5,3.5,5.5,Day-To-Day
+UTAH @ BOS,BOS,Derrick White,threes,2.35,1.57,2.5,1.5,2.5,Day-To-Day
+UTAH @ BOS,BOS,Derrick White,pra,23.48,6.97,23.5,21.5,25.5,Day-To-Day
+UTAH @ BOS,BOS,Paul George,points,17.37,8.22,17.5,15.5,19.5,
+UTAH @ BOS,BOS,Paul George,rebounds,5.03,2.42,4.5,3.5,5.5,
+UTAH @ BOS,BOS,Paul George,assists,4.10,2.35,3.5,2.5,4.5,
+UTAH @ BOS,BOS,Paul George,threes,2.70,1.94,2.5,1.5,3.5,
+UTAH @ BOS,BOS,Paul George,pra,26.49,9.45,26.5,24.5,28.5,
+UTAH @ BOS,BOS,Payton Pritchard,points,14.10,6.77,14.5,12.5,15.5,Day-To-Day
+UTAH @ BOS,BOS,Payton Pritchard,rebounds,2.60,1.87,2.5,1.5,3.5,Day-To-Day
+UTAH @ BOS,BOS,Payton Pritchard,assists,4.33,2.19,4.5,3.5,4.5,Day-To-Day
+UTAH @ BOS,BOS,Payton Pritchard,threes,2.28,1.61,2.5,1.5,2.5,Day-To-Day
+UTAH @ BOS,BOS,Payton Pritchard,pra,21.00,7.58,21.5,19.5,22.5,Day-To-Day
+UTAH @ BOS,BOS,Neemias Queta,points,11.09,4.71,10.5,9.5,11.5,
+UTAH @ BOS,BOS,Neemias Queta,rebounds,7.25,4.01,6.5,5.5,7.5,
+UTAH @ BOS,BOS,Neemias Queta,assists,2.21,1.52,2.5,1.5,2.5,
+UTAH @ BOS,BOS,Neemias Queta,threes,0.42,0.66,0.5,,0.5,
+UTAH @ BOS,BOS,Neemias Queta,pra,20.58,6.99,20.5,18.5,22.5,
+UTAH @ BOS,BOS,Baylor Scheierman,points,9.23,7.41,7.5,5.5,9.5,
+UTAH @ BOS,BOS,Baylor Scheierman,rebounds,5.32,3.70,4.5,3.5,5.5,
+UTAH @ BOS,BOS,Baylor Scheierman,assists,2.11,1.55,1.5,1.5,2.5,
+UTAH @ BOS,BOS,Baylor Scheierman,threes,1.99,1.81,1.5,0.5,2.5,
+UTAH @ BOS,BOS,Baylor Scheierman,pra,16.68,11.50,16.5,14.5,19.5,
+UTAH @ BOS,BOS,Mitchell Robinson,points,5.75,3.26,5.5,4.5,6.5,
+UTAH @ BOS,BOS,Mitchell Robinson,rebounds,7.17,3.39,6.5,5.5,7.5,
+UTAH @ BOS,BOS,Mitchell Robinson,assists,0.63,0.86,0.5,,1.5,
+UTAH @ BOS,BOS,Mitchell Robinson,pra,13.60,5.25,13.5,12.5,14.5,
+UTAH @ BOS,BOS,Sam Hauser,points,7.69,4.67,6.5,5.5,8.5,
+UTAH @ BOS,BOS,Sam Hauser,rebounds,2.60,1.73,2.5,1.5,3.5,
+UTAH @ BOS,BOS,Sam Hauser,assists,1.34,1.25,1.5,0.5,1.5,
+UTAH @ BOS,BOS,Sam Hauser,threes,2.10,1.49,1.5,1.5,2.5,
+UTAH @ BOS,BOS,Sam Hauser,pra,11.63,5.76,10.5,9.5,12.5,
+UTAH @ BOS,UTAH,Keyonte George,points,21.89,7.71,21.5,20.5,23.5,+10% with teammates out
+UTAH @ BOS,UTAH,Keyonte George,rebounds,3.86,2.03,3.5,2.5,4.5,+10% with teammates out
+UTAH @ BOS,UTAH,Keyonte George,assists,7.12,3.04,6.5,5.5,7.5,+10% with teammates out
+UTAH @ BOS,UTAH,Keyonte George,threes,2.49,1.93,2.5,1.5,2.5,+10% with teammates out
+UTAH @ BOS,UTAH,Keyonte George,pra,33.04,9.33,33.5,31.5,35.5,+10% with teammates out
+UTAH @ BOS,UTAH,Lauri Markkanen,points,18.22,8.40,18.5,16.5,20.5,3 games back from a 15-game absence; +10% with teammates out
+UTAH @ BOS,UTAH,Lauri Markkanen,rebounds,6.12,3.19,5.5,4.5,6.5,3 games back from a 15-game absence; +10% with teammates out
+UTAH @ BOS,UTAH,Lauri Markkanen,assists,1.57,1.55,1.5,0.5,1.5,3 games back from a 15-game absence; +10% with teammates out
+UTAH @ BOS,UTAH,Lauri Markkanen,threes,2.90,2.38,2.5,1.5,3.5,3 games back from a 15-game absence; +10% with teammates out
+UTAH @ BOS,UTAH,Lauri Markkanen,pra,25.97,10.98,25.5,23.5,28.5,3 games back from a 15-game absence; +10% with teammates out
+UTAH @ BOS,UTAH,Ace Bailey,points,15.00,6.18,14.5,13.5,16.5,+10% with teammates out
+UTAH @ BOS,UTAH,Ace Bailey,rebounds,5.42,2.51,5.5,4.5,6.5,+10% with teammates out
+UTAH @ BOS,UTAH,Ace Bailey,assists,1.88,1.40,1.5,0.5,2.5,+10% with teammates out
+UTAH @ BOS,UTAH,Ace Bailey,threes,1.81,1.38,1.5,0.5,2.5,+10% with teammates out
+UTAH @ BOS,UTAH,Ace Bailey,pra,22.33,7.41,22.5,20.5,24.5,+10% with teammates out
+UTAH @ BOS,UTAH,Brice Sensabaugh,points,15.80,9.70,15.5,13.5,17.5,+10% with teammates out
+UTAH @ BOS,UTAH,Brice Sensabaugh,rebounds,4.64,2.71,4.5,3.5,5.5,+10% with teammates out
+UTAH @ BOS,UTAH,Brice Sensabaugh,assists,2.18,1.79,1.5,1.5,2.5,+10% with teammates out
+UTAH @ BOS,UTAH,Brice Sensabaugh,threes,2.72,2.05,2.5,1.5,3.5,+10% with teammates out
+UTAH @ BOS,UTAH,Brice Sensabaugh,pra,22.69,11.81,22.5,20.5,25.5,+10% with teammates out
+UTAH @ BOS,UTAH,Svi Mykhailiuk,points,9.93,10.53,6.5,4.5,8.5,2 games back from a 5-game absence; +10% with teammates out
+UTAH @ BOS,UTAH,Svi Mykhailiuk,rebounds,2.77,2.58,2.5,1.5,3.5,2 games back from a 5-game absence; +10% with teammates out
+UTAH @ BOS,UTAH,Svi Mykhailiuk,assists,2.03,1.86,1.5,0.5,2.5,2 games back from a 5-game absence; +10% with teammates out
+UTAH @ BOS,UTAH,Svi Mykhailiuk,threes,2.27,2.83,1.5,0.5,2.5,2 games back from a 5-game absence; +10% with teammates out
+UTAH @ BOS,UTAH,Svi Mykhailiuk,pra,14.78,12.48,14.5,12.5,17.5,2 games back from a 5-game absence; +10% with teammates out
+UTAH @ BOS,UTAH,Jaren Jackson Jr.,points,12.92,6.47,12.5,11.5,14.5,1 game back from a 22-game absence; +10% with teammates out
+UTAH @ BOS,UTAH,Jaren Jackson Jr.,rebounds,3.96,2.81,3.5,2.5,4.5,1 game back from a 22-game absence; +10% with teammates out
+UTAH @ BOS,UTAH,Jaren Jackson Jr.,assists,1.50,1.43,1.5,0.5,1.5,1 game back from a 22-game absence; +10% with teammates out
+UTAH @ BOS,UTAH,Jaren Jackson Jr.,threes,1.06,1.21,0.5,0.5,1.5,1 game back from a 22-game absence; +10% with teammates out
+UTAH @ BOS,UTAH,Jaren Jackson Jr.,pra,18.42,8.32,18.5,16.5,20.5,1 game back from a 22-game absence; +10% with teammates out
+UTAH @ BOS,UTAH,Jaxson Hayes,points,10.71,5.79,9.5,8.5,11.5,+10% with teammates out
+UTAH @ BOS,UTAH,Jaxson Hayes,rebounds,6.68,3.24,6.5,5.5,7.5,+10% with teammates out
+UTAH @ BOS,UTAH,Jaxson Hayes,assists,1.77,1.35,1.5,0.5,2.5,+10% with teammates out
+UTAH @ BOS,UTAH,Jaxson Hayes,pra,19.08,6.87,19.5,17.5,20.5,+10% with teammates out
+ORL @ BKN,BKN,Julius Randle,points,23.43,6.46,23.5,21.5,24.5,
+ORL @ BKN,BKN,Julius Randle,rebounds,6.46,2.70,6.5,5.5,7.5,
+ORL @ BKN,BKN,Julius Randle,assists,4.18,2.08,4.5,3.5,4.5,
+ORL @ BKN,BKN,Julius Randle,threes,1.76,1.36,1.5,0.5,2.5,
+ORL @ BKN,BKN,Julius Randle,pra,34.09,7.75,34.5,32.5,35.5,
+ORL @ BKN,BKN,Trey Murphy III,points,17.28,7.17,17.5,15.5,18.5,
+ORL @ BKN,BKN,Trey Murphy III,rebounds,4.63,2.22,4.5,3.5,5.5,
+ORL @ BKN,BKN,Trey Murphy III,assists,2.77,1.70,2.5,1.5,3.5,
+ORL @ BKN,BKN,Trey Murphy III,threes,2.59,1.65,2.5,1.5,3.5,
+ORL @ BKN,BKN,Trey Murphy III,pra,24.68,8.11,24.5,22.5,26.5,
+ORL @ BKN,BKN,Mikel Brown Jr.,points,16.70,7.48,16.5,15.5,18.5,
+ORL @ BKN,BKN,Mikel Brown Jr.,rebounds,2.40,1.88,2.5,1.5,2.5,
+ORL @ BKN,BKN,Mikel Brown Jr.,assists,4.48,2.16,4.5,3.5,5.5,
+ORL @ BKN,BKN,Mikel Brown Jr.,threes,2.85,1.73,2.5,1.5,3.5,
+ORL @ BKN,BKN,Mikel Brown Jr.,pra,23.58,8.91,23.5,21.5,25.5,
+ORL @ BKN,BKN,Noah Clowney,points,11.11,5.86,10.5,8.5,11.5,
+ORL @ BKN,BKN,Noah Clowney,rebounds,4.26,2.19,4.5,3.5,4.5,
+ORL @ BKN,BKN,Noah Clowney,assists,1.59,1.28,1.5,0.5,2.5,
+ORL @ BKN,BKN,Noah Clowney,threes,1.77,1.36,1.5,0.5,2.5,
+ORL @ BKN,BKN,Noah Clowney,pra,16.97,6.50,16.5,15.5,18.5,
+ORL @ BKN,BKN,Day'Ron Sharpe,points,9.61,5.33,8.5,7.5,10.5,Day-To-Day
+ORL @ BKN,BKN,Day'Ron Sharpe,rebounds,8.44,3.47,8.5,7.5,9.5,Day-To-Day
+ORL @ BKN,BKN,Day'Ron Sharpe,assists,4.07,2.77,3.5,2.5,4.5,Day-To-Day
+ORL @ BKN,BKN,Day'Ron Sharpe,threes,0.30,0.56,0.5,,0.5,Day-To-Day
+ORL @ BKN,BKN,Day'Ron Sharpe,pra,22.12,7.62,22.5,20.5,23.5,Day-To-Day
+ORL @ BKN,BKN,Danny Wolf,points,9.65,6.66,8.5,6.5,9.5,
+ORL @ BKN,BKN,Danny Wolf,rebounds,5.92,3.51,5.5,4.5,6.5,
+ORL @ BKN,BKN,Danny Wolf,assists,2.35,1.61,2.5,1.5,2.5,
+ORL @ BKN,BKN,Danny Wolf,threes,2.19,1.84,1.5,1.5,2.5,
+ORL @ BKN,BKN,Danny Wolf,pra,17.91,10.28,17.5,15.5,20.5,
+ORL @ BKN,BKN,Egor Demin,points,9.47,5.99,8.5,7.5,9.5,
+ORL @ BKN,BKN,Egor Demin,rebounds,1.95,1.60,1.5,0.5,2.5,
+ORL @ BKN,BKN,Egor Demin,assists,2.84,1.72,2.5,1.5,3.5,
+ORL @ BKN,BKN,Egor Demin,threes,1.44,1.42,1.5,0.5,1.5,
+ORL @ BKN,BKN,Egor Demin,pra,14.25,7.12,14.5,12.5,15.5,
+ORL @ BKN,ORL,Desmond Bane,points,20.02,5.97,20.5,18.5,21.5,+10% with teammates out
+ORL @ BKN,ORL,Desmond Bane,rebounds,3.60,1.98,3.5,2.5,4.5,+10% with teammates out
+ORL @ BKN,ORL,Desmond Bane,assists,3.39,1.88,3.5,2.5,4.5,+10% with teammates out
+ORL @ BKN,ORL,Desmond Bane,threes,4.22,2.10,4.5,3.5,4.5,+10% with teammates out
+ORL @ BKN,ORL,Desmond Bane,pra,27.02,6.96,27.5,25.5,28.5,+10% with teammates out
+ORL @ BKN,ORL,Tristan da Silva,points,15.46,6.17,15.5,13.5,16.5,+10% with teammates out
+ORL @ BKN,ORL,Tristan da Silva,rebounds,4.13,2.40,3.5,2.5,4.5,+10% with teammates out
+ORL @ BKN,ORL,Tristan da Silva,assists,1.90,1.51,1.5,0.5,2.5,+10% with teammates out
+ORL @ BKN,ORL,Tristan da Silva,threes,3.75,1.98,3.5,2.5,4.5,+10% with teammates out
+ORL @ BKN,ORL,Tristan da Silva,pra,21.49,8.18,21.5,19.5,23.5,+10% with teammates out
+ORL @ BKN,ORL,Wendell Carter Jr.,points,12.04,5.68,11.5,9.5,12.5,+10% with teammates out
+ORL @ BKN,ORL,Wendell Carter Jr.,rebounds,9.05,3.11,8.5,7.5,9.5,+10% with teammates out
+ORL @ BKN,ORL,Wendell Carter Jr.,assists,1.58,1.29,1.5,0.5,2.5,+10% with teammates out
+ORL @ BKN,ORL,Wendell Carter Jr.,threes,0.80,0.91,0.5,,1.5,+10% with teammates out
+ORL @ BKN,ORL,Wendell Carter Jr.,pra,22.67,6.80,22.5,21.5,24.5,+10% with teammates out
+ORL @ BKN,ORL,Anthony Black,points,13.83,7.23,13.5,12.5,15.5,+10% with teammates out
+ORL @ BKN,ORL,Anthony Black,rebounds,5.21,2.57,4.5,4.5,5.5,+10% with teammates out
+ORL @ BKN,ORL,Anthony Black,assists,5.48,2.40,5.5,4.5,6.5,+10% with teammates out
+ORL @ BKN,ORL,Anthony Black,threes,1.72,1.58,1.5,0.5,2.5,+10% with teammates out
+ORL @ BKN,ORL,Anthony Black,pra,24.51,9.16,24.5,22.5,26.5,+10% with teammates out
+ORL @ BKN,ORL,Goga Bitadze,points,8.15,4.79,7.5,6.5,8.5,+10% with teammates out
+ORL @ BKN,ORL,Goga Bitadze,rebounds,8.33,3.87,7.5,6.5,9.5,+10% with teammates out
+ORL @ BKN,ORL,Goga Bitadze,assists,1.60,1.39,1.5,0.5,2.5,+10% with teammates out
+ORL @ BKN,ORL,Goga Bitadze,pra,18.09,7.63,18.5,16.5,19.5,+10% with teammates out
+ORL @ BKN,ORL,Jalen Suggs,points,12.19,7.40,10.5,9.5,12.5,+10% with teammates out
+ORL @ BKN,ORL,Jalen Suggs,rebounds,5.80,2.53,5.5,4.5,6.5,+10% with teammates out
+ORL @ BKN,ORL,Jalen Suggs,assists,4.96,2.61,4.5,3.5,5.5,+10% with teammates out
+ORL @ BKN,ORL,Jalen Suggs,threes,2.05,1.70,1.5,0.5,2.5,+10% with teammates out
+ORL @ BKN,ORL,Jalen Suggs,pra,22.95,10.05,22.5,20.5,25.5,+10% with teammates out
+CLE @ DET,DET,Daniss Jenkins,points,17.67,7.93,17.5,15.5,19.5,+6% with teammates out
+CLE @ DET,DET,Daniss Jenkins,rebounds,3.36,1.90,3.5,2.5,3.5,+6% with teammates out
+CLE @ DET,DET,Daniss Jenkins,assists,4.78,2.57,4.5,3.5,5.5,+6% with teammates out
+CLE @ DET,DET,Daniss Jenkins,threes,2.82,1.97,2.5,1.5,3.5,+6% with teammates out
+CLE @ DET,DET,Daniss Jenkins,pra,25.76,9.07,25.5,23.5,27.5,+6% with teammates out
+CLE @ DET,DET,Isaiah Joe,points,18.24,7.46,18.5,16.5,19.5,+6% with teammates out
+CLE @ DET,DET,Isaiah Joe,rebounds,3.35,2.33,2.5,2.5,3.5,+6% with teammates out
+CLE @ DET,DET,Isaiah Joe,assists,4.00,3.42,3.5,2.5,4.5,+6% with teammates out
+CLE @ DET,DET,Isaiah Joe,threes,3.81,2.00,3.5,2.5,4.5,+6% with teammates out
+CLE @ DET,DET,Isaiah Joe,pra,25.54,9.72,25.5,23.5,27.5,+6% with teammates out
+CLE @ DET,DET,Ausar Thompson,points,12.53,3.96,12.5,11.5,13.5,+6% with teammates out
+CLE @ DET,DET,Ausar Thompson,rebounds,8.82,3.46,8.5,7.5,9.5,+6% with teammates out
+CLE @ DET,DET,Ausar Thompson,assists,6.26,2.81,6.5,5.5,6.5,+6% with teammates out
+CLE @ DET,DET,Ausar Thompson,pra,27.66,8.18,27.5,25.5,29.5,+6% with teammates out
+CLE @ DET,DET,Duncan Robinson,points,15.53,5.97,15.5,14.5,16.5,+6% with teammates out
+CLE @ DET,DET,Duncan Robinson,rebounds,2.13,1.51,1.5,1.5,2.5,+6% with teammates out
+CLE @ DET,DET,Duncan Robinson,assists,2.20,1.51,2.5,1.5,2.5,+6% with teammates out
+CLE @ DET,DET,Duncan Robinson,threes,3.07,1.82,2.5,2.5,3.5,+6% with teammates out
+CLE @ DET,DET,Duncan Robinson,pra,19.81,6.49,19.5,18.5,21.5,+6% with teammates out
+CLE @ DET,DET,Kevin Huerter,points,10.27,5.16,9.5,8.5,10.5,+6% with teammates out
+CLE @ DET,DET,Kevin Huerter,rebounds,3.36,2.42,2.5,2.5,3.5,+6% with teammates out
+CLE @ DET,DET,Kevin Huerter,assists,3.27,1.93,3.5,2.5,3.5,+6% with teammates out
+CLE @ DET,DET,Kevin Huerter,threes,1.25,1.23,1.5,0.5,1.5,+6% with teammates out
+CLE @ DET,DET,Kevin Huerter,pra,16.89,6.80,16.5,15.5,18.5,+6% with teammates out
+CLE @ DET,DET,John Collins,points,13.87,7.93,13.5,12.5,15.5,+6% with teammates out
+CLE @ DET,DET,John Collins,rebounds,5.12,2.89,4.5,3.5,5.5,+6% with teammates out
+CLE @ DET,DET,John Collins,assists,0.98,1.01,0.5,0.5,1.5,+6% with teammates out
+CLE @ DET,DET,John Collins,threes,1.80,1.84,1.5,0.5,2.5,+6% with teammates out
+CLE @ DET,DET,John Collins,pra,19.98,9.26,19.5,18.5,21.5,+6% with teammates out
+CLE @ DET,CLE,Donovan Mitchell,points,25.59,7.73,25.5,23.5,27.5,
+CLE @ DET,CLE,Donovan Mitchell,rebounds,4.37,2.16,4.5,3.5,5.5,
+CLE @ DET,CLE,Donovan Mitchell,assists,5.08,2.30,4.5,4.5,5.5,
+CLE @ DET,CLE,Donovan Mitchell,threes,2.48,1.61,2.5,1.5,3.5,
+CLE @ DET,CLE,Donovan Mitchell,pra,35.12,8.69,35.5,33.5,36.5,
+CLE @ DET,CLE,James Harden,points,19.10,8.78,19.5,17.5,20.5,
+CLE @ DET,CLE,James Harden,rebounds,4.45,2.18,4.5,3.5,5.5,
+CLE @ DET,CLE,James Harden,assists,6.59,2.62,6.5,5.5,7.5,
+CLE @ DET,CLE,James Harden,threes,2.81,1.72,2.5,1.5,3.5,
+CLE @ DET,CLE,James Harden,pra,30.18,9.51,30.5,28.5,32.5,
+CLE @ DET,CLE,Evan Mobley,points,14.39,7.94,14.5,12.5,16.5,3 games back from a 11-game absence
+CLE @ DET,CLE,Evan Mobley,rebounds,7.09,3.56,6.5,5.5,7.5,3 games back from a 11-game absence
+CLE @ DET,CLE,Evan Mobley,assists,3.14,2.08,2.5,2.5,3.5,3 games back from a 11-game absence
+CLE @ DET,CLE,Evan Mobley,threes,1.28,1.50,0.5,0.5,1.5,3 games back from a 11-game absence
+CLE @ DET,CLE,Evan Mobley,pra,24.61,10.61,24.5,22.5,26.5,3 games back from a 11-game absence
+CLE @ DET,CLE,Jarrett Allen,points,12.66,6.13,12.5,11.5,14.5,
+CLE @ DET,CLE,Jarrett Allen,rebounds,8.45,3.67,8.5,7.5,9.5,
+CLE @ DET,CLE,Jarrett Allen,assists,1.75,1.42,1.5,0.5,2.5,
+CLE @ DET,CLE,Jarrett Allen,pra,22.82,9.31,22.5,20.5,24.5,
+CLE @ DET,CLE,Peyton Watson,points,10.57,5.53,9.5,8.5,11.5,
+CLE @ DET,CLE,Peyton Watson,rebounds,3.96,2.16,3.5,2.5,4.5,
+CLE @ DET,CLE,Peyton Watson,assists,1.94,1.50,1.5,0.5,2.5,
+CLE @ DET,CLE,Peyton Watson,threes,1.15,1.20,0.5,0.5,1.5,
+CLE @ DET,CLE,Peyton Watson,pra,16.48,6.20,16.5,14.5,17.5,
+CLE @ DET,CLE,Sam Merrill,points,8.48,5.17,7.5,6.5,8.5,
+CLE @ DET,CLE,Sam Merrill,rebounds,2.55,1.82,2.5,1.5,3.5,
+CLE @ DET,CLE,Sam Merrill,assists,2.07,1.47,1.5,1.5,2.5,
+CLE @ DET,CLE,Sam Merrill,threes,1.78,1.63,1.5,0.5,2.5,
+CLE @ DET,CLE,Sam Merrill,pra,13.11,6.30,13.5,11.5,14.5,
+CLE @ DET,CLE,Jaylon Tyson,points,7.06,5.65,5.5,4.5,7.5,
+CLE @ DET,CLE,Jaylon Tyson,rebounds,3.26,2.35,2.5,2.5,3.5,
+CLE @ DET,CLE,Jaylon Tyson,assists,1.93,1.52,1.5,0.5,2.5,
+CLE @ DET,CLE,Jaylon Tyson,threes,1.24,1.28,0.5,0.5,1.5,
+CLE @ DET,CLE,Jaylon Tyson,pra,12.24,7.63,12.5,10.5,13.5,
+LAC @ MIA,MIA,Davion Mitchell,points,14.48,4.99,14.5,13.5,15.5,
+LAC @ MIA,MIA,Davion Mitchell,rebounds,2.45,1.62,2.5,1.5,3.5,
+LAC @ MIA,MIA,Davion Mitchell,assists,8.61,3.31,8.5,7.5,9.5,
+LAC @ MIA,MIA,Davion Mitchell,threes,1.96,1.43,1.5,1.5,2.5,
+LAC @ MIA,MIA,Davion Mitchell,pra,25.49,7.06,25.5,23.5,27.5,
+LAC @ MIA,MIA,Giannis Antetokounmpo,points,27.33,6.74,27.5,25.5,28.5,
+LAC @ MIA,MIA,Giannis Antetokounmpo,rebounds,12.24,4.49,12.5,11.5,13.5,
+LAC @ MIA,MIA,Giannis Antetokounmpo,assists,5.61,2.71,5.5,4.5,6.5,
+LAC @ MIA,MIA,Giannis Antetokounmpo,threes,0.49,0.72,0.5,,0.5,
+LAC @ MIA,MIA,Giannis Antetokounmpo,pra,45.21,9.59,45.5,43.5,47.5,
+LAC @ MIA,MIA,Bam Adebayo,points,19.59,8.66,19.5,17.5,21.5,
+LAC @ MIA,MIA,Bam Adebayo,rebounds,8.70,3.91,8.5,7.5,9.5,
+LAC @ MIA,MIA,Bam Adebayo,assists,3.59,2.76,3.5,2.5,3.5,
+LAC @ MIA,MIA,Bam Adebayo,threes,1.15,1.13,0.5,0.5,1.5,
+LAC @ MIA,MIA,Bam Adebayo,pra,31.90,11.17,31.5,29.5,34.5,
+LAC @ MIA,MIA,Pelle Larsson,points,10.11,5.21,9.5,8.5,10.5,
+LAC @ MIA,MIA,Pelle Larsson,rebounds,2.73,2.01,2.5,1.5,3.5,
+LAC @ MIA,MIA,Pelle Larsson,assists,2.81,1.71,2.5,1.5,3.5,
+LAC @ MIA,MIA,Pelle Larsson,threes,0.94,1.03,0.5,0.5,1.5,
+LAC @ MIA,MIA,Pelle Larsson,pra,15.64,6.95,15.5,14.5,17.5,
+LAC @ MIA,MIA,Klay Thompson,points,14.39,7.08,14.5,12.5,16.5,
+LAC @ MIA,MIA,Klay Thompson,rebounds,2.07,1.67,1.5,1.5,2.5,
+LAC @ MIA,MIA,Klay Thompson,assists,2.41,1.86,2.5,1.5,2.5,
+LAC @ MIA,MIA,Klay Thompson,threes,3.51,2.09,3.5,2.5,4.5,
+LAC @ MIA,MIA,Klay Thompson,pra,18.84,7.55,18.5,17.5,20.5,
+LAC @ MIA,MIA,Ryan Conwell,points,10.09,5.57,9.5,7.5,10.5,
+LAC @ MIA,MIA,Ryan Conwell,rebounds,2.13,1.70,1.5,1.5,2.5,
+LAC @ MIA,MIA,Ryan Conwell,assists,1.54,1.27,1.5,0.5,2.5,
+LAC @ MIA,MIA,Ryan Conwell,threes,2.21,1.52,2.5,1.5,2.5,
+LAC @ MIA,MIA,Ryan Conwell,pra,13.75,5.93,13.5,12.5,15.5,
+LAC @ MIA,MIA,Andrew Wiggins,points,7.60,4.05,7.5,5.5,8.5,
+LAC @ MIA,MIA,Andrew Wiggins,rebounds,2.38,1.75,2.5,1.5,2.5,
+LAC @ MIA,MIA,Andrew Wiggins,assists,1.26,1.16,1.5,0.5,1.5,
+LAC @ MIA,MIA,Andrew Wiggins,threes,1.06,1.05,0.5,0.5,1.5,
+LAC @ MIA,MIA,Andrew Wiggins,pra,11.24,5.07,10.5,9.5,11.5,
+LAC @ MIA,MIA,Nikola Jovic,points,6.31,5.64,4.5,3.5,6.5,Day-To-Day
+LAC @ MIA,MIA,Nikola Jovic,rebounds,2.90,2.13,2.5,1.5,3.5,Day-To-Day
+LAC @ MIA,MIA,Nikola Jovic,assists,2.25,2.38,1.5,0.5,2.5,Day-To-Day
+LAC @ MIA,MIA,Nikola Jovic,threes,1.25,1.41,0.5,0.5,1.5,Day-To-Day
+LAC @ MIA,MIA,Nikola Jovic,pra,11.46,7.96,9.5,8.5,11.5,Day-To-Day
+LAC @ MIA,LAC,Brandon Ingram,points,20.21,8.34,20.5,18.5,22.5,
+LAC @ MIA,LAC,Brandon Ingram,rebounds,5.46,2.42,5.5,4.5,6.5,
+LAC @ MIA,LAC,Brandon Ingram,assists,4.97,2.41,4.5,3.5,5.5,
+LAC @ MIA,LAC,Brandon Ingram,threes,1.54,1.41,1.5,0.5,1.5,
+LAC @ MIA,LAC,Brandon Ingram,pra,30.63,9.32,30.5,28.5,32.5,
+LAC @ MIA,LAC,Darius Garland,points,19.63,7.01,19.5,18.5,21.5,
+LAC @ MIA,LAC,Darius Garland,rebounds,2.16,1.65,1.5,1.5,2.5,
+LAC @ MIA,LAC,Darius Garland,assists,6.77,2.65,6.5,5.5,7.5,
+LAC @ MIA,LAC,Darius Garland,threes,2.34,1.57,2.5,1.5,2.5,
+LAC @ MIA,LAC,Darius Garland,pra,28.51,7.96,28.5,26.5,30.5,
+LAC @ MIA,LAC,Rui Hachimura,points,14.77,5.48,14.5,13.5,16.5,
+LAC @ MIA,LAC,Rui Hachimura,rebounds,6.26,3.34,5.5,4.5,6.5,
+LAC @ MIA,LAC,Rui Hachimura,assists,1.65,1.72,1.5,0.5,1.5,
+LAC @ MIA,LAC,Rui Hachimura,threes,2.34,1.57,2.5,1.5,2.5,
+LAC @ MIA,LAC,Rui Hachimura,pra,22.70,8.06,22.5,20.5,24.5,
+LAC @ MIA,LAC,Derrick Jones Jr.,points,11.16,5.91,10.5,8.5,11.5,
+LAC @ MIA,LAC,Derrick Jones Jr.,rebounds,4.41,2.17,4.5,3.5,5.5,
+LAC @ MIA,LAC,Derrick Jones Jr.,assists,1.12,1.20,0.5,0.5,1.5,
+LAC @ MIA,LAC,Derrick Jones Jr.,threes,1.43,1.53,1.5,0.5,1.5,
+LAC @ MIA,LAC,Derrick Jones Jr.,pra,16.69,6.58,16.5,15.5,18.5,
+LAC @ MIA,LAC,Max Strus,points,7.19,5.12,6.5,4.5,7.5,
+LAC @ MIA,LAC,Max Strus,rebounds,4.50,2.23,4.5,3.5,5.5,
+LAC @ MIA,LAC,Max Strus,assists,2.76,1.69,2.5,1.5,3.5,
+LAC @ MIA,LAC,Max Strus,threes,1.75,1.54,1.5,0.5,2.5,
+LAC @ MIA,LAC,Max Strus,pra,14.46,5.97,14.5,13.5,15.5,
+LAC @ MIA,LAC,Brook Lopez,points,11.73,8.49,11.5,9.5,13.5,
+LAC @ MIA,LAC,Brook Lopez,rebounds,4.97,2.65,4.5,3.5,5.5,
+LAC @ MIA,LAC,Brook Lopez,assists,1.76,1.58,1.5,0.5,2.5,
+LAC @ MIA,LAC,Brook Lopez,threes,1.48,1.45,1.5,0.5,1.5,
+LAC @ MIA,LAC,Brook Lopez,pra,18.47,10.29,18.5,16.5,20.5,
+LAC @ MIA,LAC,Kris Dunn,points,4.85,3.71,4.5,3.5,5.5,
+LAC @ MIA,LAC,Kris Dunn,rebounds,3.28,2.00,3.5,2.5,3.5,
+LAC @ MIA,LAC,Kris Dunn,assists,2.95,1.75,2.5,1.5,3.5,
+LAC @ MIA,LAC,Kris Dunn,threes,0.41,0.66,0.5,,0.5,
+LAC @ MIA,LAC,Kris Dunn,pra,11.08,4.71,10.5,9.5,11.5,
+HOU @ MEM,MEM,Cam Spencer,points,16.81,7.14,16.5,15.5,18.5,+7% with teammates out
+HOU @ MEM,MEM,Cam Spencer,rebounds,3.73,2.47,3.5,2.5,4.5,+7% with teammates out
+HOU @ MEM,MEM,Cam Spencer,assists,7.03,2.70,6.5,5.5,7.5,+7% with teammates out
+HOU @ MEM,MEM,Cam Spencer,threes,2.65,1.67,2.5,1.5,3.5,+7% with teammates out
+HOU @ MEM,MEM,Cam Spencer,pra,27.58,8.35,27.5,25.5,29.5,+7% with teammates out
+HOU @ MEM,MEM,Cedric Coward,points,20.39,9.60,20.5,18.5,22.5,+7% with teammates out
+HOU @ MEM,MEM,Cedric Coward,rebounds,8.51,3.29,8.5,7.5,9.5,+7% with teammates out
+HOU @ MEM,MEM,Cedric Coward,assists,4.08,2.06,3.5,3.5,4.5,+7% with teammates out
+HOU @ MEM,MEM,Cedric Coward,threes,2.81,1.85,2.5,1.5,3.5,+7% with teammates out
+HOU @ MEM,MEM,Cedric Coward,pra,32.98,11.02,32.5,30.5,35.5,+7% with teammates out
+HOU @ MEM,MEM,Kris Murray,points,7.05,4.58,6.5,5.5,7.5,+7% with teammates out
+HOU @ MEM,MEM,Kris Murray,rebounds,4.90,3.33,4.5,3.5,5.5,+7% with teammates out
+HOU @ MEM,MEM,Kris Murray,assists,2.40,1.78,2.5,1.5,2.5,+7% with teammates out
+HOU @ MEM,MEM,Kris Murray,threes,0.70,0.85,0.5,,1.5,+7% with teammates out
+HOU @ MEM,MEM,Kris Murray,pra,14.34,7.52,14.5,12.5,16.5,+7% with teammates out
+HOU @ MEM,MEM,Jaylen Wells,points,9.89,5.14,9.5,7.5,10.5,+7% with teammates out
+HOU @ MEM,MEM,Jaylen Wells,rebounds,3.27,1.95,3.5,2.5,3.5,+7% with teammates out
+HOU @ MEM,MEM,Jaylen Wells,assists,1.33,1.17,1.5,0.5,1.5,+7% with teammates out
+HOU @ MEM,MEM,Jaylen Wells,threes,1.81,1.38,1.5,0.5,2.5,+7% with teammates out
+HOU @ MEM,MEM,Jaylen Wells,pra,14.50,6.11,14.5,13.5,15.5,+7% with teammates out
+HOU @ MEM,MEM,Zach Edey,points,9.92,5.46,9.5,7.5,10.5,+7% with teammates out
+HOU @ MEM,MEM,Zach Edey,rebounds,7.55,3.39,7.5,6.5,8.5,+7% with teammates out
+HOU @ MEM,MEM,Zach Edey,assists,1.05,1.05,0.5,0.5,1.5,+7% with teammates out
+HOU @ MEM,MEM,Zach Edey,pra,18.51,7.42,18.5,16.5,20.5,+7% with teammates out
+HOU @ MEM,MEM,Taylor Hendricks,points,9.48,4.89,8.5,7.5,10.5,+7% with teammates out
+HOU @ MEM,MEM,Taylor Hendricks,rebounds,4.16,2.65,3.5,2.5,4.5,+7% with teammates out
+HOU @ MEM,MEM,Taylor Hendricks,assists,0.87,1.09,0.5,,1.5,+7% with teammates out
+HOU @ MEM,MEM,Taylor Hendricks,threes,1.10,1.09,0.5,0.5,1.5,+7% with teammates out
+HOU @ MEM,MEM,Taylor Hendricks,pra,14.51,6.93,14.5,12.5,16.5,+7% with teammates out
+HOU @ MEM,HOU,Kevin Durant,points,21.81,6.41,21.5,20.5,23.5,
+HOU @ MEM,HOU,Kevin Durant,rebounds,4.96,2.97,4.5,3.5,5.5,
+HOU @ MEM,HOU,Kevin Durant,assists,4.23,2.36,3.5,3.5,4.5,
+HOU @ MEM,HOU,Kevin Durant,threes,1.84,1.44,1.5,0.5,2.5,
+HOU @ MEM,HOU,Kevin Durant,pra,31.04,9.08,31.5,29.5,32.5,
+HOU @ MEM,HOU,Alperen Sengun,points,21.48,7.62,21.5,19.5,23.5,Day-To-Day
+HOU @ MEM,HOU,Alperen Sengun,rebounds,8.76,3.06,8.5,7.5,9.5,Day-To-Day
+HOU @ MEM,HOU,Alperen Sengun,assists,7.45,2.91,7.5,6.5,8.5,Day-To-Day
+HOU @ MEM,HOU,Alperen Sengun,threes,0.76,0.89,0.5,,1.5,Day-To-Day
+HOU @ MEM,HOU,Alperen Sengun,pra,37.69,10.34,37.5,35.5,39.5,Day-To-Day
+HOU @ MEM,HOU,Amen Thompson,points,18.15,6.54,18.5,16.5,19.5,
+HOU @ MEM,HOU,Amen Thompson,rebounds,7.44,3.67,7.5,5.5,8.5,
+HOU @ MEM,HOU,Amen Thompson,assists,3.19,2.11,2.5,2.5,3.5,
+HOU @ MEM,HOU,Amen Thompson,threes,0.64,0.93,0.5,,0.5,
+HOU @ MEM,HOU,Amen Thompson,pra,28.79,9.20,28.5,26.5,30.5,
+HOU @ MEM,HOU,Jabari Smith Jr.,points,14.77,5.01,14.5,13.5,16.5,
+HOU @ MEM,HOU,Jabari Smith Jr.,rebounds,6.33,2.64,6.5,5.5,7.5,
+HOU @ MEM,HOU,Jabari Smith Jr.,assists,1.81,1.49,1.5,0.5,2.5,
+HOU @ MEM,HOU,Jabari Smith Jr.,threes,2.05,1.48,1.5,1.5,2.5,
+HOU @ MEM,HOU,Jabari Smith Jr.,pra,22.92,6.61,22.5,21.5,24.5,
+HOU @ MEM,HOU,Fred VanVleet,points,11.13,5.67,10.5,8.5,11.5,
+HOU @ MEM,HOU,Fred VanVleet,rebounds,2.32,1.57,2.5,1.5,2.5,
+HOU @ MEM,HOU,Fred VanVleet,assists,5.78,2.45,5.5,4.5,6.5,
+HOU @ MEM,HOU,Fred VanVleet,threes,2.29,1.55,2.5,1.5,2.5,
+HOU @ MEM,HOU,Fred VanVleet,pra,19.24,6.31,19.5,17.5,20.5,
+HOU @ MEM,HOU,Tari Eason,points,10.01,4.96,9.5,8.5,10.5,
+HOU @ MEM,HOU,Tari Eason,rebounds,5.68,2.69,5.5,4.5,6.5,
+HOU @ MEM,HOU,Tari Eason,assists,1.65,1.37,1.5,0.5,2.5,
+HOU @ MEM,HOU,Tari Eason,threes,1.15,1.13,0.5,0.5,1.5,
+HOU @ MEM,HOU,Tari Eason,pra,17.32,6.82,17.5,15.5,18.5,
+HOU @ MEM,HOU,Marcus Smart,points,6.57,4.45,5.5,4.5,6.5,
+HOU @ MEM,HOU,Marcus Smart,rebounds,2.85,1.75,2.5,1.5,3.5,
+HOU @ MEM,HOU,Marcus Smart,assists,3.16,1.81,2.5,2.5,3.5,
+HOU @ MEM,HOU,Marcus Smart,threes,0.96,1.30,0.5,,1.5,
+HOU @ MEM,HOU,Marcus Smart,pra,12.57,5.40,12.5,11.5,13.5,
+HOU @ MEM,HOU,Reed Sheppard,points,7.86,6.00,6.5,5.5,7.5,
+HOU @ MEM,HOU,Reed Sheppard,rebounds,1.50,1.37,1.5,0.5,1.5,
+HOU @ MEM,HOU,Reed Sheppard,assists,1.96,1.94,1.5,0.5,2.5,
+HOU @ MEM,HOU,Reed Sheppard,threes,1.82,1.61,1.5,0.5,2.5,
+HOU @ MEM,HOU,Reed Sheppard,pra,11.34,7.45,9.5,8.5,11.5,
+PHX @ MIL,MIL,Tyler Herro,points,23.13,10.13,23.5,21.5,25.5,+10% with teammates out
+PHX @ MIL,MIL,Tyler Herro,rebounds,4.38,2.58,4.5,3.5,4.5,+10% with teammates out
+PHX @ MIL,MIL,Tyler Herro,assists,5.50,2.40,5.5,4.5,6.5,+10% with teammates out
+PHX @ MIL,MIL,Tyler Herro,threes,3.32,1.87,3.5,2.5,3.5,+10% with teammates out
+PHX @ MIL,MIL,Tyler Herro,pra,32.95,12.87,32.5,30.5,35.5,+10% with teammates out
+PHX @ MIL,MIL,Kel'el Ware,points,14.85,7.43,14.5,13.5,16.5,+10% with teammates out
+PHX @ MIL,MIL,Kel'el Ware,rebounds,10.62,4.22,10.5,9.5,11.5,+10% with teammates out
+PHX @ MIL,MIL,Kel'el Ware,assists,1.86,1.53,1.5,0.5,2.5,+10% with teammates out
+PHX @ MIL,MIL,Kel'el Ware,threes,1.43,1.23,1.5,0.5,1.5,+10% with teammates out
+PHX @ MIL,MIL,Kel'el Ware,pra,27.39,11.21,27.5,25.5,29.5,+10% with teammates out
+PHX @ MIL,MIL,Ryan Rollins,points,14.10,7.95,14.5,12.5,15.5,+10% with teammates out
+PHX @ MIL,MIL,Ryan Rollins,rebounds,4.27,2.67,3.5,2.5,4.5,+10% with teammates out
+PHX @ MIL,MIL,Ryan Rollins,assists,4.79,2.31,4.5,3.5,5.5,+10% with teammates out
+PHX @ MIL,MIL,Ryan Rollins,threes,2.08,1.96,1.5,0.5,2.5,+10% with teammates out
+PHX @ MIL,MIL,Ryan Rollins,pra,23.14,10.08,23.5,21.5,25.5,+10% with teammates out
+PHX @ MIL,MIL,Kyle Kuzma,points,14.19,7.14,14.5,12.5,15.5,Day-To-Day
+PHX @ MIL,MIL,Kyle Kuzma,rebounds,4.77,2.84,4.5,3.5,5.5,Day-To-Day
+PHX @ MIL,MIL,Kyle Kuzma,assists,2.41,1.58,2.5,1.5,2.5,Day-To-Day
+PHX @ MIL,MIL,Kyle Kuzma,threes,1.94,1.48,1.5,1.5,2.5,Day-To-Day
+PHX @ MIL,MIL,Kyle Kuzma,pra,21.37,9.20,21.5,19.5,23.5,Day-To-Day
+PHX @ MIL,MIL,Brayden Burries,points,14.27,7.00,14.5,12.5,15.5,+10% with teammates out
+PHX @ MIL,MIL,Brayden Burries,rebounds,6.14,2.89,5.5,4.5,6.5,+10% with teammates out
+PHX @ MIL,MIL,Brayden Burries,assists,3.28,1.85,3.5,2.5,3.5,+10% with teammates out
+PHX @ MIL,MIL,Brayden Burries,threes,1.44,1.23,1.5,0.5,1.5,+10% with teammates out
+PHX @ MIL,MIL,Brayden Burries,pra,23.70,8.97,23.5,21.5,25.5,+10% with teammates out
+PHX @ MIL,MIL,Pete Nance,points,7.55,4.66,6.5,5.5,7.5,+10% with teammates out
+PHX @ MIL,MIL,Pete Nance,rebounds,3.26,2.11,2.5,2.5,3.5,+10% with teammates out
+PHX @ MIL,MIL,Pete Nance,assists,2.00,1.50,1.5,1.5,2.5,+10% with teammates out
+PHX @ MIL,MIL,Pete Nance,threes,1.59,1.39,1.5,0.5,2.5,+10% with teammates out
+PHX @ MIL,MIL,Pete Nance,pra,12.82,6.66,11.5,10.5,13.5,+10% with teammates out
+PHX @ MIL,PHX,Devin Booker,points,28.48,8.52,28.5,26.5,30.5,+9% with teammates out
+PHX @ MIL,PHX,Devin Booker,rebounds,2.74,1.99,2.5,1.5,3.5,+9% with teammates out
+PHX @ MIL,PHX,Devin Booker,assists,5.57,2.41,5.5,4.5,6.5,+9% with teammates out
+PHX @ MIL,PHX,Devin Booker,threes,2.37,1.58,2.5,1.5,2.5,+9% with teammates out
+PHX @ MIL,PHX,Devin Booker,pra,36.60,9.02,36.5,34.5,38.5,+9% with teammates out
+PHX @ MIL,PHX,Dillon Brooks,points,22.19,9.46,22.5,20.5,24.5,+9% with teammates out
+PHX @ MIL,PHX,Dillon Brooks,rebounds,3.84,2.03,3.5,2.5,4.5,+9% with teammates out
+PHX @ MIL,PHX,Dillon Brooks,assists,2.64,2.04,2.5,1.5,3.5,+9% with teammates out
+PHX @ MIL,PHX,Dillon Brooks,threes,2.57,1.73,2.5,1.5,3.5,+9% with teammates out
+PHX @ MIL,PHX,Dillon Brooks,pra,28.57,9.59,28.5,26.5,30.5,+9% with teammates out
+PHX @ MIL,PHX,Miles Bridges,points,16.86,6.25,16.5,15.5,18.5,+9% with teammates out
+PHX @ MIL,PHX,Miles Bridges,rebounds,7.24,2.78,7.5,6.5,7.5,+9% with teammates out
+PHX @ MIL,PHX,Miles Bridges,assists,3.16,1.82,2.5,2.5,3.5,+9% with teammates out
+PHX @ MIL,PHX,Miles Bridges,threes,1.84,1.39,1.5,0.5,2.5,+9% with teammates out
+PHX @ MIL,PHX,Miles Bridges,pra,27.28,8.00,27.5,25.5,29.5,+9% with teammates out
+PHX @ MIL,PHX,Khaman Maluach,points,9.17,4.41,8.5,7.5,9.5,+9% with teammates out
+PHX @ MIL,PHX,Khaman Maluach,rebounds,7.99,3.17,7.5,6.5,8.5,+9% with teammates out
+PHX @ MIL,PHX,Khaman Maluach,assists,0.97,1.34,0.5,,1.5,+9% with teammates out
+PHX @ MIL,PHX,Khaman Maluach,pra,18.24,7.01,18.5,16.5,19.5,+9% with teammates out
+PHX @ MIL,PHX,Jordan Goodwin,points,8.02,5.63,6.5,5.5,8.5,+9% with teammates out
+PHX @ MIL,PHX,Jordan Goodwin,rebounds,4.77,2.36,4.5,3.5,5.5,+9% with teammates out
+PHX @ MIL,PHX,Jordan Goodwin,assists,2.71,2.09,2.5,1.5,3.5,+9% with teammates out
+PHX @ MIL,PHX,Jordan Goodwin,threes,1.63,1.46,1.5,0.5,2.5,+9% with teammates out
+PHX @ MIL,PHX,Jordan Goodwin,pra,15.54,6.99,15.5,13.5,17.5,+9% with teammates out
+PHX @ MIL,PHX,Dejounte Murray,points,12.47,6.19,11.5,10.5,13.5,+9% with teammates out
+PHX @ MIL,PHX,Dejounte Murray,rebounds,4.10,2.35,3.5,2.5,4.5,+9% with teammates out
+PHX @ MIL,PHX,Dejounte Murray,assists,3.98,2.35,3.5,2.5,4.5,+9% with teammates out
+PHX @ MIL,PHX,Dejounte Murray,threes,0.89,0.96,0.5,0.5,1.5,+9% with teammates out
+PHX @ MIL,PHX,Dejounte Murray,pra,20.53,8.49,20.5,18.5,22.5,+9% with teammates out
+LAL @ MIN,MIN,Jaden McDaniels,points,16.81,7.55,16.5,15.5,18.5,
+LAL @ MIN,MIN,Jaden McDaniels,rebounds,6.79,3.13,6.5,5.5,7.5,
+LAL @ MIN,MIN,Jaden McDaniels,assists,4.17,2.09,3.5,3.5,4.5,
+LAL @ MIN,MIN,Jaden McDaniels,threes,1.57,1.35,1.5,0.5,2.5,
+LAL @ MIN,MIN,Jaden McDaniels,pra,27.78,10.15,27.5,25.5,29.5,
+LAL @ MIN,MIN,Ayo Dosunmu,points,18.77,8.10,18.5,16.5,20.5,
+LAL @ MIN,MIN,Ayo Dosunmu,rebounds,3.90,2.26,3.5,2.5,4.5,
+LAL @ MIN,MIN,Ayo Dosunmu,assists,3.73,2.61,3.5,2.5,4.5,
+LAL @ MIN,MIN,Ayo Dosunmu,threes,2.33,1.78,2.5,1.5,2.5,
+LAL @ MIN,MIN,Ayo Dosunmu,pra,26.37,10.31,26.5,24.5,28.5,
+LAL @ MIN,MIN,Rudy Gobert,points,10.02,4.39,9.5,8.5,10.5,
+LAL @ MIN,MIN,Rudy Gobert,rebounds,10.39,3.71,10.5,9.5,11.5,
+LAL @ MIN,MIN,Rudy Gobert,assists,2.39,1.82,2.5,1.5,2.5,
+LAL @ MIN,MIN,Rudy Gobert,pra,22.85,7.07,22.5,21.5,24.5,
+LAL @ MIN,MIN,Jonathan Kuminga,points,14.78,6.32,14.5,13.5,16.5,
+LAL @ MIN,MIN,Jonathan Kuminga,rebounds,5.45,2.53,5.5,4.5,6.5,
+LAL @ MIN,MIN,Jonathan Kuminga,assists,2.57,1.63,2.5,1.5,3.5,
+LAL @ MIN,MIN,Jonathan Kuminga,threes,1.63,1.35,1.5,0.5,2.5,
+LAL @ MIN,MIN,Jonathan Kuminga,pra,22.79,8.32,22.5,20.5,24.5,
+LAL @ MIN,MIN,LaMelo Ball,points,17.23,8.07,17.5,15.5,19.5,1 game back from a 7-game absence
+LAL @ MIN,MIN,LaMelo Ball,rebounds,4.30,2.80,3.5,2.5,4.5,1 game back from a 7-game absence
+LAL @ MIN,MIN,LaMelo Ball,assists,5.42,2.87,5.5,4.5,6.5,1 game back from a 7-game absence
+LAL @ MIN,MIN,LaMelo Ball,threes,3.37,2.24,3.5,2.5,3.5,1 game back from a 7-game absence
+LAL @ MIN,MIN,LaMelo Ball,pra,26.94,9.68,26.5,24.5,28.5,1 game back from a 7-game absence
+LAL @ MIN,MIN,Terrence Shannon Jr.,points,15.33,7.28,15.5,13.5,16.5,Day-To-Day
+LAL @ MIN,MIN,Terrence Shannon Jr.,rebounds,2.92,1.99,2.5,1.5,3.5,Day-To-Day
+LAL @ MIN,MIN,Terrence Shannon Jr.,assists,3.25,1.84,3.5,2.5,3.5,Day-To-Day
+LAL @ MIN,MIN,Terrence Shannon Jr.,threes,1.75,1.45,1.5,0.5,2.5,Day-To-Day
+LAL @ MIN,MIN,Terrence Shannon Jr.,pra,21.49,8.45,21.5,19.5,23.5,Day-To-Day
+LAL @ MIN,MIN,Bones Hyland,points,18.87,9.05,18.5,16.5,20.5,
+LAL @ MIN,MIN,Bones Hyland,rebounds,3.57,2.43,3.5,2.5,4.5,
+LAL @ MIN,MIN,Bones Hyland,assists,4.53,2.52,4.5,3.5,5.5,
+LAL @ MIN,MIN,Bones Hyland,threes,4.06,2.50,3.5,2.5,4.5,
+LAL @ MIN,MIN,Bones Hyland,pra,26.95,11.69,26.5,24.5,29.5,
+LAL @ MIN,LAL,Austin Reaves,points,23.38,7.15,23.5,21.5,25.5,
+LAL @ MIN,LAL,Austin Reaves,rebounds,3.78,2.17,3.5,2.5,4.5,
+LAL @ MIN,LAL,Austin Reaves,assists,4.90,2.38,4.5,3.5,5.5,
+LAL @ MIN,LAL,Austin Reaves,threes,2.01,1.45,1.5,1.5,2.5,
+LAL @ MIN,LAL,Austin Reaves,pra,32.19,8.98,32.5,30.5,34.5,
+LAL @ MIN,LAL,Luka Doncic,points,32.84,9.31,32.5,30.5,34.5,Day-To-Day
+LAL @ MIN,LAL,Luka Doncic,rebounds,6.55,3.19,6.5,5.5,7.5,Day-To-Day
+LAL @ MIN,LAL,Luka Doncic,assists,7.59,2.81,7.5,6.5,8.5,Day-To-Day
+LAL @ MIN,LAL,Luka Doncic,threes,4.02,2.08,3.5,3.5,4.5,Day-To-Day
+LAL @ MIN,LAL,Luka Doncic,pra,47.13,11.92,47.5,44.5,49.5,Day-To-Day
+LAL @ MIN,LAL,Walker Kessler,points,11.52,4.32,11.5,9.5,12.5,
+LAL @ MIN,LAL,Walker Kessler,rebounds,11.31,3.48,11.5,10.5,12.5,
+LAL @ MIN,LAL,Walker Kessler,assists,2.21,1.70,1.5,1.5,2.5,
+LAL @ MIN,LAL,Walker Kessler,pra,24.89,5.93,24.5,23.5,26.5,
+LAL @ MIN,LAL,Quentin Grimes,points,13.49,9.15,13.5,11.5,15.5,
+LAL @ MIN,LAL,Quentin Grimes,rebounds,3.10,2.51,2.5,1.5,3.5,
+LAL @ MIN,LAL,Quentin Grimes,assists,3.13,2.10,2.5,2.5,3.5,
+LAL @ MIN,LAL,Quentin Grimes,threes,2.08,2.08,1.5,0.5,2.5,
+LAL @ MIN,LAL,Quentin Grimes,pra,19.76,11.28,19.5,17.5,22.5,
+LAL @ MIN,LAL,Jake LaRavia,points,6.42,4.38,5.5,4.5,6.5,
+LAL @ MIN,LAL,Jake LaRavia,rebounds,4.61,2.61,4.5,3.5,5.5,
+LAL @ MIN,LAL,Jake LaRavia,assists,1.86,1.39,1.5,0.5,2.5,
+LAL @ MIN,LAL,Jake LaRavia,threes,0.90,0.97,0.5,0.5,1.5,
+LAL @ MIN,LAL,Jake LaRavia,pra,12.84,5.49,12.5,11.5,14.5,
+LAL @ MIN,LAL,Matisse Thybulle,points,6.54,4.42,5.5,4.5,6.5,
+LAL @ MIN,LAL,Matisse Thybulle,rebounds,2.52,1.83,2.5,1.5,3.5,
+LAL @ MIN,LAL,Matisse Thybulle,assists,0.91,1.09,0.5,,1.5,
+LAL @ MIN,LAL,Matisse Thybulle,threes,1.24,1.14,1.5,0.5,1.5,
+LAL @ MIN,LAL,Matisse Thybulle,pra,9.98,5.22,9.5,7.5,10.5,
+LAL @ MIN,LAL,Ziaire Williams,points,7.77,5.22,6.5,5.5,8.5,
+LAL @ MIN,LAL,Ziaire Williams,rebounds,2.44,1.62,2.5,1.5,3.5,
+LAL @ MIN,LAL,Ziaire Williams,assists,1.28,1.35,1.5,0.5,1.5,
+LAL @ MIN,LAL,Ziaire Williams,threes,1.47,1.50,1.5,0.5,1.5,
+LAL @ MIN,LAL,Ziaire Williams,pra,11.52,5.68,10.5,9.5,12.5,
+LAL @ MIN,LAL,Sandro Mamukelashvili,points,7.19,5.26,6.5,4.5,7.5,
+LAL @ MIN,LAL,Sandro Mamukelashvili,rebounds,3.47,2.10,3.5,2.5,4.5,
+LAL @ MIN,LAL,Sandro Mamukelashvili,assists,1.13,1.08,0.5,0.5,1.5,
+LAL @ MIN,LAL,Sandro Mamukelashvili,threes,1.06,1.44,0.5,,1.5,
+LAL @ MIN,LAL,Sandro Mamukelashvili,pra,11.78,6.45,11.5,10.5,13.5,
+SAC @ NO,NO,Michael Porter Jr.,points,20.72,8.93,20.5,18.5,22.5,3 games back from a 12-game absence
+SAC @ NO,NO,Michael Porter Jr.,rebounds,6.57,3.81,6.5,4.5,7.5,3 games back from a 12-game absence
+SAC @ NO,NO,Michael Porter Jr.,assists,1.96,1.76,1.5,0.5,2.5,3 games back from a 12-game absence
+SAC @ NO,NO,Michael Porter Jr.,threes,3.39,2.17,3.5,2.5,3.5,3 games back from a 12-game absence
+SAC @ NO,NO,Michael Porter Jr.,pra,29.23,11.39,29.5,26.5,31.5,3 games back from a 12-game absence
+SAC @ NO,NO,Zion Williamson,points,25.11,6.36,25.5,23.5,26.5,
+SAC @ NO,NO,Zion Williamson,rebounds,6.03,2.61,5.5,4.5,6.5,
+SAC @ NO,NO,Zion Williamson,assists,3.53,1.91,3.5,2.5,4.5,
+SAC @ NO,NO,Zion Williamson,threes,0.64,0.92,0.5,,0.5,
+SAC @ NO,NO,Zion Williamson,pra,34.60,8.55,34.5,32.5,36.5,
+SAC @ NO,NO,Jalen Green,points,14.59,7.04,14.5,12.5,16.5,
+SAC @ NO,NO,Jalen Green,rebounds,3.81,2.02,3.5,2.5,4.5,
+SAC @ NO,NO,Jalen Green,assists,3.00,2.12,2.5,1.5,3.5,
+SAC @ NO,NO,Jalen Green,threes,1.36,1.44,1.5,0.5,1.5,
+SAC @ NO,NO,Jalen Green,pra,21.37,8.70,21.5,19.5,23.5,
+SAC @ NO,NO,Jeremiah Fears,points,14.87,6.80,14.5,13.5,16.5,
+SAC @ NO,NO,Jeremiah Fears,rebounds,4.01,2.33,3.5,2.5,4.5,
+SAC @ NO,NO,Jeremiah Fears,assists,5.22,2.77,4.5,3.5,5.5,
+SAC @ NO,NO,Jeremiah Fears,threes,1.12,1.10,0.5,0.5,1.5,
+SAC @ NO,NO,Jeremiah Fears,pra,24.07,9.45,24.5,22.5,26.5,
+SAC @ NO,NO,Saddiq Bey,points,12.03,6.98,12.5,10.5,13.5,
+SAC @ NO,NO,Saddiq Bey,rebounds,3.96,2.06,3.5,2.5,4.5,
+SAC @ NO,NO,Saddiq Bey,assists,2.36,1.57,2.5,1.5,2.5,
+SAC @ NO,NO,Saddiq Bey,threes,1.82,1.44,1.5,0.5,2.5,
+SAC @ NO,NO,Saddiq Bey,pra,18.35,7.96,18.5,16.5,20.5,
+SAC @ NO,NO,Bryce McGowens,points,8.81,7.19,7.5,5.5,8.5,
+SAC @ NO,NO,Bryce McGowens,rebounds,1.93,1.75,1.5,0.5,2.5,
+SAC @ NO,NO,Bryce McGowens,assists,1.30,1.30,1.5,0.5,1.5,
+SAC @ NO,NO,Bryce McGowens,threes,1.20,1.43,0.5,0.5,1.5,
+SAC @ NO,NO,Bryce McGowens,pra,12.02,9.08,12.5,10.5,13.5,
+SAC @ NO,NO,Herbert Jones,points,5.71,4.25,4.5,3.5,5.5,
+SAC @ NO,NO,Herbert Jones,rebounds,2.85,1.75,2.5,1.5,3.5,
+SAC @ NO,NO,Herbert Jones,assists,1.82,1.37,1.5,0.5,2.5,
+SAC @ NO,NO,Herbert Jones,threes,1.01,1.16,0.5,0.5,1.5,
+SAC @ NO,NO,Herbert Jones,pra,10.39,5.12,9.5,8.5,11.5,
+SAC @ NO,NO,Derik Queen,points,12.86,4.82,12.5,11.5,14.5,
+SAC @ NO,NO,Derik Queen,rebounds,7.45,3.47,7.5,6.5,8.5,
+SAC @ NO,NO,Derik Queen,assists,2.25,1.73,1.5,1.5,2.5,
+SAC @ NO,NO,Derik Queen,threes,0.46,0.93,0.5,,0.5,
+SAC @ NO,NO,Derik Queen,pra,22.61,7.83,22.5,20.5,24.5,
+SAC @ NO,SAC,Darius Acuff Jr.,points,26.77,8.16,26.5,24.5,28.5,
+SAC @ NO,SAC,Darius Acuff Jr.,rebounds,3.89,2.13,3.5,2.5,4.5,
+SAC @ NO,SAC,Darius Acuff Jr.,assists,6.81,2.68,6.5,5.5,7.5,
+SAC @ NO,SAC,Darius Acuff Jr.,threes,3.31,2.05,3.5,2.5,3.5,
+SAC @ NO,SAC,Darius Acuff Jr.,pra,37.33,10.01,37.5,35.5,39.5,
+SAC @ NO,SAC,De'Andre Hunter,points,16.14,8.30,16.5,14.5,17.5,
+SAC @ NO,SAC,De'Andre Hunter,rebounds,4.49,2.66,4.5,3.5,5.5,
+SAC @ NO,SAC,De'Andre Hunter,assists,2.34,1.80,2.5,1.5,2.5,
+SAC @ NO,SAC,De'Andre Hunter,threes,2.11,1.55,1.5,1.5,2.5,
+SAC @ NO,SAC,De'Andre Hunter,pra,22.94,10.26,22.5,20.5,25.5,
+SAC @ NO,SAC,Zach LaVine,points,18.01,7.89,18.5,16.5,19.5,1 game back from a 6-game absence
+SAC @ NO,SAC,Zach LaVine,rebounds,3.77,2.38,3.5,2.5,4.5,1 game back from a 6-game absence
+SAC @ NO,SAC,Zach LaVine,assists,2.37,1.91,2.5,1.5,2.5,1 game back from a 6-game absence
+SAC @ NO,SAC,Zach LaVine,threes,2.39,1.82,2.5,1.5,2.5,1 game back from a 6-game absence
+SAC @ NO,SAC,Zach LaVine,pra,24.09,9.13,24.5,22.5,26.5,1 game back from a 6-game absence
+SAC @ NO,SAC,Keegan Murray,points,12.84,5.69,12.5,11.5,14.5,Day-To-Day
+SAC @ NO,SAC,Keegan Murray,rebounds,5.47,3.18,5.5,4.5,6.5,Day-To-Day
+SAC @ NO,SAC,Keegan Murray,assists,1.79,1.41,1.5,0.5,2.5,Day-To-Day
+SAC @ NO,SAC,Keegan Murray,threes,1.49,1.53,1.5,0.5,1.5,Day-To-Day
+SAC @ NO,SAC,Keegan Murray,pra,20.12,8.20,20.5,18.5,21.5,Day-To-Day
+SAC @ NO,SAC,Domantas Sabonis,points,12.43,7.07,12.5,10.5,14.5,
+SAC @ NO,SAC,Domantas Sabonis,rebounds,11.15,3.99,10.5,9.5,11.5,
+SAC @ NO,SAC,Domantas Sabonis,assists,3.95,2.50,3.5,2.5,4.5,
+SAC @ NO,SAC,Domantas Sabonis,pra,27.65,10.77,27.5,25.5,29.5,
+SAC @ NO,SAC,Precious Achiuwa,points,9.04,5.52,8.5,6.5,9.5,
+SAC @ NO,SAC,Precious Achiuwa,rebounds,5.19,3.16,4.5,3.5,5.5,
+SAC @ NO,SAC,Precious Achiuwa,assists,1.10,1.22,0.5,0.5,1.5,
+SAC @ NO,SAC,Precious Achiuwa,pra,15.37,8.03,15.5,13.5,17.5,
+SAC @ NO,SAC,Maxime Raynaud,points,9.82,6.31,8.5,7.5,10.5,
+SAC @ NO,SAC,Maxime Raynaud,rebounds,4.46,3.11,3.5,2.5,4.5,
+SAC @ NO,SAC,Maxime Raynaud,assists,1.97,1.52,1.5,0.5,2.5,
+SAC @ NO,SAC,Maxime Raynaud,threes,0.44,0.87,0.5,,0.5,
+SAC @ NO,SAC,Maxime Raynaud,pra,16.27,8.29,16.5,14.5,18.5,
+SAC @ NO,SAC,Leaky Black,points,3.43,3.75,2.5,1.5,3.5,
+SAC @ NO,SAC,Leaky Black,rebounds,2.74,2.11,2.5,1.5,3.5,
+SAC @ NO,SAC,Leaky Black,assists,1.36,1.33,1.5,0.5,1.5,
+SAC @ NO,SAC,Leaky Black,threes,0.68,1.18,0.5,,0.5,
+SAC @ NO,SAC,Leaky Black,pra,7.55,5.44,6.5,5.5,7.5,
+CHI @ SA,SA,Victor Wembanyama,points,39.89,11.76,39.5,37.5,42.5,+10% with teammates out
+CHI @ SA,SA,Victor Wembanyama,rebounds,14.60,4.24,14.5,13.5,15.5,+10% with teammates out
+CHI @ SA,SA,Victor Wembanyama,assists,3.62,2.30,3.5,2.5,4.5,+10% with teammates out
+CHI @ SA,SA,Victor Wembanyama,threes,2.72,1.69,2.5,1.5,3.5,+10% with teammates out
+CHI @ SA,SA,Victor Wembanyama,pra,58.12,14.23,58.5,55.5,60.5,+10% with teammates out
+CHI @ SA,SA,Stephon Castle,points,21.99,7.35,21.5,20.5,23.5,+10% with teammates out
+CHI @ SA,SA,Stephon Castle,rebounds,6.67,2.72,6.5,5.5,7.5,+10% with teammates out
+CHI @ SA,SA,Stephon Castle,assists,8.64,3.47,8.5,7.5,9.5,+10% with teammates out
+CHI @ SA,SA,Stephon Castle,threes,3.01,1.78,2.5,2.5,3.5,+10% with teammates out
+CHI @ SA,SA,Stephon Castle,pra,37.26,10.58,37.5,35.5,39.5,+10% with teammates out
+CHI @ SA,SA,Devin Vassell,points,14.57,5.24,14.5,13.5,15.5,+10% with teammates out
+CHI @ SA,SA,Devin Vassell,rebounds,4.37,2.16,4.5,3.5,5.5,+10% with teammates out
+CHI @ SA,SA,Devin Vassell,assists,3.26,2.28,2.5,2.5,3.5,+10% with teammates out
+CHI @ SA,SA,Devin Vassell,threes,2.44,1.60,2.5,1.5,2.5,+10% with teammates out
+CHI @ SA,SA,Devin Vassell,pra,22.20,6.34,22.5,20.5,23.5,+10% with teammates out
+CHI @ SA,SA,Julian Champagnie,points,10.89,7.56,9.5,7.5,10.5,+10% with teammates out
+CHI @ SA,SA,Julian Champagnie,rebounds,5.44,2.41,5.5,4.5,6.5,+10% with teammates out
+CHI @ SA,SA,Julian Champagnie,assists,2.06,1.46,1.5,1.5,2.5,+10% with teammates out
+CHI @ SA,SA,Julian Champagnie,threes,2.53,2.11,2.5,1.5,2.5,+10% with teammates out
+CHI @ SA,SA,Julian Champagnie,pra,18.40,8.49,18.5,16.5,20.5,+10% with teammates out
+CHI @ SA,SA,Carter Bryant,points,6.39,4.56,5.5,4.5,6.5,+10% with teammates out
+CHI @ SA,SA,Carter Bryant,rebounds,4.15,2.85,3.5,2.5,4.5,+10% with teammates out
+CHI @ SA,SA,Carter Bryant,assists,1.56,1.38,1.5,0.5,2.5,+10% with teammates out
+CHI @ SA,SA,Carter Bryant,threes,1.44,1.25,1.5,0.5,1.5,+10% with teammates out
+CHI @ SA,SA,Carter Bryant,pra,12.12,7.04,10.5,9.5,12.5,+10% with teammates out
+CHI @ SA,CHI,Norman Powell,points,20.03,8.81,20.5,18.5,21.5,3 games back from a 7-game absence
+CHI @ SA,CHI,Norman Powell,rebounds,2.62,1.92,2.5,1.5,3.5,3 games back from a 7-game absence
+CHI @ SA,CHI,Norman Powell,assists,2.31,1.83,2.5,1.5,2.5,3 games back from a 7-game absence
+CHI @ SA,CHI,Norman Powell,threes,2.26,2.02,1.5,1.5,2.5,3 games back from a 7-game absence
+CHI @ SA,CHI,Norman Powell,pra,25.01,10.05,25.5,22.5,27.5,3 games back from a 7-game absence
+CHI @ SA,CHI,Josh Giddey,points,10.99,5.63,10.5,8.5,11.5,
+CHI @ SA,CHI,Josh Giddey,rebounds,6.51,3.62,6.5,4.5,7.5,
+CHI @ SA,CHI,Josh Giddey,assists,8.74,4.11,8.5,7.5,9.5,
+CHI @ SA,CHI,Josh Giddey,threes,1.25,1.14,1.5,0.5,1.5,
+CHI @ SA,CHI,Josh Giddey,pra,26.21,10.69,26.5,24.5,28.5,
+CHI @ SA,CHI,Matas Buzelis,points,15.46,6.14,15.5,13.5,16.5,
+CHI @ SA,CHI,Matas Buzelis,rebounds,4.94,2.30,4.5,3.5,5.5,
+CHI @ SA,CHI,Matas Buzelis,assists,1.89,1.53,1.5,0.5,2.5,
+CHI @ SA,CHI,Matas Buzelis,threes,2.01,1.45,1.5,1.5,2.5,
+CHI @ SA,CHI,Matas Buzelis,pra,22.31,7.04,22.5,20.5,23.5,
+CHI @ SA,CHI,Isaac Okoro,points,8.32,5.03,7.5,6.5,8.5,
+CHI @ SA,CHI,Isaac Okoro,rebounds,3.29,2.16,2.5,2.5,3.5,
+CHI @ SA,CHI,Isaac Okoro,assists,1.91,1.41,1.5,1.5,2.5,
+CHI @ SA,CHI,Isaac Okoro,threes,1.04,1.22,0.5,0.5,1.5,
+CHI @ SA,CHI,Isaac Okoro,pra,13.52,6.33,13.5,12.5,15.5,
+CHI @ SA,CHI,Jalen Smith,points,11.74,6.98,11.5,10.5,13.5,
+CHI @ SA,CHI,Jalen Smith,rebounds,7.31,3.36,6.5,5.5,7.5,
+CHI @ SA,CHI,Jalen Smith,assists,2.41,1.58,2.5,1.5,2.5,
+CHI @ SA,CHI,Jalen Smith,threes,1.96,1.75,1.5,0.5,2.5,
+CHI @ SA,CHI,Jalen Smith,pra,21.43,7.76,21.5,19.5,23.5,
+CHI @ SA,CHI,Nic Claxton,points,8.27,4.45,7.5,6.5,8.5,
+CHI @ SA,CHI,Nic Claxton,rebounds,4.61,2.22,4.5,3.5,5.5,
+CHI @ SA,CHI,Nic Claxton,assists,1.44,1.46,1.5,0.5,1.5,
+CHI @ SA,CHI,Nic Claxton,pra,14.32,5.13,14.5,13.5,15.5,
+CHI @ SA,CHI,Jordan Hawkins,points,9.41,7.51,7.5,6.5,9.5,
+CHI @ SA,CHI,Jordan Hawkins,rebounds,1.91,1.67,1.5,0.5,2.5,
+CHI @ SA,CHI,Jordan Hawkins,assists,1.50,1.34,1.5,0.5,1.5,
+CHI @ SA,CHI,Jordan Hawkins,threes,1.74,1.76,1.5,0.5,2.5,
+CHI @ SA,CHI,Jordan Hawkins,pra,12.84,8.67,12.5,10.5,14.5,
+POR @ CHA,CHA,Naz Reid,points,16.70,7.38,16.5,15.5,18.5,
+POR @ CHA,CHA,Naz Reid,rebounds,8.66,3.53,8.5,7.5,9.5,
+POR @ CHA,CHA,Naz Reid,assists,2.29,1.54,2.5,1.5,2.5,
+POR @ CHA,CHA,Naz Reid,threes,2.17,1.51,1.5,1.5,2.5,
+POR @ CHA,CHA,Naz Reid,pra,27.66,8.97,27.5,25.5,29.5,
+POR @ CHA,CHA,Brandon Miller,points,19.44,9.18,19.5,17.5,21.5,
+POR @ CHA,CHA,Brandon Miller,rebounds,4.43,2.68,4.5,3.5,4.5,
+POR @ CHA,CHA,Brandon Miller,assists,2.98,1.76,2.5,2.5,3.5,
+POR @ CHA,CHA,Brandon Miller,threes,2.81,1.72,2.5,1.5,3.5,
+POR @ CHA,CHA,Brandon Miller,pra,26.85,10.71,26.5,24.5,29.5,
+POR @ CHA,CHA,Coby White,points,21.31,8.83,21.5,19.5,23.5,
+POR @ CHA,CHA,Coby White,rebounds,3.12,1.83,2.5,2.5,3.5,
+POR @ CHA,CHA,Coby White,assists,5.20,2.90,4.5,3.5,5.5,
+POR @ CHA,CHA,Coby White,threes,2.92,2.17,2.5,1.5,3.5,
+POR @ CHA,CHA,Coby White,pra,29.62,9.54,29.5,27.5,31.5,
+POR @ CHA,CHA,Moussa Diabate,points,10.72,4.74,10.5,8.5,11.5,
+POR @ CHA,CHA,Moussa Diabate,rebounds,10.85,3.50,10.5,9.5,11.5,
+POR @ CHA,CHA,Moussa Diabate,assists,2.38,1.57,2.5,1.5,2.5,
+POR @ CHA,CHA,Moussa Diabate,pra,23.97,6.92,23.5,22.5,25.5,
+POR @ CHA,CHA,Grayson Allen,points,14.44,6.36,14.5,12.5,15.5,
+POR @ CHA,CHA,Grayson Allen,rebounds,3.35,2.22,3.5,2.5,3.5,
+POR @ CHA,CHA,Grayson Allen,assists,3.06,1.78,2.5,2.5,3.5,
+POR @ CHA,CHA,Grayson Allen,threes,2.96,1.76,2.5,1.5,3.5,
+POR @ CHA,CHA,Grayson Allen,pra,20.85,7.42,20.5,19.5,22.5,
+POR @ CHA,CHA,Grant Williams,points,7.09,4.57,6.5,5.5,7.5,
+POR @ CHA,CHA,Grant Williams,rebounds,2.79,1.95,2.5,1.5,3.5,
+POR @ CHA,CHA,Grant Williams,assists,0.95,1.26,0.5,,1.5,
+POR @ CHA,CHA,Grant Williams,threes,1.53,1.27,1.5,0.5,2.5,
+POR @ CHA,CHA,Grant Williams,pra,10.83,4.96,10.5,8.5,11.5,
+POR @ CHA,CHA,Royce O'Neale,points,4.24,4.84,2.5,1.5,3.5,returning from injury (missed last 6 team games)
+POR @ CHA,CHA,Royce O'Neale,rebounds,2.64,2.00,2.5,1.5,3.5,returning from injury (missed last 6 team games)
+POR @ CHA,CHA,Royce O'Neale,assists,0.77,1.05,0.5,,1.5,returning from injury (missed last 6 team games)
+POR @ CHA,CHA,Royce O'Neale,threes,1.16,1.48,0.5,0.5,1.5,returning from injury (missed last 6 team games)
+POR @ CHA,CHA,Royce O'Neale,pra,7.65,5.89,6.5,5.5,7.5,returning from injury (missed last 6 team games)
+POR @ CHA,CHA,Dennis Schroder,points,6.92,5.70,5.5,4.5,6.5,
+POR @ CHA,CHA,Dennis Schroder,rebounds,2.18,1.59,1.5,1.5,2.5,
+POR @ CHA,CHA,Dennis Schroder,assists,3.39,2.10,3.5,2.5,3.5,
+POR @ CHA,CHA,Dennis Schroder,threes,0.62,0.88,0.5,,0.5,
+POR @ CHA,CHA,Dennis Schroder,pra,12.48,7.39,12.5,10.5,14.5,
+POR @ CHA,POR,Deni Avdija,points,25.43,6.95,25.5,23.5,27.5,+8% with teammates out
+POR @ CHA,POR,Deni Avdija,rebounds,7.85,3.29,7.5,6.5,8.5,+8% with teammates out
+POR @ CHA,POR,Deni Avdija,assists,6.67,3.10,6.5,5.5,7.5,+8% with teammates out
+POR @ CHA,POR,Deni Avdija,threes,2.33,1.64,2.5,1.5,2.5,+8% with teammates out
+POR @ CHA,POR,Deni Avdija,pra,39.99,9.82,39.5,37.5,42.5,+8% with teammates out
+POR @ CHA,POR,Toumani Camara,points,14.26,6.71,14.5,12.5,15.5,+8% with teammates out
+POR @ CHA,POR,Toumani Camara,rebounds,5.11,2.34,4.5,4.5,5.5,+8% with teammates out
+POR @ CHA,POR,Toumani Camara,assists,1.87,1.39,1.5,0.5,2.5,+8% with teammates out
+POR @ CHA,POR,Toumani Camara,threes,2.91,1.84,2.5,1.5,3.5,+8% with teammates out
+POR @ CHA,POR,Toumani Camara,pra,21.25,7.55,21.5,19.5,22.5,+8% with teammates out
+POR @ CHA,POR,Ja Morant,points,19.72,6.54,19.5,18.5,21.5,+8% with teammates out
+POR @ CHA,POR,Ja Morant,rebounds,3.35,2.13,3.5,2.5,3.5,+8% with teammates out
+POR @ CHA,POR,Ja Morant,assists,5.65,3.43,5.5,4.5,6.5,+8% with teammates out
+POR @ CHA,POR,Ja Morant,threes,1.66,1.32,1.5,0.5,2.5,+8% with teammates out
+POR @ CHA,POR,Ja Morant,pra,28.79,8.61,28.5,26.5,30.5,+8% with teammates out
+POR @ CHA,POR,Donovan Clingan,points,12.18,5.00,11.5,10.5,12.5,+8% with teammates out
+POR @ CHA,POR,Donovan Clingan,rebounds,12.13,3.60,11.5,10.5,13.5,+8% with teammates out
+POR @ CHA,POR,Donovan Clingan,assists,2.57,1.63,2.5,1.5,3.5,+8% with teammates out
+POR @ CHA,POR,Donovan Clingan,threes,0.80,1.02,0.5,,1.5,+8% with teammates out
+POR @ CHA,POR,Donovan Clingan,pra,26.78,7.74,26.5,25.5,28.5,+8% with teammates out
+POR @ CHA,POR,Scoot Henderson,points,14.54,6.74,14.5,12.5,16.5,+8% with teammates out
+POR @ CHA,POR,Scoot Henderson,rebounds,3.38,1.90,3.5,2.5,3.5,+8% with teammates out
+POR @ CHA,POR,Scoot Henderson,assists,2.57,1.66,2.5,1.5,3.5,+8% with teammates out
+POR @ CHA,POR,Scoot Henderson,threes,2.07,1.68,1.5,1.5,2.5,+8% with teammates out
+POR @ CHA,POR,Scoot Henderson,pra,20.54,8.59,20.5,18.5,22.5,+8% with teammates out
+POR @ CHA,POR,Sidy Cissoko,points,8.14,5.73,6.5,5.5,8.5,+8% with teammates out
+POR @ CHA,POR,Sidy Cissoko,rebounds,4.24,2.13,4.5,3.5,4.5,+8% with teammates out
+POR @ CHA,POR,Sidy Cissoko,assists,2.02,1.58,1.5,1.5,2.5,+8% with teammates out
+POR @ CHA,POR,Sidy Cissoko,threes,1.35,1.45,1.5,0.5,1.5,+8% with teammates out
+POR @ CHA,POR,Sidy Cissoko,pra,14.39,6.01,14.5,12.5,15.5,+8% with teammates out
+ORL @ ATL,ATL,Dyson Daniels,points,10.05,5.58,9.5,7.5,10.5,+10% with teammates out
+ORL @ ATL,ATL,Dyson Daniels,rebounds,9.46,3.69,9.5,8.5,10.5,+10% with teammates out
+ORL @ ATL,ATL,Dyson Daniels,assists,6.33,2.84,6.5,5.5,7.5,+10% with teammates out
+ORL @ ATL,ATL,Dyson Daniels,threes,0.47,0.96,0.5,,0.5,+10% with teammates out
+ORL @ ATL,ATL,Dyson Daniels,pra,25.80,8.34,25.5,23.5,27.5,+10% with teammates out
+ORL @ ATL,ATL,Nickeil Alexander-Walker,points,21.11,6.23,21.5,19.5,22.5,+10% with teammates out
+ORL @ ATL,ATL,Nickeil Alexander-Walker,rebounds,3.43,1.91,3.5,2.5,4.5,+10% with teammates out
+ORL @ ATL,ATL,Nickeil Alexander-Walker,assists,3.09,1.79,2.5,2.5,3.5,+10% with teammates out
+ORL @ ATL,ATL,Nickeil Alexander-Walker,threes,3.04,1.93,2.5,2.5,3.5,+10% with teammates out
+ORL @ ATL,ATL,Nickeil Alexander-Walker,pra,27.65,7.04,27.5,26.5,29.5,+10% with teammates out
+ORL @ ATL,ATL,Kingston Flemings,points,10.00,6.63,8.5,7.5,10.5,+10% with teammates out
+ORL @ ATL,ATL,Kingston Flemings,rebounds,3.56,2.08,3.5,2.5,4.5,+10% with teammates out
+ORL @ ATL,ATL,Kingston Flemings,assists,6.72,4.26,6.5,4.5,7.5,+10% with teammates out
+ORL @ ATL,ATL,Kingston Flemings,threes,0.50,0.80,0.5,,0.5,+10% with teammates out
+ORL @ ATL,ATL,Kingston Flemings,pra,20.27,10.08,20.5,18.5,22.5,+10% with teammates out
+ORL @ ATL,ATL,Aaron Wiggins,points,15.94,4.97,15.5,14.5,17.5,+10% with teammates out
+ORL @ ATL,ATL,Aaron Wiggins,rebounds,3.78,2.45,3.5,2.5,4.5,+10% with teammates out
+ORL @ ATL,ATL,Aaron Wiggins,assists,2.48,1.61,2.5,1.5,3.5,+10% with teammates out
+ORL @ ATL,ATL,Aaron Wiggins,threes,3.11,1.81,2.5,2.5,3.5,+10% with teammates out
+ORL @ ATL,ATL,Aaron Wiggins,pra,22.22,6.29,22.5,20.5,23.5,+10% with teammates out
+ORL @ ATL,ATL,Onyeka Okongwu,points,15.24,6.38,15.5,13.5,16.5,+10% with teammates out
+ORL @ ATL,ATL,Onyeka Okongwu,rebounds,8.01,3.54,7.5,6.5,8.5,+10% with teammates out
+ORL @ ATL,ATL,Onyeka Okongwu,assists,2.79,2.03,2.5,1.5,3.5,+10% with teammates out
+ORL @ ATL,ATL,Onyeka Okongwu,threes,2.08,1.61,1.5,1.5,2.5,+10% with teammates out
+ORL @ ATL,ATL,Onyeka Okongwu,pra,26.04,8.64,26.5,24.5,27.5,+10% with teammates out
+ORL @ ATL,ATL,Luguentz Dort,points,9.86,6.03,8.5,7.5,10.5,+10% with teammates out
+ORL @ ATL,ATL,Luguentz Dort,rebounds,3.05,2.13,2.5,1.5,3.5,+10% with teammates out
+ORL @ ATL,ATL,Luguentz Dort,assists,1.15,1.09,0.5,0.5,1.5,+10% with teammates out
+ORL @ ATL,ATL,Luguentz Dort,threes,1.67,1.32,1.5,0.5,2.5,+10% with teammates out
+ORL @ ATL,ATL,Luguentz Dort,pra,14.06,7.69,14.5,12.5,15.5,+10% with teammates out
+ORL @ ATL,ORL,Desmond Bane,points,19.54,5.82,19.5,18.5,20.5,+10% with teammates out
+ORL @ ATL,ORL,Desmond Bane,rebounds,3.58,1.97,3.5,2.5,4.5,+10% with teammates out
+ORL @ ATL,ORL,Desmond Bane,assists,3.33,1.86,3.5,2.5,3.5,+10% with teammates out
+ORL @ ATL,ORL,Desmond Bane,threes,4.12,2.08,3.5,3.5,4.5,+10% with teammates out
+ORL @ ATL,ORL,Desmond Bane,pra,26.50,6.83,26.5,24.5,28.5,+10% with teammates out
+ORL @ ATL,ORL,Tristan da Silva,points,15.09,6.02,15.5,13.5,16.5,+10% with teammates out
+ORL @ ATL,ORL,Tristan da Silva,rebounds,4.10,2.38,3.5,2.5,4.5,+10% with teammates out
+ORL @ ATL,ORL,Tristan da Silva,assists,1.86,1.49,1.5,0.5,2.5,+10% with teammates out
+ORL @ ATL,ORL,Tristan da Silva,threes,3.66,1.96,3.5,2.5,4.5,+10% with teammates out
+ORL @ ATL,ORL,Tristan da Silva,pra,21.08,8.02,21.5,19.5,22.5,+10% with teammates out
+ORL @ ATL,ORL,Wendell Carter Jr.,points,11.75,5.55,11.5,9.5,12.5,+10% with teammates out
+ORL @ ATL,ORL,Wendell Carter Jr.,rebounds,8.98,3.10,8.5,7.5,9.5,+10% with teammates out
+ORL @ ATL,ORL,Wendell Carter Jr.,assists,1.55,1.27,1.5,0.5,2.5,+10% with teammates out
+ORL @ ATL,ORL,Wendell Carter Jr.,threes,0.78,0.90,0.5,,1.5,+10% with teammates out
+ORL @ ATL,ORL,Wendell Carter Jr.,pra,22.23,6.66,22.5,20.5,23.5,+10% with teammates out
+ORL @ ATL,ORL,Anthony Black,points,13.50,7.06,13.5,11.5,15.5,+10% with teammates out
+ORL @ ATL,ORL,Anthony Black,rebounds,5.17,2.56,4.5,4.5,5.5,+10% with teammates out
+ORL @ ATL,ORL,Anthony Black,assists,5.38,2.36,5.5,4.5,6.5,+10% with teammates out
+ORL @ ATL,ORL,Anthony Black,threes,1.68,1.55,1.5,0.5,2.5,+10% with teammates out
+ORL @ ATL,ORL,Anthony Black,pra,24.04,8.98,24.5,22.5,25.5,+10% with teammates out
+ORL @ ATL,ORL,Goga Bitadze,points,7.95,4.68,7.5,6.5,8.5,+10% with teammates out
+ORL @ ATL,ORL,Goga Bitadze,rebounds,8.27,3.84,7.5,6.5,8.5,+10% with teammates out
+ORL @ ATL,ORL,Goga Bitadze,assists,1.57,1.36,1.5,0.5,2.5,+10% with teammates out
+ORL @ ATL,ORL,Goga Bitadze,pra,17.74,7.48,17.5,16.5,19.5,+10% with teammates out
+ORL @ ATL,ORL,Jalen Suggs,points,11.90,7.23,10.5,9.5,12.5,+10% with teammates out
+ORL @ ATL,ORL,Jalen Suggs,rebounds,5.76,2.51,5.5,4.5,6.5,+10% with teammates out
+ORL @ ATL,ORL,Jalen Suggs,assists,4.87,2.57,4.5,3.5,5.5,+10% with teammates out
+ORL @ ATL,ORL,Jalen Suggs,threes,2.00,1.66,1.5,0.5,2.5,+10% with teammates out
+ORL @ ATL,ORL,Jalen Suggs,pra,22.50,9.86,22.5,20.5,24.5,+10% with teammates out
+CHI @ DAL,DAL,Cooper Flagg,points,28.36,9.51,28.5,26.5,30.5,
+CHI @ DAL,DAL,Cooper Flagg,rebounds,6.97,2.73,6.5,5.5,7.5,
+CHI @ DAL,DAL,Cooper Flagg,assists,8.02,3.12,7.5,6.5,8.5,
+CHI @ DAL,DAL,Cooper Flagg,threes,1.63,1.31,1.5,0.5,2.5,
+CHI @ DAL,DAL,Cooper Flagg,pra,43.25,12.04,43.5,40.5,45.5,
+CHI @ DAL,DAL,Kyrie Irving,points,20.07,8.02,20.5,18.5,21.5,Day-To-Day
+CHI @ DAL,DAL,Kyrie Irving,rebounds,3.85,2.05,3.5,2.5,4.5,Day-To-Day
+CHI @ DAL,DAL,Kyrie Irving,assists,5.49,2.39,5.5,4.5,6.5,Day-To-Day
+CHI @ DAL,DAL,Kyrie Irving,threes,2.45,2.23,1.5,1.5,2.5,Day-To-Day
+CHI @ DAL,DAL,Kyrie Irving,pra,29.31,9.08,29.5,27.5,31.5,Day-To-Day
+CHI @ DAL,DAL,P.J. Washington,points,14.08,5.70,14.5,12.5,15.5,Day-To-Day
+CHI @ DAL,DAL,P.J. Washington,rebounds,6.38,2.61,6.5,5.5,7.5,Day-To-Day
+CHI @ DAL,DAL,P.J. Washington,assists,1.16,1.14,0.5,0.5,1.5,Day-To-Day
+CHI @ DAL,DAL,P.J. Washington,threes,2.29,1.61,2.5,1.5,2.5,Day-To-Day
+CHI @ DAL,DAL,P.J. Washington,pra,21.64,7.10,21.5,20.5,23.5,Day-To-Day
+CHI @ DAL,DAL,Daniel Gafford,points,13.40,8.99,13.5,11.5,15.5,
+CHI @ DAL,DAL,Daniel Gafford,rebounds,7.45,3.60,7.5,5.5,8.5,
+CHI @ DAL,DAL,Daniel Gafford,assists,2.29,1.61,2.5,1.5,2.5,
+CHI @ DAL,DAL,Daniel Gafford,threes,0.55,0.99,0.5,,0.5,
+CHI @ DAL,DAL,Daniel Gafford,pra,23.19,11.91,23.5,20.5,25.5,
+CHI @ DAL,DAL,Caleb Martin,points,6.89,5.85,5.5,4.5,6.5,2 games back from a 3-game absence
+CHI @ DAL,DAL,Caleb Martin,rebounds,3.54,2.42,3.5,2.5,4.5,2 games back from a 3-game absence
+CHI @ DAL,DAL,Caleb Martin,assists,3.04,2.18,2.5,1.5,3.5,2 games back from a 3-game absence
+CHI @ DAL,DAL,Caleb Martin,threes,1.23,1.51,0.5,0.5,1.5,2 games back from a 3-game absence
+CHI @ DAL,DAL,Caleb Martin,pra,13.48,7.97,13.5,11.5,15.5,2 games back from a 3-game absence
+CHI @ DAL,DAL,Zaccharie Risacher,points,9.25,6.09,8.5,6.5,9.5,
+CHI @ DAL,DAL,Zaccharie Risacher,rebounds,4.15,2.35,3.5,3.5,4.5,
+CHI @ DAL,DAL,Zaccharie Risacher,assists,1.02,1.03,0.5,0.5,1.5,
+CHI @ DAL,DAL,Zaccharie Risacher,threes,0.99,1.04,0.5,0.5,1.5,
+CHI @ DAL,DAL,Zaccharie Risacher,pra,14.43,7.55,14.5,12.5,16.5,
+CHI @ DAL,DAL,Santi Aldama,points,7.08,6.01,5.5,4.5,6.5,
+CHI @ DAL,DAL,Santi Aldama,rebounds,3.40,3.13,2.5,1.5,3.5,
+CHI @ DAL,DAL,Santi Aldama,assists,1.29,1.45,0.5,0.5,1.5,
+CHI @ DAL,DAL,Santi Aldama,threes,0.88,1.05,0.5,,1.5,
+CHI @ DAL,DAL,Santi Aldama,pra,11.78,8.35,11.5,9.5,13.5,
+CHI @ DAL,DAL,Morez Johnson Jr.,points,6.53,3.70,6.5,4.5,7.5,
+CHI @ DAL,DAL,Morez Johnson Jr.,rebounds,4.83,3.47,4.5,3.5,5.5,
+CHI @ DAL,DAL,Morez Johnson Jr.,assists,1.62,1.30,1.5,0.5,2.5,
+CHI @ DAL,DAL,Morez Johnson Jr.,pra,13.03,5.88,13.5,11.5,14.5,
+CHI @ DAL,CHI,Norman Powell,points,20.16,8.87,20.5,18.5,22.5,3 games back from a 7-game absence
+CHI @ DAL,CHI,Norman Powell,rebounds,2.62,1.93,2.5,1.5,3.5,3 games back from a 7-game absence
+CHI @ DAL,CHI,Norman Powell,assists,2.32,1.84,2.5,1.5,2.5,3 games back from a 7-game absence
+CHI @ DAL,CHI,Norman Powell,threes,2.28,2.03,1.5,1.5,2.5,3 games back from a 7-game absence
+CHI @ DAL,CHI,Norman Powell,pra,25.14,10.10,25.5,23.5,27.5,3 games back from a 7-game absence
+CHI @ DAL,CHI,Josh Giddey,points,11.06,5.67,10.5,8.5,11.5,
+CHI @ DAL,CHI,Josh Giddey,rebounds,6.53,3.62,6.5,4.5,7.5,
+CHI @ DAL,CHI,Josh Giddey,assists,8.78,4.13,8.5,7.5,9.5,
+CHI @ DAL,CHI,Josh Giddey,threes,1.26,1.15,1.5,0.5,1.5,
+CHI @ DAL,CHI,Josh Giddey,pra,26.34,10.74,26.5,24.5,28.5,
+CHI @ DAL,CHI,Matas Buzelis,points,15.56,6.18,15.5,14.5,17.5,
+CHI @ DAL,CHI,Matas Buzelis,rebounds,4.95,2.30,4.5,3.5,5.5,
+CHI @ DAL,CHI,Matas Buzelis,assists,1.90,1.54,1.5,0.5,2.5,
+CHI @ DAL,CHI,Matas Buzelis,threes,2.02,1.46,1.5,1.5,2.5,
+CHI @ DAL,CHI,Matas Buzelis,pra,22.42,7.08,22.5,20.5,24.5,
+CHI @ DAL,CHI,Isaac Okoro,points,8.37,5.06,7.5,6.5,8.5,
+CHI @ DAL,CHI,Isaac Okoro,rebounds,3.30,2.16,3.5,2.5,3.5,
+CHI @ DAL,CHI,Isaac Okoro,assists,1.92,1.41,1.5,1.5,2.5,
+CHI @ DAL,CHI,Isaac Okoro,threes,1.05,1.23,0.5,0.5,1.5,
+CHI @ DAL,CHI,Isaac Okoro,pra,13.59,6.36,13.5,12.5,15.5,
+CHI @ DAL,CHI,Jalen Smith,points,11.81,7.02,11.5,10.5,13.5,
+CHI @ DAL,CHI,Jalen Smith,rebounds,7.32,3.37,6.5,5.5,8.5,
+CHI @ DAL,CHI,Jalen Smith,assists,2.42,1.59,2.5,1.5,2.5,
+CHI @ DAL,CHI,Jalen Smith,threes,1.97,1.76,1.5,0.5,2.5,
+CHI @ DAL,CHI,Jalen Smith,pra,21.54,7.80,21.5,19.5,23.5,
+CHI @ DAL,CHI,Nic Claxton,points,8.33,4.47,7.5,6.5,8.5,
+CHI @ DAL,CHI,Nic Claxton,rebounds,4.62,2.22,4.5,3.5,5.5,
+CHI @ DAL,CHI,Nic Claxton,assists,1.45,1.47,1.5,0.5,1.5,
+CHI @ DAL,CHI,Nic Claxton,pra,14.39,5.16,14.5,13.5,15.5,
+CHI @ DAL,CHI,Jordan Hawkins,points,9.47,7.55,7.5,6.5,9.5,
+CHI @ DAL,CHI,Jordan Hawkins,rebounds,1.92,1.67,1.5,0.5,2.5,
+CHI @ DAL,CHI,Jordan Hawkins,assists,1.51,1.34,1.5,0.5,1.5,
+CHI @ DAL,CHI,Jordan Hawkins,threes,1.75,1.77,1.5,0.5,2.5,
+CHI @ DAL,CHI,Jordan Hawkins,pra,12.90,8.71,12.5,11.5,14.5,
+LAL @ DEN,DEN,Nikola Jokic,points,23.21,6.77,23.5,21.5,24.5,
+LAL @ DEN,DEN,Nikola Jokic,rebounds,9.73,4.34,9.5,8.5,10.5,
+LAL @ DEN,DEN,Nikola Jokic,assists,8.42,3.01,8.5,7.5,9.5,
+LAL @ DEN,DEN,Nikola Jokic,threes,1.25,1.15,1.5,0.5,1.5,
+LAL @ DEN,DEN,Nikola Jokic,pra,41.35,10.63,41.5,39.5,43.5,
+LAL @ DEN,DEN,Jamal Murray,points,24.42,10.35,24.5,22.5,26.5,
+LAL @ DEN,DEN,Jamal Murray,rebounds,3.78,2.06,3.5,2.5,4.5,
+LAL @ DEN,DEN,Jamal Murray,assists,4.76,2.44,4.5,3.5,5.5,
+LAL @ DEN,DEN,Jamal Murray,threes,2.83,2.28,2.5,1.5,3.5,
+LAL @ DEN,DEN,Jamal Murray,pra,32.92,10.93,32.5,30.5,35.5,
+LAL @ DEN,DEN,Christian Braun,points,12.63,5.78,12.5,11.5,14.5,
+LAL @ DEN,DEN,Christian Braun,rebounds,4.39,2.21,4.5,3.5,5.5,
+LAL @ DEN,DEN,Christian Braun,assists,2.51,1.62,2.5,1.5,3.5,
+LAL @ DEN,DEN,Christian Braun,threes,1.53,1.37,1.5,0.5,1.5,
+LAL @ DEN,DEN,Christian Braun,pra,19.52,6.67,19.5,17.5,21.5,
+LAL @ DEN,DEN,Aaron Gordon,points,8.94,5.64,7.5,6.5,9.5,
+LAL @ DEN,DEN,Aaron Gordon,rebounds,4.62,2.37,4.5,3.5,5.5,
+LAL @ DEN,DEN,Aaron Gordon,assists,2.45,1.62,2.5,1.5,3.5,
+LAL @ DEN,DEN,Aaron Gordon,threes,0.74,0.88,0.5,,1.5,
+LAL @ DEN,DEN,Aaron Gordon,pra,16.02,6.80,16.5,14.5,17.5,
+LAL @ DEN,DEN,Cameron Johnson,points,11.42,4.82,10.5,9.5,12.5,
+LAL @ DEN,DEN,Cameron Johnson,rebounds,3.01,1.79,2.5,2.5,3.5,
+LAL @ DEN,DEN,Cameron Johnson,assists,2.53,2.02,2.5,1.5,2.5,
+LAL @ DEN,DEN,Cameron Johnson,threes,1.88,1.40,1.5,0.5,2.5,
+LAL @ DEN,DEN,Cameron Johnson,pra,16.95,6.34,16.5,15.5,18.5,
+LAL @ DEN,DEN,DeMar DeRozan,points,10.90,6.12,9.5,8.5,11.5,
+LAL @ DEN,DEN,DeMar DeRozan,rebounds,2.11,1.62,1.5,1.5,2.5,
+LAL @ DEN,DEN,DeMar DeRozan,assists,2.15,1.80,1.5,1.5,2.5,
+LAL @ DEN,DEN,DeMar DeRozan,pra,15.14,7.54,15.5,13.5,16.5,
+LAL @ DEN,DEN,Trevon Brazile,points,5.96,4.38,5.5,3.5,6.5,
+LAL @ DEN,DEN,Trevon Brazile,rebounds,4.06,2.95,3.5,2.5,4.5,
+LAL @ DEN,DEN,Trevon Brazile,threes,0.74,0.88,0.5,,1.5,
+LAL @ DEN,DEN,Trevon Brazile,pra,10.34,5.43,9.5,8.5,10.5,
+LAL @ DEN,LAL,Austin Reaves,points,24.53,7.51,24.5,22.5,26.5,
+LAL @ DEN,LAL,Austin Reaves,rebounds,3.84,2.20,3.5,2.5,4.5,
+LAL @ DEN,LAL,Austin Reaves,assists,5.09,2.46,4.5,3.5,5.5,
+LAL @ DEN,LAL,Austin Reaves,threes,2.11,1.49,1.5,1.5,2.5,
+LAL @ DEN,LAL,Austin Reaves,pra,33.46,9.34,33.5,31.5,35.5,
+LAL @ DEN,LAL,Luka Doncic,points,34.46,9.77,34.5,32.5,36.5,Day-To-Day
+LAL @ DEN,LAL,Luka Doncic,rebounds,6.64,3.23,6.5,5.5,7.5,Day-To-Day
+LAL @ DEN,LAL,Luka Doncic,assists,7.89,2.86,7.5,6.5,8.5,Day-To-Day
+LAL @ DEN,LAL,Luka Doncic,threes,4.22,2.17,4.5,3.5,4.5,Day-To-Day
+LAL @ DEN,LAL,Luka Doncic,pra,48.99,12.39,48.5,46.5,51.5,Day-To-Day
+LAL @ DEN,LAL,Walker Kessler,points,12.09,4.52,12.5,10.5,13.5,
+LAL @ DEN,LAL,Walker Kessler,rebounds,11.47,3.50,11.5,10.5,12.5,
+LAL @ DEN,LAL,Walker Kessler,assists,2.30,1.76,2.5,1.5,2.5,
+LAL @ DEN,LAL,Walker Kessler,pra,25.87,6.17,25.5,24.5,27.5,
+LAL @ DEN,LAL,Quentin Grimes,points,14.15,9.60,14.5,12.5,16.5,
+LAL @ DEN,LAL,Quentin Grimes,rebounds,3.14,2.54,2.5,1.5,3.5,
+LAL @ DEN,LAL,Quentin Grimes,assists,3.25,2.18,2.5,2.5,3.5,
+LAL @ DEN,LAL,Quentin Grimes,threes,2.18,2.17,1.5,0.5,2.5,
+LAL @ DEN,LAL,Quentin Grimes,pra,20.54,11.72,20.5,18.5,22.5,
+LAL @ DEN,LAL,Jake LaRavia,points,6.74,4.59,5.5,4.5,7.5,
+LAL @ DEN,LAL,Jake LaRavia,rebounds,4.68,2.65,4.5,3.5,5.5,
+LAL @ DEN,LAL,Jake LaRavia,assists,1.93,1.42,1.5,1.5,2.5,
+LAL @ DEN,LAL,Jake LaRavia,threes,0.95,1.00,0.5,0.5,1.5,
+LAL @ DEN,LAL,Jake LaRavia,pra,13.35,5.71,13.5,11.5,14.5,
+LAL @ DEN,LAL,Matisse Thybulle,points,6.87,4.63,6.5,4.5,7.5,
+LAL @ DEN,LAL,Matisse Thybulle,rebounds,2.55,1.86,2.5,1.5,3.5,
+LAL @ DEN,LAL,Matisse Thybulle,assists,0.95,1.12,0.5,,1.5,
+LAL @ DEN,LAL,Matisse Thybulle,threes,1.31,1.17,1.5,0.5,1.5,
+LAL @ DEN,LAL,Matisse Thybulle,pra,10.37,5.42,9.5,8.5,10.5,
+LAL @ DEN,LAL,Ziaire Williams,points,8.16,5.47,7.5,5.5,8.5,
+LAL @ DEN,LAL,Ziaire Williams,rebounds,2.48,1.63,2.5,1.5,3.5,
+LAL @ DEN,LAL,Ziaire Williams,assists,1.34,1.40,1.5,0.5,1.5,
+LAL @ DEN,LAL,Ziaire Williams,threes,1.54,1.57,1.5,0.5,1.5,
+LAL @ DEN,LAL,Ziaire Williams,pra,11.97,5.90,11.5,10.5,13.5,
+LAL @ DEN,LAL,Sandro Mamukelashvili,points,7.55,5.51,6.5,5.5,7.5,
+LAL @ DEN,LAL,Sandro Mamukelashvili,rebounds,3.52,2.13,3.5,2.5,4.5,
+LAL @ DEN,LAL,Sandro Mamukelashvili,assists,1.17,1.10,1.5,0.5,1.5,
+LAL @ DEN,LAL,Sandro Mamukelashvili,threes,1.12,1.50,0.5,,1.5,
+LAL @ DEN,LAL,Sandro Mamukelashvili,pra,12.24,6.70,12.5,10.5,13.5,

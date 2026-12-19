@@ -2,9 +2,6 @@ game,team,player,stat,proj,sd,fair_line,higher_if_line_le,lower_if_line_ge,statu
 SEA @ PHI,PHI,Jalen Hurts,pass_yds,152.45,77.06,152.5,139.5,165.5,returning from injury (missed last 8 team games)
 SEA @ PHI,PHI,Jalen Hurts,pass_tds,1.16,1.28,0.5,0.5,1.5,returning from injury (missed last 8 team games)
 SEA @ PHI,PHI,Jalen Hurts,rush_yds,17.31,18.07,17.5,13.5,20.5,returning from injury (missed last 8 team games)
-SEA @ PHI,PHI,DeVonta Smith,rec_yds,65.14,57.37,65.5,55.5,74.5,
-SEA @ PHI,PHI,DeVonta Smith,receptions,4.87,3.13,4.5,3.5,5.5,
-SEA @ PHI,PHI,DeVonta Smith,anytime_td,0.49,0.71,41% (+144),,,
 SEA @ PHI,PHI,Saquon Barkley,rush_yds,47.69,38.60,47.5,41.5,54.5,
 SEA @ PHI,PHI,Saquon Barkley,rec_yds,5.84,8.77,2.5,1.5,3.5,
 SEA @ PHI,PHI,Saquon Barkley,receptions,0.80,0.93,0.5,,1.5,
@@ -16,6 +13,9 @@ SEA @ PHI,PHI,Makai Lemon,receptions,3.73,1.97,3.5,2.5,4.5,
 SEA @ PHI,PHI,Tank Bigsby,rush_yds,18.69,28.21,18.5,13.5,23.5,1 game back from a 8-game absence
 SEA @ PHI,PHI,Tank Bigsby,rec_yds,2.11,5.94,0.5,,0.5,1 game back from a 8-game absence
 SEA @ PHI,PHI,Tank Bigsby,receptions,0.41,0.80,0.5,,0.5,1 game back from a 8-game absence
+SEA @ PHI,PHI,Will Shipley,rush_yds,13.77,16.50,13.5,10.5,16.5,
+SEA @ PHI,PHI,Will Shipley,rec_yds,2.59,3.94,1.5,0.5,1.5,
+SEA @ PHI,PHI,Will Shipley,receptions,0.42,0.68,0.5,,0.5,
 SEA @ PHI,SEA,Zach Charbonnet,rush_yds,71.54,41.96,71.5,64.5,78.5,Questionable
 SEA @ PHI,SEA,Zach Charbonnet,rec_yds,12.45,9.54,12.5,10.5,14.5,Questionable
 SEA @ PHI,SEA,Zach Charbonnet,receptions,1.83,1.38,1.5,0.5,2.5,Questionable
@@ -28,7 +28,7 @@ SEA @ PHI,SEA,Emanuel Wilson,rush_yds,56.45,50.82,56.5,47.5,64.5,2 games back fr
 SEA @ PHI,SEA,Emanuel Wilson,rec_yds,7.75,13.33,2.5,0.5,3.5,2 games back from a 3-game absence
 SEA @ PHI,SEA,Emanuel Wilson,receptions,0.68,1.11,0.5,,0.5,2 games back from a 3-game absence
 SEA @ PHI,SEA,Emanuel Wilson,anytime_td,0.35,0.77,29% (+249),,,2 games back from a 3-game absence
-SEA @ PHI,SEA,Sam Darnold,pass_yds,216.41,104.03,216.5,199.5,233.5,3 games back from a 2-game absence
+SEA @ PHI,SEA,Sam Darnold,pass_yds,216.41,104.02,216.5,199.5,233.5,3 games back from a 2-game absence
 SEA @ PHI,SEA,Sam Darnold,pass_tds,1.87,2.08,1.5,0.5,2.5,3 games back from a 2-game absence
 SEA @ PHI,SEA,Sam Darnold,rush_yds,10.85,11.81,7.5,5.5,9.5,3 games back from a 2-game absence
 SEA @ PHI,SEA,Jaxon Smith-Njigba,rec_yds,123.56,64.82,123.5,112.5,134.5,
@@ -47,7 +47,7 @@ CHI @ BUF,BUF,James Cook III,anytime_td,1.18,1.10,65% (-186),,,
 CHI @ BUF,BUF,Josh Allen,pass_yds,233.55,88.06,233.5,219.5,247.5,
 CHI @ BUF,BUF,Josh Allen,pass_tds,1.67,1.39,1.5,0.5,2.5,
 CHI @ BUF,BUF,Josh Allen,rush_yds,36.36,37.11,36.5,29.5,42.5,
-CHI @ BUF,BUF,Khalil Shakir,rec_yds,61.29,35.27,61.5,55.5,67.5,
+CHI @ BUF,BUF,Khalil Shakir,rec_yds,61.29,35.28,61.5,55.5,67.5,
 CHI @ BUF,BUF,Khalil Shakir,receptions,4.69,2.37,4.5,3.5,5.5,
 CHI @ BUF,BUF,Khalil Shakir,anytime_td,0.33,0.58,32% (+209),,,
 CHI @ BUF,BUF,DJ Moore,rec_yds,57.97,42.85,57.5,50.5,65.5,
@@ -62,7 +62,7 @@ CHI @ BUF,BUF,Ty Johnson,rec_yds,23.14,23.42,23.5,18.5,27.5,
 CHI @ BUF,BUF,Ty Johnson,receptions,2.41,1.87,2.5,1.5,2.5,
 CHI @ BUF,BUF,Dawson Knox,rec_yds,13.91,14.86,13.5,11.5,16.5,
 CHI @ BUF,BUF,Dawson Knox,receptions,1.56,1.27,1.5,0.5,2.5,
-CHI @ BUF,CHI,Caleb Williams,pass_yds,251.77,87.36,251.5,237.5,266.5,
+CHI @ BUF,CHI,Caleb Williams,pass_yds,251.78,87.36,251.5,237.5,266.5,
 CHI @ BUF,CHI,Caleb Williams,pass_tds,1.83,1.40,1.5,0.5,2.5,
 CHI @ BUF,CHI,Caleb Williams,rush_yds,16.37,18.61,16.5,12.5,19.5,
 CHI @ BUF,CHI,D'Andre Swift,rush_yds,57.46,32.14,57.5,51.5,63.5,
@@ -73,7 +73,7 @@ CHI @ BUF,CHI,Kyle Monangai,rush_yds,58.58,49.48,58.5,50.5,66.5,
 CHI @ BUF,CHI,Kyle Monangai,rec_yds,9.71,8.53,7.5,5.5,9.5,
 CHI @ BUF,CHI,Kyle Monangai,receptions,0.98,1.01,0.5,0.5,1.5,
 CHI @ BUF,CHI,Kyle Monangai,anytime_td,0.69,0.87,49% (+105),,,
-CHI @ BUF,CHI,Dameon Pierce,rush_yds,26.34,20.72,26.5,22.5,30.5,
+CHI @ BUF,CHI,Dameon Pierce,rush_yds,26.35,20.72,26.5,22.5,30.5,
 CHI @ BUF,CHI,Dameon Pierce,rec_yds,3.53,6.31,0.5,0.5,1.5,
 CHI @ BUF,CHI,Dameon Pierce,receptions,1.67,1.57,1.5,0.5,2.5,
 CHI @ BUF,CHI,Dameon Pierce,anytime_td,0.51,0.72,42% (+139),,,
@@ -89,10 +89,10 @@ MIA @ GB,GB,Josh Jacobs,rush_yds,53.11,43.35,53.5,45.5,60.5,2 games back from a 
 MIA @ GB,GB,Josh Jacobs,rec_yds,17.38,22.79,17.5,13.5,21.5,2 games back from a 2-game absence
 MIA @ GB,GB,Josh Jacobs,receptions,3.06,2.41,2.5,1.5,3.5,2 games back from a 2-game absence
 MIA @ GB,GB,Josh Jacobs,anytime_td,0.86,1.10,51% (-105),,,2 games back from a 2-game absence
-MIA @ GB,GB,Jordan Love,pass_yds,304.17,107.07,304.5,286.5,321.5,
+MIA @ GB,GB,Jordan Love,pass_yds,304.18,107.08,304.5,286.5,321.5,
 MIA @ GB,GB,Jordan Love,pass_tds,2.44,1.61,2.5,1.5,3.5,
 MIA @ GB,GB,Jordan Love,rush_yds,3.66,7.74,0.5,,1.5,
-MIA @ GB,GB,Matthew Golden,rec_yds,93.87,57.66,93.5,84.5,103.5,
+MIA @ GB,GB,Matthew Golden,rec_yds,93.88,57.66,93.5,84.5,103.5,
 MIA @ GB,GB,Matthew Golden,receptions,5.26,2.62,4.5,4.5,5.5,
 MIA @ GB,GB,Matthew Golden,anytime_td,0.78,0.89,53% (-113),,,
 MIA @ GB,GB,Christian Watson,rec_yds,91.77,56.15,91.5,82.5,101.5,
@@ -134,7 +134,7 @@ IND @ TEN,TEN,Tony Pollard,anytime_td,0.81,1.09,49% (+105),,,
 IND @ TEN,TEN,Cam Ward,pass_yds,237.66,83.78,237.5,223.5,251.5,
 IND @ TEN,TEN,Cam Ward,pass_tds,1.46,1.25,1.5,0.5,1.5,
 IND @ TEN,TEN,Cam Ward,rush_yds,20.79,19.91,20.5,17.5,24.5,
-IND @ TEN,TEN,Carnell Tate,rec_yds,101.72,68.12,101.5,90.5,113.5,
+IND @ TEN,TEN,Carnell Tate,rec_yds,101.71,68.12,101.5,90.5,112.5,
 IND @ TEN,TEN,Carnell Tate,receptions,5.45,2.51,5.5,4.5,6.5,
 IND @ TEN,TEN,Carnell Tate,anytime_td,0.52,0.73,42% (+137),,,
 IND @ TEN,TEN,Wan'Dale Robinson,rec_yds,34.09,35.58,34.5,27.5,40.5,returning from injury (missed last 4 team games)
@@ -185,7 +185,7 @@ CLE @ NYG,NYG,Tyrone Tracy Jr.,receptions,1.11,1.53,0.5,,1.5,1 game back from a 
 CLE @ NYG,NYG,Tyrone Tracy Jr.,anytime_td,0.40,0.83,31% (+222),,,1 game back from a 5-game absence
 CLE @ NYG,NYG,Gunner Olszewski,rec_yds,17.36,35.36,17.5,11.5,23.5,
 CLE @ NYG,NYG,Gunner Olszewski,receptions,1.23,2.46,0.5,,0.5,
-CLE @ NYG,CLE,Deshaun Watson,pass_yds,236.36,105.98,236.5,219.5,253.5,returning from injury (missed last 2 team games)
+CLE @ NYG,CLE,Deshaun Watson,pass_yds,236.35,105.98,236.5,219.5,253.5,returning from injury (missed last 2 team games)
 CLE @ NYG,CLE,Deshaun Watson,pass_tds,0.60,0.92,0.5,,0.5,returning from injury (missed last 2 team games)
 CLE @ NYG,CLE,Deshaun Watson,rush_yds,26.88,20.90,26.5,23.5,30.5,returning from injury (missed last 2 team games)
 CLE @ NYG,CLE,Dylan Sampson,rush_yds,21.82,18.13,21.5,18.5,25.5,
@@ -220,7 +220,7 @@ BAL @ PIT,PIT,DK Metcalf,rec_yds,50.50,38.45,50.5,43.5,57.5,
 BAL @ PIT,PIT,DK Metcalf,receptions,3.32,2.25,2.5,2.5,3.5,
 BAL @ PIT,PIT,Germie Bernard,rec_yds,32.00,27.89,32.5,27.5,36.5,
 BAL @ PIT,PIT,Germie Bernard,receptions,3.16,2.71,2.5,1.5,3.5,
-BAL @ PIT,PIT,Pat Freiermuth,rec_yds,30.68,19.42,30.5,27.5,34.5,
+BAL @ PIT,PIT,Pat Freiermuth,rec_yds,30.67,19.42,30.5,27.5,34.5,
 BAL @ PIT,PIT,Pat Freiermuth,receptions,3.05,1.78,2.5,2.5,3.5,
 BAL @ PIT,PIT,Pat Freiermuth,anytime_td,0.46,0.68,39% (+155),,,
 BAL @ PIT,PIT,Michael Pittman Jr.,rec_yds,24.01,26.54,24.5,19.5,28.5,3 games back from a 6-game absence
@@ -262,7 +262,7 @@ NO @ TB,TB,Ted Hurst III,receptions,2.52,2.14,2.5,1.5,2.5,
 NO @ TB,TB,Ted Hurst III,anytime_td,0.57,0.94,39% (+154),,,
 NO @ TB,TB,Chris Godwin Jr.,rec_yds,30.35,19.95,30.5,26.5,34.5,
 NO @ TB,TB,Chris Godwin Jr.,receptions,3.54,1.92,3.5,2.5,4.5,
-NO @ TB,TB,Tez Johnson,rec_yds,23.55,26.14,23.5,18.5,28.5,
+NO @ TB,TB,Tez Johnson,rec_yds,23.54,26.14,23.5,18.5,28.5,
 NO @ TB,TB,Tez Johnson,receptions,1.34,1.18,1.5,0.5,1.5,
 NO @ TB,NO,Travis Etienne Jr.,rush_yds,50.01,37.98,50.5,43.5,56.5,
 NO @ TB,NO,Travis Etienne Jr.,rec_yds,16.44,14.08,16.5,13.5,19.5,
@@ -319,10 +319,10 @@ ATL @ WSH,ATL,Khalil Herbert,rush_yds,3.81,7.73,0.5,,1.5,
 ATL @ WSH,ATL,Khalil Herbert,rec_yds,7.64,10.23,3.5,2.5,5.5,
 ATL @ WSH,ATL,Khalil Herbert,receptions,1.12,1.17,0.5,0.5,1.5,
 CIN @ CAR,CAR,Chuba Hubbard,rush_yds,100.83,69.07,100.5,89.5,112.5,
-CIN @ CAR,CAR,Chuba Hubbard,rec_yds,25.77,22.76,25.5,21.5,29.5,
+CIN @ CAR,CAR,Chuba Hubbard,rec_yds,25.78,22.76,25.5,21.5,29.5,
 CIN @ CAR,CAR,Chuba Hubbard,receptions,3.06,1.92,2.5,2.5,3.5,
 CIN @ CAR,CAR,Chuba Hubbard,anytime_td,1.33,1.23,67% (-205),,,
-CIN @ CAR,CAR,Bryce Young,pass_yds,259.74,87.51,259.5,245.5,274.5,
+CIN @ CAR,CAR,Bryce Young,pass_yds,259.75,87.51,259.5,245.5,274.5,
 CIN @ CAR,CAR,Bryce Young,pass_tds,1.98,1.45,1.5,1.5,2.5,
 CIN @ CAR,CAR,Bryce Young,rush_yds,3.14,7.83,0.5,,0.5,
 CIN @ CAR,CAR,Tetairoa McMillan,rec_yds,72.12,42.34,72.5,64.5,79.5,
@@ -422,7 +422,7 @@ NYJ @ ARI,ARI,Trey Benson,receptions,3.27,1.84,3.5,2.5,3.5,
 NYJ @ ARI,ARI,Trey McBride,rec_yds,60.58,28.35,60.5,55.5,65.5,
 NYJ @ ARI,ARI,Trey McBride,receptions,6.65,2.63,6.5,5.5,7.5,
 NYJ @ ARI,ARI,Trey McBride,anytime_td,0.50,0.71,41% (+142),,,
-NYJ @ ARI,ARI,Kedon Slovis,pass_yds,155.44,108.94,155.5,137.5,173.5,
+NYJ @ ARI,ARI,Kedon Slovis,pass_yds,155.44,108.93,155.5,137.5,173.5,
 NYJ @ ARI,ARI,Kedon Slovis,pass_tds,1.46,1.38,1.5,0.5,1.5,
 NYJ @ ARI,ARI,Kedon Slovis,rush_yds,7.16,4.55,6.5,5.5,7.5,
 NYJ @ ARI,ARI,Bam Knight,rush_yds,27.61,26.95,27.5,22.5,32.5,
@@ -442,7 +442,7 @@ NYJ @ ARI,NYJ,Garrett Wilson,receptions,5.23,2.36,5.5,4.5,5.5,
 NYJ @ ARI,NYJ,Adonai Mitchell,rec_yds,46.28,48.09,46.5,38.5,54.5,
 NYJ @ ARI,NYJ,Adonai Mitchell,receptions,2.69,2.26,2.5,1.5,3.5,
 NYJ @ ARI,NYJ,Adonai Mitchell,anytime_td,0.44,0.67,38% (+160),,,
-NYJ @ ARI,NYJ,Omar Cooper Jr.,rec_yds,44.59,54.35,44.5,35.5,53.5,1 game back from a 2-game absence
+NYJ @ ARI,NYJ,Omar Cooper Jr.,rec_yds,44.59,54.34,44.5,35.5,53.5,1 game back from a 2-game absence
 NYJ @ ARI,NYJ,Omar Cooper Jr.,receptions,3.30,3.29,2.5,1.5,3.5,1 game back from a 2-game absence
 NYJ @ ARI,NYJ,Mason Taylor,rec_yds,34.55,24.71,34.5,30.5,38.5,
 NYJ @ ARI,NYJ,Mason Taylor,receptions,3.20,1.82,3.5,2.5,3.5,
@@ -472,7 +472,7 @@ DEN @ LV,DEN,Jonah Coleman,rush_yds,61.14,39.99,61.5,54.5,67.5,
 DEN @ LV,DEN,Jonah Coleman,rec_yds,23.76,22.76,23.5,19.5,27.5,
 DEN @ LV,DEN,Jonah Coleman,receptions,3.39,2.39,3.5,2.5,3.5,
 DEN @ LV,DEN,Jonah Coleman,anytime_td,1.11,1.08,63% (-169),,,
-DEN @ LV,DEN,Bo Nix,pass_yds,233.67,85.45,233.5,219.5,247.5,
+DEN @ LV,DEN,Bo Nix,pass_yds,233.68,85.45,233.5,219.5,247.5,
 DEN @ LV,DEN,Bo Nix,pass_tds,1.40,1.22,1.5,0.5,1.5,
 DEN @ LV,DEN,Bo Nix,rush_yds,11.24,20.56,2.5,1.5,4.5,
 DEN @ LV,DEN,RJ Harvey,rush_yds,18.65,19.34,18.5,15.5,22.5,2 games back from a 4-game absence
@@ -518,7 +518,7 @@ DAL @ LAR,DAL,Dak Prescott,rush_yds,11.48,8.59,9.5,7.5,11.5,
 DAL @ LAR,DAL,CeeDee Lamb,rec_yds,96.95,56.73,96.5,87.5,106.5,
 DAL @ LAR,DAL,CeeDee Lamb,receptions,6.99,3.08,6.5,5.5,7.5,
 DAL @ LAR,DAL,CeeDee Lamb,anytime_td,0.61,0.79,46% (+117),,,
-DAL @ LAR,DAL,George Pickens,rec_yds,68.82,43.11,68.5,61.5,76.5,
+DAL @ LAR,DAL,George Pickens,rec_yds,68.83,43.11,68.5,61.5,76.5,
 DAL @ LAR,DAL,George Pickens,receptions,5.10,2.66,4.5,3.5,5.5,
 DAL @ LAR,DAL,George Pickens,anytime_td,0.48,0.80,37% (+170),,,
 DAL @ LAR,DAL,Kendre Miller,rush_yds,24.01,22.49,24.5,19.5,28.5,

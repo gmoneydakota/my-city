@@ -1,0 +1,229 @@
+kind,game,selection,line,dk_odds,p_model,p_market,p_blend,ev
+ML,UTAH @ BOS,BOS ML,,-584.0,0.8135,0.8409,0.8397,-0.0166
+ML,UTAH @ BOS,UTAH ML,,435.0,0.1865,0.1591,0.1603,-0.1422
+Spread,UTAH @ BOS,BOS -12.5,-12.5,-106.0,0.4878,0.4907,0.4906,-0.0465
+Spread,UTAH @ BOS,UTAH +12.5,12.5,-114.0,0.5122,0.5093,0.5094,-0.0438
+Total,UTAH @ BOS,Over 225.5,225.5,-106.0,0.3317,0.4907,0.4875,-0.0525
+Total,UTAH @ BOS,Under 225.5,225.5,-114.0,0.6683,0.5093,0.5125,-0.0380
+ML,ORL @ BKN,BKN ML,,130.0,0.6063,0.4117,0.4206,-0.0326
+ML,ORL @ BKN,ORL ML,,-155.0,0.3937,0.5883,0.5794,-0.0468
+Spread,ORL @ BKN,BKN +3.5,3.5,-112.0,0.7011,0.5046,0.5096,-0.0355
+Spread,ORL @ BKN,ORL -3.5,-3.5,-108.0,0.2989,0.4954,0.4904,-0.0554
+Total,ORL @ BKN,Over 214.5,214.5,-110.0,0.6981,0.5000,0.5040,-0.0379
+Total,ORL @ BKN,Under 214.5,214.5,-110.0,0.3019,0.5000,0.4960,-0.0530
+ML,CLE @ DET,DET ML,,-110.0,0.5958,0.5035,0.5078,-0.0306
+ML,CLE @ DET,CLE ML,,-107.0,0.4042,0.4965,0.4922,-0.0477
+Spread,CLE @ DET,DET -1.5,-1.5,100.0,0.5524,0.4768,0.4787,-0.0427
+Spread,CLE @ DET,CLE +1.5,1.5,-120.0,0.4476,0.5232,0.5213,-0.0442
+Total,CLE @ DET,Over 223.5,223.5,-107.0,0.5356,0.4930,0.4939,-0.0445
+Total,CLE @ DET,Under 223.5,223.5,-113.0,0.4644,0.5070,0.5061,-0.0460
+ML,LAC @ MIA,MIA ML,,-406.0,0.6276,0.7879,0.7806,-0.0272
+ML,LAC @ MIA,LAC ML,,319.0,0.3724,0.2121,0.2194,-0.0805
+Spread,LAC @ MIA,MIA -9.5,-9.5,-117.0,0.3539,0.5150,0.5110,-0.0522
+Spread,LAC @ MIA,LAC +9.5,9.5,-104.0,0.6461,0.4850,0.4890,-0.0408
+Total,LAC @ MIA,Over 232.5,232.5,-105.0,0.4337,0.4884,0.4873,-0.0486
+Total,LAC @ MIA,Under 232.5,232.5,-115.0,0.5663,0.5116,0.5127,-0.0415
+ML,HOU @ MEM,MEM ML,,177.0,0.4651,0.3370,0.3429,-0.0502
+ML,HOU @ MEM,HOU ML,,-213.0,0.5349,0.6630,0.6571,-0.0344
+Spread,HOU @ MEM,MEM +5.5,5.5,-117.0,0.6247,0.5150,0.5178,-0.0397
+Spread,HOU @ MEM,HOU -5.5,-5.5,-104.0,0.3753,0.4850,0.4822,-0.0541
+Total,HOU @ MEM,Over 223.5,223.5,-108.0,0.5443,0.4954,0.4963,-0.0441
+Total,HOU @ MEM,Under 223.5,223.5,-112.0,0.4557,0.5046,0.5037,-0.0466
+ML,PHX @ MIL,MIL ML,,232.0,0.3902,0.2759,0.2811,-0.0667
+ML,PHX @ MIL,PHX ML,,-285.0,0.6098,0.7241,0.7189,-0.0289
+Spread,PHX @ MIL,MIL +7.5,7.5,-110.0,0.6080,0.5000,0.5027,-0.0403
+Spread,PHX @ MIL,PHX -7.5,-7.5,-110.0,0.3920,0.5000,0.4973,-0.0506
+Total,PHX @ MIL,Over 225.5,225.5,-110.0,0.6450,0.5000,0.5029,-0.0399
+Total,PHX @ MIL,Under 225.5,225.5,-110.0,0.3550,0.5000,0.4971,-0.0510
+ML,LAL @ MIN,MIN ML,,-130.0,0.6259,0.5454,0.5491,-0.0285
+ML,LAL @ MIN,LAL ML,,110.0,0.3741,0.4546,0.4509,-0.0531
+Spread,LAL @ MIN,MIN -2.5,-2.5,-104.0,0.5544,0.4861,0.4878,-0.0432
+Spread,LAL @ MIN,LAL +2.5,2.5,-116.0,0.4456,0.5139,0.5122,-0.0462
+Total,LAL @ MIN,Over 225.5,225.5,-108.0,0.5237,0.4954,0.4959,-0.0449
+Total,LAL @ MIN,Under 225.5,225.5,-112.0,0.4763,0.5046,0.5041,-0.0459
+ML,SAC @ NO,NO ML,,-308.0,0.5904,0.7394,0.7326,-0.0296
+ML,SAC @ NO,SAC ML,,250.0,0.4096,0.2606,0.2674,-0.0641
+Spread,SAC @ NO,NO -8.5,-8.5,-105.0,0.3453,0.4884,0.4848,-0.0534
+Spread,SAC @ NO,SAC +8.5,8.5,-115.0,0.6547,0.5116,0.5152,-0.0368
+Total,SAC @ NO,Over 232.5,232.5,-107.0,0.4291,0.4930,0.4918,-0.0487
+Total,SAC @ NO,Under 232.5,232.5,-113.0,0.5709,0.5070,0.5082,-0.0420
+ML,CHI @ SA,SA ML,,-598.0,0.7457,0.8440,0.8395,-0.0201
+ML,CHI @ SA,CHI ML,,444.0,0.2543,0.1560,0.1605,-0.1267
+Spread,CHI @ SA,SA -12.5,-12.5,-115.0,0.3972,0.5116,0.5087,-0.0489
+Spread,CHI @ SA,CHI +12.5,12.5,-105.0,0.6028,0.4884,0.4913,-0.0409
+Total,CHI @ SA,Over 224.5,224.5,-110.0,0.5681,0.5000,0.5014,-0.0429
+Total,CHI @ SA,Under 224.5,224.5,-110.0,0.4319,0.5000,0.4986,-0.0481
+Prop,DET @ BOS,Neemias Queta over 10.5 points,10.5,-110,,,0.4980,-0.0493
+Prop,DET @ BOS,Neemias Queta under 10.5 points,10.5,-116,,,0.5020,-0.0652
+Prop,DET @ BOS,Payton Pritchard over 14.5 points,14.5,-122,,,0.4978,-0.0941
+Prop,DET @ BOS,Payton Pritchard under 14.5 points,14.5,-105,,,0.5022,-0.0196
+Prop,DET @ BOS,Jayson Tatum over 28.5 points,28.5,-120,,,0.4963,-0.0902
+Prop,DET @ BOS,Jayson Tatum under 28.5 points,28.5,-106,,,0.5037,-0.0210
+Prop,UTAH @ CLE,Keyonte George over 18.5 points,18.5,-111,,,0.5004,-0.0487
+Prop,UTAH @ CLE,Keyonte George under 18.5 points,18.5,-114,,,0.4996,-0.0622
+Prop,DET @ BOS,Derrick White over 14.5 points,14.5,-123,,,0.5059,-0.0828
+Prop,DET @ BOS,Derrick White under 14.5 points,14.5,-103,,,0.4941,-0.0262
+Prop,UTAH @ CLE,Jaxson Hayes over 7.5 points,7.5,-128,,,0.5035,-0.1032
+Prop,UTAH @ CLE,Jaxson Hayes under 7.5 points,7.5,100,,,0.4965,-0.0069
+Prop,DET @ BOS,Sam Hauser over 6.5 points,6.5,-108,,,0.4942,-0.0483
+Prop,DET @ BOS,Sam Hauser under 6.5 points,6.5,-118,,,0.5058,-0.0655
+Prop,DET @ BOS,Mitchell Robinson over 5.5 points,5.5,-118,,,0.5051,-0.0669
+Prop,DET @ BOS,Mitchell Robinson under 5.5 points,5.5,-108,,,0.4949,-0.0468
+Prop,DET @ BOS,Paul George over 19.5 points,19.5,-101,,,0.4672,-0.0702
+Prop,DET @ BOS,Paul George under 19.5 points,19.5,-126,,,0.5328,-0.0444
+Prop,UTAH @ CLE,Lauri Markkanen over 17.5 points,17.5,-122,,,0.5245,-0.0456
+Prop,UTAH @ CLE,Lauri Markkanen under 17.5 points,17.5,-104,,,0.4755,-0.0672
+Prop,UTAH @ CLE,Ace Bailey over 13.5 points,13.5,100,,,0.4776,-0.0448
+Prop,UTAH @ CLE,Ace Bailey under 13.5 points,13.5,-128,,,0.5224,-0.0695
+Prop,UTAH @ CLE,Brice Sensabaugh over 12.5 points,12.5,100,,,0.4781,-0.0438
+Prop,UTAH @ CLE,Brice Sensabaugh under 12.5 points,12.5,-128,,,0.5219,-0.0704
+Prop,SAC @ ORL,Kevin Porter Jr. over 11.5 points,11.5,-121,,,0.5143,-0.0607
+Prop,SAC @ ORL,Kevin Porter Jr. under 11.5 points,11.5,-105,,,0.4857,-0.0517
+Prop,POR @ BKN,Noah Clowney over 7.5 points,7.5,-129,,,0.5328,-0.0542
+Prop,POR @ BKN,Noah Clowney under 7.5 points,7.5,101,,,0.4672,-0.0609
+Prop,POR @ BKN,Julius Randle over 21.5 points,21.5,-105,,,0.4864,-0.0503
+Prop,POR @ BKN,Julius Randle under 21.5 points,21.5,-121,,,0.5136,-0.0620
+Prop,POR @ BKN,Trey Murphy III over 16.5 points,16.5,-118,,,0.4945,-0.0864
+Prop,POR @ BKN,Trey Murphy III under 16.5 points,16.5,-108,,,0.5055,-0.0264
+Prop,POR @ BKN,Mikel Brown Jr. over 16.5 points,16.5,-112,,,0.4831,-0.0856
+Prop,POR @ BKN,Mikel Brown Jr. under 16.5 points,16.5,-114,,,0.5169,-0.0296
+Prop,SAC @ ORL,Anthony Black over 14.5 points,14.5,-122,,,0.4973,-0.0951
+Prop,SAC @ ORL,Anthony Black under 14.5 points,14.5,-105,,,0.5027,-0.0185
+Prop,SAC @ ORL,Desmond Bane over 19.5 points,19.5,-124,,,0.5229,-0.0555
+Prop,SAC @ ORL,Desmond Bane under 19.5 points,19.5,-103,,,0.4771,-0.0596
+Prop,SAC @ ORL,Goga Bitadze over 8.5 points,8.5,-116,,,0.5045,-0.0606
+Prop,SAC @ ORL,Goga Bitadze under 8.5 points,8.5,-110,,,0.4955,-0.0540
+Prop,SAC @ ORL,Jalen Suggs over 13.5 points,13.5,-123,,,0.5141,-0.0680
+Prop,SAC @ ORL,Jalen Suggs under 13.5 points,13.5,-104,,,0.4859,-0.0468
+Prop,SAC @ ORL,Tristan da Silva over 13.5 points,13.5,-127,,,0.5205,-0.0696
+Prop,SAC @ ORL,Tristan da Silva under 13.5 points,13.5,100,,,0.4795,-0.0410
+Prop,POR @ BKN,Day'Ron Sharpe over 9.5 points,9.5,-108,,,0.4900,-0.0562
+Prop,POR @ BKN,Day'Ron Sharpe under 9.5 points,9.5,-118,,,0.5100,-0.0579
+Prop,POR @ BKN,Danny Wolf over 7.5 points,7.5,-117,,,0.5143,-0.0461
+Prop,POR @ BKN,Danny Wolf under 7.5 points,7.5,-109,,,0.4857,-0.0687
+Prop,DET @ BOS,John Collins over 12.5 points,12.5,-114,,,0.4897,-0.0808
+Prop,DET @ BOS,John Collins under 12.5 points,12.5,-112,,,0.5103,-0.0340
+Prop,NY @ CLE,Donovan Mitchell over 23.5 points,23.5,-119,,,0.4974,-0.0846
+Prop,NY @ CLE,Donovan Mitchell under 23.5 points,23.5,-107,,,0.5026,-0.0277
+Prop,NY @ CLE,Meleek Thomas over 7.5 points,7.5,-114,,,0.4977,-0.0657
+Prop,NY @ CLE,Meleek Thomas under 7.5 points,7.5,-112,,,0.5023,-0.0493
+Prop,NY @ CLE,Sam Merrill over 8.5 points,8.5,104,,,0.4625,-0.0566
+Prop,NY @ CLE,Sam Merrill under 8.5 points,8.5,-132,,,0.5375,-0.0553
+Prop,NY @ CLE,Jarrett Allen over 11.5 points,11.5,-111,,,0.4822,-0.0834
+Prop,NY @ CLE,Jarrett Allen under 11.5 points,11.5,-114,,,0.5178,-0.0280
+Prop,NY @ CLE,Evan Mobley over 16.5 points,16.5,-108,,,0.4841,-0.0677
+Prop,NY @ CLE,Evan Mobley under 16.5 points,16.5,-117,,,0.5159,-0.0431
+Prop,DET @ BOS,Daniss Jenkins over 16.5 points,16.5,-110,,,0.4814,-0.0809
+Prop,DET @ BOS,Daniss Jenkins under 16.5 points,16.5,-116,,,0.5186,-0.0344
+Prop,NY @ CLE,Peyton Watson over 8.5 points,8.5,-129,,,0.5262,-0.0659
+Prop,NY @ CLE,Peyton Watson under 8.5 points,8.5,101,,,0.4738,-0.0477
+Prop,DET @ BOS,Duncan Robinson over 14.5 points,14.5,-105,,,0.4786,-0.0656
+Prop,DET @ BOS,Duncan Robinson under 14.5 points,14.5,-121,,,0.5214,-0.0477
+Prop,DET @ BOS,Ausar Thompson over 11.5 points,11.5,-122,,,0.5218,-0.0505
+Prop,DET @ BOS,Ausar Thompson under 11.5 points,11.5,-104,,,0.4782,-0.0620
+Prop,DET @ BOS,Jalen Duren over 12.5 points,12.5,-114,,,0.5067,-0.0489
+Prop,DET @ BOS,Jalen Duren under 12.5 points,12.5,-112,,,0.4933,-0.0662
+Prop,NY @ CLE,James Harden over 16.5 points,16.5,-124,,,0.5253,-0.0511
+Prop,NY @ CLE,James Harden under 16.5 points,16.5,-103,,,0.4747,-0.0644
+Prop,DET @ BOS,Kevin Huerter over 8.5 points,8.5,-121,,,0.5189,-0.0522
+Prop,DET @ BOS,Kevin Huerter under 8.5 points,8.5,-106,,,0.4811,-0.0651
+Prop,MEM @ NO,Kris Murray over 6.5 points,6.5,-106,,,0.4843,-0.0588
+Prop,MEM @ NO,Kris Murray under 6.5 points,6.5,-120,,,0.5157,-0.0546
+Prop,MEM @ NO,Jaylen Wells over 8.5 points,8.5,-110,,,0.5108,-0.0249
+Prop,MEM @ NO,Jaylen Wells under 8.5 points,8.5,-115,,,0.4892,-0.0854
+Prop,HOU @ TOR,Marcus Smart over 5.5 points,5.5,-128,,,0.5336,-0.0495
+Prop,HOU @ TOR,Marcus Smart under 5.5 points,5.5,100,,,0.4664,-0.0672
+Prop,HOU @ TOR,Kevin Durant over 21.5 points,21.5,-112,,,0.4830,-0.0858
+Prop,HOU @ TOR,Kevin Durant under 21.5 points,21.5,-114,,,0.5170,-0.0295
+Prop,MEM @ NO,Isaiah Stewart over 9.5 points,9.5,-115,,,0.5170,-0.0335
+Prop,MEM @ NO,Isaiah Stewart under 9.5 points,9.5,-111,,,0.4830,-0.0818
+Prop,HOU @ TOR,Tari Eason over 8.5 points,8.5,-124,,,0.5249,-0.0517
+Prop,HOU @ TOR,Tari Eason under 8.5 points,8.5,-103,,,0.4751,-0.0637
+Prop,HOU @ TOR,Jabari Smith Jr. over 13.5 points,13.5,-116,,,0.5047,-0.0602
+Prop,HOU @ TOR,Jabari Smith Jr. under 13.5 points,13.5,-110,,,0.4953,-0.0545
+Prop,HOU @ TOR,Alperen Sengun over 20.5 points,20.5,-111,,,0.4804,-0.0868
+Prop,HOU @ TOR,Alperen Sengun under 20.5 points,20.5,-114,,,0.5196,-0.0246
+Prop,MEM @ NO,Zach Edey over 9.5 points,9.5,-130,,,0.5314,-0.0599
+Prop,MEM @ NO,Zach Edey under 9.5 points,9.5,102,,,0.4686,-0.0533
+Prop,HOU @ TOR,Fred VanVleet over 11.5 points,11.5,-121,,,0.5130,-0.0630
+Prop,HOU @ TOR,Fred VanVleet under 11.5 points,11.5,-106,,,0.4870,-0.0536
+Prop,HOU @ TOR,Amen Thompson over 15.5 points,15.5,-109,,,0.4883,-0.0638
+Prop,HOU @ TOR,Amen Thompson under 15.5 points,15.5,-117,,,0.5117,-0.0509
+Prop,MEM @ NO,Cedric Coward over 20.5 points,20.5,-111,,,0.5067,-0.0368
+Prop,MEM @ NO,Cedric Coward under 20.5 points,20.5,-115,,,0.4933,-0.0777
+Prop,MEM @ NO,Cam Spencer over 15.5 points,15.5,-121,,,0.5251,-0.0409
+Prop,MEM @ NO,Cam Spencer under 15.5 points,15.5,-105,,,0.4749,-0.0729
+Prop,MEM @ NO,Jerami Grant over 9.5 points,9.5,-129,,,0.5323,-0.0551
+Prop,MEM @ NO,Jerami Grant under 9.5 points,9.5,101,,,0.4677,-0.0599
+Prop,CHI @ MIA,Pelle Larsson over 11.5 points,11.5,-117,,,0.5002,-0.0722
+Prop,CHI @ MIA,Pelle Larsson under 11.5 points,11.5,-109,,,0.4998,-0.0418
+Prop,CHI @ MIA,Ryan Conwell over 11.5 points,11.5,-104,,,0.4903,-0.0382
+Prop,CHI @ MIA,Ryan Conwell under 11.5 points,11.5,-122,,,0.5097,-0.0726
+Prop,CHI @ MIA,Giannis Antetokounmpo over 27.5 points,27.5,-118,,,0.5162,-0.0463
+Prop,CHI @ MIA,Giannis Antetokounmpo under 27.5 points,27.5,-108,,,0.4838,-0.0683
+Prop,CHI @ MIA,Klay Thompson over 14.5 points,14.5,-114,,,0.5021,-0.0574
+Prop,CHI @ MIA,Klay Thompson under 14.5 points,14.5,-112,,,0.4979,-0.0576
+Prop,CHI @ MIA,Bobby Portis over 8.5 points,8.5,-119,,,0.4864,-0.1048
+Prop,CHI @ MIA,Bobby Portis under 8.5 points,8.5,-107,,,0.5136,-0.0065
+Prop,DEN @ LAC,Brandon Ingram over 20.5 points,20.5,-115,,,0.4964,-0.0719
+Prop,DEN @ LAC,Brandon Ingram under 20.5 points,20.5,-111,,,0.5036,-0.0427
+Prop,DEN @ LAC,Isaiah Jackson over 7.5 points,7.5,-139,,,0.5327,-0.0840
+Prop,DEN @ LAC,Isaiah Jackson under 7.5 points,7.5,109,,,0.4673,-0.0234
+Prop,DEN @ LAC,Max Strus over 8.5 points,8.5,-121,,,0.4908,-0.1036
+Prop,DEN @ LAC,Max Strus under 8.5 points,8.5,-105,,,0.5092,-0.0058
+Prop,DEN @ LAC,Brook Lopez over 9.5 points,9.5,-111,,,0.4801,-0.0874
+Prop,DEN @ LAC,Brook Lopez under 9.5 points,9.5,-115,,,0.5199,-0.0280
+Prop,DEN @ LAC,Darius Garland over 18.5 points,18.5,-122,,,0.5106,-0.0709
+Prop,DEN @ LAC,Darius Garland under 18.5 points,18.5,-104,,,0.4894,-0.0400
+Prop,DEN @ LAC,Keaton Wagler over 11.5 points,11.5,-118,,,0.5145,-0.0494
+Prop,DEN @ LAC,Keaton Wagler under 11.5 points,11.5,-108,,,0.4855,-0.0650
+Prop,CHI @ MIA,Bam Adebayo over 20.5 points,20.5,-102,,,0.4812,-0.0470
+Prop,CHI @ MIA,Bam Adebayo under 20.5 points,20.5,-125,,,0.5188,-0.0662
+Prop,DEN @ LAC,Kobe Sanders over 8.5 points,8.5,-130,,,0.5033,-0.1095
+Prop,DEN @ LAC,Kobe Sanders under 8.5 points,8.5,102,,,0.4967,0.0032
+Prop,PHX @ MIN,Rudy Gobert over 8.5 points,8.5,-121,,,0.5141,-0.0611
+Prop,PHX @ MIN,Rudy Gobert under 8.5 points,8.5,-105,,,0.4859,-0.0513
+Prop,PHX @ MIN,Ayo Dosunmu over 18.5 points,18.5,-112,,,0.5041,-0.0459
+Prop,PHX @ MIN,Ayo Dosunmu under 18.5 points,18.5,-113,,,0.4959,-0.0652
+Prop,IND @ LAL,Matisse Thybulle over 5.5 points,5.5,-123,,,0.5000,-0.0935
+Prop,IND @ LAL,Matisse Thybulle under 5.5 points,5.5,-104,,,0.5000,-0.0193
+Prop,IND @ LAL,Walker Kessler over 10.5 points,10.5,-119,,,0.5182,-0.0463
+Prop,IND @ LAL,Walker Kessler under 10.5 points,10.5,-107,,,0.4818,-0.0680
+Prop,PHX @ MIN,Jaden McDaniels over 16.5 points,16.5,-122,,,0.5234,-0.0476
+Prop,PHX @ MIN,Jaden McDaniels under 16.5 points,16.5,-104,,,0.4766,-0.0651
+Prop,IND @ LAL,Austin Reaves over 23.5 points,23.5,-120,,,0.5218,-0.0434
+Prop,IND @ LAL,Austin Reaves under 23.5 points,23.5,-106,,,0.4782,-0.0706
+Prop,PHX @ MIN,LaMelo Ball over 20.5 points,20.5,-117,,,0.5056,-0.0623
+Prop,PHX @ MIN,LaMelo Ball under 20.5 points,20.5,-109,,,0.4944,-0.0520
+Prop,PHX @ MIN,Bones Hyland over 15.5 points,15.5,-103,,,0.4864,-0.0414
+Prop,PHX @ MIN,Bones Hyland under 15.5 points,15.5,-124,,,0.5136,-0.0722
+Prop,PHX @ MIN,Jonathan Kuminga over 14.5 points,14.5,-124,,,0.5237,-0.0540
+Prop,PHX @ MIN,Jonathan Kuminga under 14.5 points,14.5,-102,,,0.4763,-0.0567
+Prop,PHX @ MIN,Trey Lyles over 8.5 points,8.5,100,,,0.4743,-0.0514
+Prop,PHX @ MIN,Trey Lyles under 8.5 points,8.5,-127,,,0.5257,-0.0603
+Prop,IND @ LAL,Jake LaRavia over 6.5 points,6.5,101,,,0.4714,-0.0525
+Prop,IND @ LAL,Jake LaRavia under 6.5 points,6.5,-129,,,0.5286,-0.0616
+Prop,PHX @ MIN,Dillon Brooks over 20.5 points,20.5,-112,,,0.5076,-0.0392
+Prop,PHX @ MIN,Dillon Brooks under 20.5 points,20.5,-114,,,0.4924,-0.0757
+Prop,PHX @ MIN,Miles Bridges over 14.5 points,14.5,101,,,0.4795,-0.0362
+Prop,PHX @ MIN,Miles Bridges under 14.5 points,14.5,-128,,,0.5205,-0.0728
+Prop,MIL @ SA,Ousmane Dieng over 9.5 points,9.5,-113,,,0.4787,-0.0977
+Prop,MIL @ SA,Ousmane Dieng under 9.5 points,9.5,-112,,,0.5213,-0.0132
+Prop,MIL @ SA,Ryan Rollins over 16.5 points,16.5,-110,,,0.4856,-0.0729
+Prop,MIL @ SA,Ryan Rollins under 16.5 points,16.5,-116,,,0.5144,-0.0422
+Prop,PHX @ MIN,Khaman Maluach over 9.5 points,9.5,-104,,,0.4752,-0.0679
+Prop,PHX @ MIN,Khaman Maluach under 9.5 points,9.5,-123,,,0.5248,-0.0485
+Prop,PHX @ MIN,Devin Booker over 26.5 points,26.5,-117,,,0.5199,-0.0357
+Prop,PHX @ MIN,Devin Booker under 26.5 points,26.5,-109,,,0.4801,-0.0795
+Prop,PHX @ MIN,Dejounte Murray over 12.5 points,12.5,-109,,,0.5005,-0.0404
+Prop,PHX @ MIN,Dejounte Murray under 12.5 points,12.5,-117,,,0.4995,-0.0735
+Prop,MIL @ SA,Kyle Kuzma over 14.5 points,14.5,-104,,,0.4732,-0.0719
+Prop,MIL @ SA,Kyle Kuzma under 14.5 points,14.5,-123,,,0.5268,-0.0448
+Prop,PHX @ MIN,Jordan Goodwin over 9.5 points,9.5,102,,,0.4662,-0.0583
+Prop,PHX @ MIN,Jordan Goodwin under 9.5 points,9.5,-130,,,0.5338,-0.0556
+Prop,PHX @ MIN,Oso Ighodaro over 5.5 points,5.5,-102,,,0.4808,-0.0478
+Prop,PHX @ MIN,Oso Ighodaro under 5.5 points,5.5,-126,,,0.5192,-0.0687
+Prop,MIL @ SA,Brayden Burries over 16.5 points,16.5,-107,,,0.4755,-0.0800
+Prop,MIL @ SA,Brayden Burries under 16.5 points,16.5,-119,,,0.5245,-0.0348
+Prop,MIL @ SA,Kel'el Ware over 15.5 points,15.5,-101,,,0.4675,-0.0697
+Prop,MIL @ SA,Kel'el Ware under 15.5 points,15.5,-126,,,0.5325,-0.0449

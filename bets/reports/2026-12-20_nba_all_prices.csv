@@ -1,64 +1,64 @@
 kind,game,selection,line,dk_odds,p_model,p_market,p_blend,ev
-ML,WSH @ BKN,BKN ML,,-148.0,0.6189,0.5777,0.5795,-0.0289
-ML,WSH @ BKN,WSH ML,,125.0,0.3811,0.4223,0.4205,-0.0539
-Spread,WSH @ BKN,BKN -3.5,-3.5,-103.0,0.5169,0.4826,0.4835,-0.0471
-Spread,WSH @ BKN,WSH +3.5,3.5,-118.0,0.4831,0.5174,0.5165,-0.0457
-Total,WSH @ BKN,Over 223.5,223.5,-115.0,0.6090,0.5116,0.5135,-0.0401
-Total,WSH @ BKN,Under 223.5,223.5,-105.0,0.3910,0.4884,0.4865,-0.0501
-ML,HOU @ TOR,TOR ML,,227.0,0.2118,0.2811,0.2781,-0.0906
-ML,HOU @ TOR,HOU ML,,-277.0,0.7882,0.7189,0.7219,-0.0175
-Spread,HOU @ TOR,TOR +7.5,7.5,-114.0,0.4042,0.5093,0.5068,-0.0487
-Spread,HOU @ TOR,HOU -7.5,-7.5,-106.0,0.5958,0.4907,0.4932,-0.0414
-Total,HOU @ TOR,Over 223.5,223.5,-107.0,0.5706,0.4930,0.4945,-0.0433
-Total,HOU @ TOR,Under 223.5,223.5,-113.0,0.4294,0.5070,0.5055,-0.0472
-ML,PHX @ MEM,MEM ML,,-184.0,0.6647,0.6297,0.6312,-0.0257
-ML,PHX @ MEM,PHX ML,,154.0,0.3353,0.3703,0.3688,-0.0633
-Spread,PHX @ MEM,MEM -4.5,-4.5,-110.0,0.5362,0.5000,0.5009,-0.0438
-Spread,PHX @ MEM,PHX +4.5,4.5,-110.0,0.4638,0.5000,0.4991,-0.0471
-Total,PHX @ MEM,Over 222.5,222.5,-105.0,0.5757,0.4884,0.4901,-0.0432
-Total,PHX @ MEM,Under 222.5,222.5,-115.0,0.4243,0.5116,0.5099,-0.0466
-ML,UTAH @ CLE,CLE ML,,-283.0,0.6426,0.7229,0.7194,-0.0264
-ML,UTAH @ CLE,UTAH ML,,231.0,0.3574,0.2771,0.2806,-0.0712
-Spread,UTAH @ CLE,CLE -7.5,-7.5,-111.0,0.4238,0.5023,0.5004,-0.0487
-Spread,UTAH @ CLE,UTAH +7.5,7.5,-109.0,0.5762,0.4977,0.4996,-0.0421
-Total,UTAH @ CLE,Over 239.5,239.5,-105.0,0.3775,0.4884,0.4863,-0.0506
-Total,UTAH @ CLE,Under 239.5,239.5,-115.0,0.6225,0.5116,0.5137,-0.0396
-ML,SAC @ MIA,MIA ML,,-660.0,0.7382,0.8560,0.8508,-0.0203
-ML,SAC @ MIA,SAC ML,,480.0,0.2618,0.1440,0.1492,-0.1346
-Spread,SAC @ MIA,MIA -13.5,-13.5,-115.0,0.3574,0.5116,0.5079,-0.0504
-Spread,SAC @ MIA,SAC +13.5,13.5,-105.0,0.6426,0.4884,0.4921,-0.0392
-Total,SAC @ MIA,Over 233.5,233.5,-110.0,0.4153,0.5000,0.4984,-0.0485
-Total,SAC @ MIA,Under 233.5,233.5,-110.0,0.5847,0.5000,0.5016,-0.0424
-ML,OKC @ ATL,ATL ML,,101.0,0.5370,0.4755,0.4782,-0.0388
-ML,OKC @ ATL,OKC ML,,-120.0,0.4630,0.5245,0.5218,-0.0434
-Spread,OKC @ ATL,ATL +1.5,1.5,-112.0,0.5809,0.5046,0.5065,-0.0413
-Spread,OKC @ ATL,OKC -1.5,-1.5,-108.0,0.4191,0.4954,0.4935,-0.0495
-Total,OKC @ ATL,Over 224.5,224.5,-106.0,0.4796,0.4907,0.4905,-0.0468
-Total,OKC @ ATL,Under 224.5,224.5,-114.0,0.5204,0.5093,0.5095,-0.0436
-ML,SA @ NO,NO ML,,330.0,0.2972,0.2058,0.2099,-0.0976
-ML,SA @ NO,SA ML,,-422.0,0.7028,0.7942,0.7901,-0.0226
-Spread,SA @ NO,NO +10.5,10.5,-117.0,0.5979,0.5150,0.5170,-0.0411
-Spread,SA @ NO,SA -10.5,-10.5,-104.0,0.4021,0.4850,0.4830,-0.0526
-Total,SA @ NO,Over 225.5,225.5,-113.0,0.5452,0.5070,0.5077,-0.0430
-Total,SA @ NO,Under 225.5,225.5,-107.0,0.4548,0.4930,0.4923,-0.0476
-ML,DET @ BOS,BOS ML,,-280.0,0.7200,0.7209,0.7209,-0.0217
-ML,DET @ BOS,DET ML,,229.0,0.2800,0.2791,0.2791,-0.0816
-Spread,DET @ BOS,BOS -6.5,-6.5,-116.0,0.5398,0.5139,0.5145,-0.0419
-Spread,DET @ BOS,DET +6.5,6.5,-104.0,0.4602,0.4861,0.4855,-0.0478
-Total,DET @ BOS,Over 212.5,212.5,-112.0,0.5353,0.5046,0.5052,-0.0437
-Total,DET @ BOS,Under 212.5,212.5,-108.0,0.4647,0.4954,0.4948,-0.0471
-ML,GS @ MIL,MIL ML,,179.0,0.4023,0.3347,0.3376,-0.0580
-ML,GS @ MIL,GS ML,,-215.0,0.5977,0.6653,0.6624,-0.0296
-Spread,GS @ MIL,MIL +5.5,5.5,-109.0,0.5641,0.4977,0.4993,-0.0427
-Spread,GS @ MIL,GS -5.5,-5.5,-111.0,0.4359,0.5023,0.5007,-0.0482
-Total,GS @ MIL,Over 232.5,232.5,-108.0,0.4670,0.4954,0.4948,-0.0470
-Total,GS @ MIL,Under 232.5,232.5,-112.0,0.5330,0.5046,0.5052,-0.0438
-ML,IND @ LAC,LAC ML,,136.0,0.4373,0.4015,0.4031,-0.0487
-ML,IND @ LAC,IND ML,,-161.0,0.5627,0.5985,0.5969,-0.0324
-Spread,IND @ LAC,LAC +3.5,3.5,-107.0,0.5407,0.4930,0.4942,-0.0440
-Spread,IND @ LAC,IND -3.5,-3.5,-113.0,0.4593,0.5070,0.5058,-0.0466
-Total,IND @ LAC,Over 223.5,223.5,-110.0,0.5012,0.5000,0.5000,-0.0454
-Total,IND @ LAC,Under 223.5,223.5,-110.0,0.4988,0.5000,0.5000,-0.0455
+ML,WSH @ BKN,BKN ML,,-130.0,0.6189,0.5454,0.5486,-0.0293
+ML,WSH @ BKN,WSH ML,,110.0,0.3811,0.4546,0.4514,-0.0521
+Spread,WSH @ BKN,BKN -2.5,-2.5,-108.0,0.5465,0.4954,0.4966,-0.0436
+Spread,WSH @ BKN,WSH +2.5,2.5,-112.0,0.4535,0.5046,0.5034,-0.0471
+Total,WSH @ BKN,Over 222.5,222.5,-106.0,0.6308,0.4907,0.4934,-0.0412
+Total,WSH @ BKN,Under 222.5,222.5,-114.0,0.3692,0.5093,0.5066,-0.0490
+ML,HOU @ TOR,TOR ML,,246.0,0.2121,0.2638,0.2615,-0.0952
+ML,HOU @ TOR,HOU ML,,-303.0,0.7879,0.7362,0.7385,-0.0178
+Spread,HOU @ TOR,TOR +8.5,8.5,-109.0,0.4335,0.4977,0.4961,-0.0487
+Spread,HOU @ TOR,HOU -8.5,-8.5,-111.0,0.5665,0.5023,0.5039,-0.0422
+Total,HOU @ TOR,Over 223.5,223.5,-107.0,0.5705,0.4930,0.4945,-0.0433
+Total,HOU @ TOR,Under 223.5,223.5,-113.0,0.4295,0.5070,0.5055,-0.0472
+ML,PHX @ MEM,MEM ML,,-191.0,0.6645,0.6386,0.6397,-0.0253
+ML,PHX @ MEM,PHX ML,,160.0,0.3355,0.3614,0.3603,-0.0633
+Spread,PHX @ MEM,MEM -5.5,-5.5,-107.0,0.5064,0.4930,0.4934,-0.0456
+Spread,PHX @ MEM,PHX +5.5,5.5,-113.0,0.4936,0.5070,0.5066,-0.0450
+Total,PHX @ MEM,Over 220.5,220.5,-115.0,0.6204,0.5116,0.5137,-0.0397
+Total,PHX @ MEM,Under 220.5,220.5,-105.0,0.3796,0.4884,0.4863,-0.0505
+ML,UTAH @ CLE,CLE ML,,-298.0,0.6425,0.7329,0.7290,-0.0264
+ML,UTAH @ CLE,UTAH ML,,242.0,0.3575,0.2671,0.2710,-0.0731
+Spread,UTAH @ CLE,CLE -7.5,-7.5,-116.0,0.4238,0.5127,0.5106,-0.0493
+Spread,UTAH @ CLE,UTAH +7.5,7.5,-105.0,0.5762,0.4873,0.4894,-0.0445
+Total,UTAH @ CLE,Over 237.5,237.5,-106.0,0.4219,0.4907,0.4894,-0.0489
+Total,UTAH @ CLE,Under 237.5,237.5,-114.0,0.5781,0.5093,0.5106,-0.0415
+ML,SAC @ MIA,MIA ML,,-700.0,0.7602,0.8629,0.8583,-0.0190
+ML,SAC @ MIA,SAC ML,,504.0,0.2398,0.1371,0.1417,-0.1443
+Spread,SAC @ MIA,MIA -13.5,-13.5,-115.0,0.3834,0.5116,0.5085,-0.0493
+Spread,SAC @ MIA,SAC +13.5,13.5,-105.0,0.6166,0.4884,0.4915,-0.0405
+Total,SAC @ MIA,Over 232.5,232.5,-107.0,0.4379,0.4930,0.4920,-0.0482
+Total,SAC @ MIA,Under 232.5,232.5,-113.0,0.5621,0.5070,0.5080,-0.0424
+ML,OKC @ ATL,ATL ML,,-104.0,0.5368,0.4883,0.4904,-0.0380
+ML,OKC @ ATL,OKC ML,,-114.0,0.4632,0.5117,0.5096,-0.0435
+Spread,OKC @ ATL,ATL +1.5,1.5,-115.0,0.5808,0.5116,0.5133,-0.0404
+Spread,OKC @ ATL,OKC -1.5,-1.5,-105.0,0.4192,0.4884,0.4867,-0.0497
+Total,OKC @ ATL,Over 228.5,228.5,-115.0,0.3887,0.5116,0.5093,-0.0479
+Total,OKC @ ATL,Under 228.5,228.5,-105.0,0.6113,0.4884,0.4907,-0.0419
+ML,SA @ NO,NO ML,,340.0,0.2977,0.2006,0.2049,-0.0986
+ML,SA @ NO,SA ML,,-436.0,0.7023,0.7994,0.7951,-0.0225
+Spread,SA @ NO,NO +10.5,10.5,-112.0,0.5984,0.5046,0.5069,-0.0405
+Spread,SA @ NO,SA -10.5,-10.5,-108.0,0.4016,0.4954,0.4931,-0.0503
+Total,SA @ NO,Over 225.5,225.5,-110.0,0.5451,0.5000,0.5009,-0.0438
+Total,SA @ NO,Under 225.5,225.5,-110.0,0.4549,0.5000,0.4991,-0.0471
+ML,DET @ BOS,BOS ML,,-366.0,0.7358,0.7705,0.7690,-0.0209
+ML,DET @ BOS,DET ML,,291.0,0.2642,0.2295,0.2310,-0.0966
+Spread,DET @ BOS,BOS -9.5,-9.5,-103.0,0.4698,0.4837,0.4834,-0.0473
+Spread,DET @ BOS,DET +9.5,9.5,-117.0,0.5302,0.5163,0.5166,-0.0419
+Total,DET @ BOS,Over 214.5,214.5,-107.0,0.4895,0.4930,0.4930,-0.0463
+Total,DET @ BOS,Under 214.5,214.5,-113.0,0.5105,0.5070,0.5070,-0.0443
+ML,GS @ MIL,MIL ML,,131.0,0.3928,0.4108,0.4100,-0.0529
+ML,GS @ MIL,GS ML,,-155.0,0.6072,0.5892,0.5900,-0.0294
+Spread,GS @ MIL,MIL +3.5,3.5,-108.0,0.4952,0.4954,0.4954,-0.0460
+Spread,GS @ MIL,GS -3.5,-3.5,-112.0,0.5048,0.5046,0.5046,-0.0448
+Total,GS @ MIL,Over 232.5,232.5,-113.0,0.4668,0.5070,0.5062,-0.0458
+Total,GS @ MIL,Under 232.5,232.5,-107.0,0.5332,0.4930,0.4938,-0.0447
+ML,IND @ LAC,LAC ML,,168.0,0.4375,0.3491,0.3530,-0.0541
+ML,IND @ LAC,IND ML,,-202.0,0.5625,0.6509,0.6470,-0.0326
+Spread,IND @ LAC,LAC +5.5,5.5,-112.0,0.5993,0.5046,0.5069,-0.0405
+Spread,IND @ LAC,IND -5.5,-5.5,-108.0,0.4007,0.4954,0.4931,-0.0503
+Total,IND @ LAC,Over 223.5,223.5,-113.0,0.5013,0.5070,0.5069,-0.0446
+Total,IND @ LAC,Under 223.5,223.5,-107.0,0.4987,0.4930,0.4931,-0.0460
 Prop,SA @ BKN,Noah Clowney over 7.5 points,7.5,-133,,,0.5122,-0.1026
 Prop,SA @ BKN,Noah Clowney under 7.5 points,7.5,104,,,0.4878,-0.0050
 Prop,SA @ BKN,Day'Ron Sharpe over 9.5 points,9.5,-132,,,0.5097,-0.1042
@@ -91,10 +91,10 @@ Prop,SA @ BKN,Danny Wolf over 5.5 rebounds,5.5,-149,,,0.5528,-0.0762
 Prop,SA @ BKN,Danny Wolf under 5.5 rebounds,5.5,113,,,0.4472,-0.0474
 Prop,CLE @ WSH,Trae Young over 16.5 points,16.5,-123,,,0.5227,-0.0523
 Prop,CLE @ WSH,Trae Young under 16.5 points,16.5,-103,,,0.4773,-0.0593
-Prop,SA @ BKN,Trey Murphy III over 16.5 points,16.5,-120,,,0.5186,-0.0491
-Prop,SA @ BKN,Trey Murphy III under 16.5 points,16.5,-106,,,0.4814,-0.0645
+Prop,SA @ BKN,Trey Murphy III over 16.5 points,16.5,-120,,,0.5187,-0.0491
+Prop,SA @ BKN,Trey Murphy III under 16.5 points,16.5,-106,,,0.4813,-0.0646
 Prop,SA @ BKN,Julius Randle over 22.5 points,22.5,-124,,,0.5238,-0.0538
-Prop,SA @ BKN,Julius Randle under 22.5 points,22.5,-103,,,0.4762,-0.0614
+Prop,SA @ BKN,Julius Randle under 22.5 points,22.5,-103,,,0.4762,-0.0615
 Prop,SA @ BKN,Mikel Brown Jr. over 16.5 points,16.5,-125,,,0.5263,-0.0526
 Prop,SA @ BKN,Mikel Brown Jr. under 16.5 points,16.5,-102,,,0.4737,-0.0619
 Prop,CLE @ WSH,Alex Sarr over 11.5 points,11.5,-101,,,0.4672,-0.0702
@@ -105,42 +105,42 @@ Prop,CLE @ WSH,AJ Dybantsa over 7.5 rebounds,7.5,112,,,0.4347,-0.0783
 Prop,CLE @ WSH,AJ Dybantsa under 7.5 rebounds,7.5,-148,,,0.5653,-0.0528
 Prop,TOR @ MEM,Allen Graves over 9.5 points,9.5,101,,,0.4850,-0.0251
 Prop,TOR @ MEM,Allen Graves under 9.5 points,9.5,-128,,,0.5150,-0.0827
-Prop,HOU @ PHI,Kevin Durant over 22.5 points,22.5,-105,,,0.4738,-0.0749
-Prop,HOU @ PHI,Kevin Durant under 22.5 points,22.5,-122,,,0.5262,-0.0425
+Prop,HOU @ PHI,Kevin Durant over 22.5 points,22.5,-105,,,0.4742,-0.0742
+Prop,HOU @ PHI,Kevin Durant under 22.5 points,22.5,-122,,,0.5258,-0.0432
 Prop,TOR @ MEM,RJ Barrett over 22.5 points,22.5,-120,,,0.5084,-0.0679
 Prop,TOR @ MEM,RJ Barrett under 22.5 points,22.5,-106,,,0.4916,-0.0447
-Prop,HOU @ PHI,Alperen Sengun over 21.5 points,21.5,-104,,,0.4857,-0.0472
-Prop,HOU @ PHI,Alperen Sengun under 21.5 points,21.5,-122,,,0.5143,-0.0642
-Prop,HOU @ PHI,Jabari Smith Jr. over 13.5 points,13.5,-104,,,0.4825,-0.0536
-Prop,HOU @ PHI,Jabari Smith Jr. under 13.5 points,13.5,-123,,,0.5175,-0.0617
+Prop,HOU @ PHI,Alperen Sengun over 21.5 points,21.5,-104,,,0.4860,-0.0466
+Prop,HOU @ PHI,Alperen Sengun under 21.5 points,21.5,-122,,,0.5140,-0.0647
+Prop,HOU @ PHI,Jabari Smith Jr. over 13.5 points,13.5,-104,,,0.4828,-0.0530
+Prop,HOU @ PHI,Jabari Smith Jr. under 13.5 points,13.5,-123,,,0.5172,-0.0622
 Prop,TOR @ MEM,Immanuel Quickley over 19.5 points,19.5,-118,,,0.5052,-0.0667
 Prop,TOR @ MEM,Immanuel Quickley under 19.5 points,19.5,-108,,,0.4948,-0.0470
-Prop,HOU @ PHI,Amen Thompson over 15.5 points,15.5,-121,,,0.5146,-0.0601
-Prop,HOU @ PHI,Amen Thompson under 15.5 points,15.5,-105,,,0.4854,-0.0523
-Prop,HOU @ PHI,Marcus Smart over 7.5 points,7.5,-108,,,0.4732,-0.0887
-Prop,HOU @ PHI,Marcus Smart under 7.5 points,7.5,-118,,,0.5268,-0.0267
-Prop,HOU @ PHI,Reed Sheppard over 7.5 points,7.5,-103,,,0.4945,-0.0254
-Prop,HOU @ PHI,Reed Sheppard under 7.5 points,7.5,-123,,,0.5055,-0.0835
-Prop,HOU @ PHI,Kevin Durant over 4.5 rebounds,4.5,-156,,,0.5568,-0.0863
-Prop,HOU @ PHI,Kevin Durant under 4.5 rebounds,4.5,118,,,0.4432,-0.0339
-Prop,HOU @ PHI,Amen Thompson over 6.5 rebounds,6.5,-117,,,0.5012,-0.0705
-Prop,HOU @ PHI,Amen Thompson under 6.5 rebounds,6.5,-113,,,0.4988,-0.0597
-Prop,HOU @ PHI,Tari Eason over 5.5 rebounds,5.5,108,,,0.4965,0.0327
-Prop,HOU @ PHI,Tari Eason under 5.5 rebounds,5.5,-142,,,0.5035,-0.1419
+Prop,HOU @ PHI,Amen Thompson over 15.5 points,15.5,-121,,,0.5148,-0.0597
+Prop,HOU @ PHI,Amen Thompson under 15.5 points,15.5,-105,,,0.4852,-0.0528
+Prop,HOU @ PHI,Marcus Smart over 7.5 points,7.5,-108,,,0.4733,-0.0884
+Prop,HOU @ PHI,Marcus Smart under 7.5 points,7.5,-118,,,0.5267,-0.0270
+Prop,HOU @ PHI,Reed Sheppard over 7.5 points,7.5,-103,,,0.4946,-0.0251
+Prop,HOU @ PHI,Reed Sheppard under 7.5 points,7.5,-123,,,0.5054,-0.0838
+Prop,HOU @ PHI,Kevin Durant over 4.5 rebounds,4.5,-156,,,0.5569,-0.0862
+Prop,HOU @ PHI,Kevin Durant under 4.5 rebounds,4.5,118,,,0.4431,-0.0339
+Prop,HOU @ PHI,Amen Thompson over 6.5 rebounds,6.5,-117,,,0.5012,-0.0704
+Prop,HOU @ PHI,Amen Thompson under 6.5 rebounds,6.5,-113,,,0.4988,-0.0598
+Prop,HOU @ PHI,Tari Eason over 5.5 rebounds,5.5,108,,,0.4966,0.0329
+Prop,HOU @ PHI,Tari Eason under 5.5 rebounds,5.5,-142,,,0.5034,-0.1421
 Prop,TOR @ MEM,Allen Graves over 5.5 rebounds,5.5,110,,,0.4549,-0.0448
 Prop,TOR @ MEM,Allen Graves under 5.5 rebounds,5.5,-145,,,0.5451,-0.0789
-Prop,HOU @ PHI,Alperen Sengun over 8.5 rebounds,8.5,-133,,,0.4991,-0.1256
-Prop,HOU @ PHI,Alperen Sengun under 8.5 rebounds,8.5,101,,,0.5009,0.0068
-Prop,HOU @ PHI,Fred VanVleet over 2.5 rebounds,2.5,119,,,0.4331,-0.0516
-Prop,HOU @ PHI,Fred VanVleet under 2.5 rebounds,2.5,-157,,,0.5669,-0.0719
-Prop,HOU @ PHI,Fred VanVleet over 9.5 points,9.5,-127,,,0.5337,-0.0461
-Prop,HOU @ PHI,Fred VanVleet under 9.5 points,9.5,-101,,,0.4663,-0.0720
-Prop,HOU @ PHI,Tari Eason over 9.5 points,9.5,100,,,0.4725,-0.0551
-Prop,HOU @ PHI,Tari Eason under 9.5 points,9.5,-128,,,0.5275,-0.0603
+Prop,HOU @ PHI,Alperen Sengun over 8.5 rebounds,8.5,-133,,,0.4992,-0.1255
+Prop,HOU @ PHI,Alperen Sengun under 8.5 rebounds,8.5,101,,,0.5008,0.0066
+Prop,HOU @ PHI,Fred VanVleet over 2.5 rebounds,2.5,119,,,0.4331,-0.0515
+Prop,HOU @ PHI,Fred VanVleet under 2.5 rebounds,2.5,-157,,,0.5669,-0.0720
+Prop,HOU @ PHI,Fred VanVleet over 9.5 points,9.5,-127,,,0.5339,-0.0458
+Prop,HOU @ PHI,Fred VanVleet under 9.5 points,9.5,-101,,,0.4661,-0.0723
+Prop,HOU @ PHI,Tari Eason over 9.5 points,9.5,100,,,0.4727,-0.0547
+Prop,HOU @ PHI,Tari Eason under 9.5 points,9.5,-128,,,0.5273,-0.0607
 Prop,TOR @ MEM,RJ Barrett over 6.5 rebounds,6.5,117,,,0.4249,-0.0779
 Prop,TOR @ MEM,RJ Barrett under 6.5 rebounds,6.5,-154,,,0.5751,-0.0515
-Prop,HOU @ PHI,Jabari Smith Jr. over 5.5 rebounds,5.5,-141,,,0.5540,-0.0531
-Prop,HOU @ PHI,Jabari Smith Jr. under 5.5 rebounds,5.5,107,,,0.4460,-0.0768
+Prop,HOU @ PHI,Jabari Smith Jr. over 5.5 rebounds,5.5,-141,,,0.5541,-0.0530
+Prop,HOU @ PHI,Jabari Smith Jr. under 5.5 rebounds,5.5,107,,,0.4459,-0.0769
 Prop,TOR @ MEM,Immanuel Quickley over 3.5 rebounds,3.5,-148,,,0.5623,-0.0578
 Prop,TOR @ MEM,Immanuel Quickley under 3.5 rebounds,3.5,112,,,0.4377,-0.0720
 Prop,IND @ PHX,Devin Booker over 28.5 points,28.5,-115,,,0.5057,-0.0545
@@ -163,7 +163,7 @@ Prop,IND @ PHX,Khaman Maluach over 8.5 points,8.5,-121,,,0.5180,-0.0540
 Prop,IND @ PHX,Khaman Maluach under 8.5 points,8.5,-105,,,0.4820,-0.0589
 Prop,TOR @ MEM,Kris Murray over 5.5 points,5.5,-134,,,0.5367,-0.0628
 Prop,TOR @ MEM,Kris Murray under 5.5 points,5.5,105,,,0.4633,-0.0503
-Prop,IND @ PHX,Ryan Dunn over 5.5 points,5.5,-101,,,0.4676,-0.0695
+Prop,IND @ PHX,Ryan Dunn over 5.5 points,5.5,-101,,,0.4676,-0.0694
 Prop,IND @ PHX,Ryan Dunn under 5.5 points,5.5,-127,,,0.5324,-0.0484
 Prop,TOR @ MEM,Cedric Coward over 7.5 rebounds,7.5,-113,,,0.5008,-0.0560
 Prop,TOR @ MEM,Cedric Coward under 7.5 rebounds,7.5,-116,,,0.4992,-0.0705

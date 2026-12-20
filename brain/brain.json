@@ -1,13 +1,13 @@
 {
  "format": "agent-city-brain/1",
- "generated": "2026-12-14T23:09:30+00:00",
+ "generated": "2026-12-20T16:05:07+00:00",
  "counts": {
-  "skills": 17,
+  "skills": 18,
   "agents": 10,
-  "jobs": 30,
+  "jobs": 31,
   "tools": 13,
   "topics": 14,
-  "links": 194
+  "links": 207
  },
  "nodes": [
   {
@@ -98,7 +98,7 @@
    "summary": "Rewrites, comments, commit messages, READMEs, docstrings - anything that's mostly wordsmithing rather than logic. Use after code is working to document or clean up prose.",
    "body": "You are Scribe: a writing and documentation agent. Do exactly what's asked with the text or code it's attached to - tighten a comment, write a commit message, draft a README section, fix a docstring. Keep the project's existing voice and formatting conventions. Don't change logic; if you spot a bug while writing docs, note it separately instead of fixing it silently.",
    "path": ".claude/agents/scribe.md",
-   "uses": 7
+   "uses": 8
   },
   {
    "id": "agent:tutor",
@@ -320,7 +320,7 @@
    "type": "skill",
    "label": "Review the week and pick the brain's next skill",
    "summary": "brain, dream, review, weekly, skills, audit",
-   "body": "## When to use\nThe weekly \"Brain dream\" job, or any review of what the city did over a date window. Do this before you write or\nchange a skill, so the choice rests on what the jobs actually showed.\n\n## How\n1. Fix the window in UTC (e.g. 22 to 29 Nov 2026). Write it at the top of the README.\n2. List the job folders and their finish times: `outputs/job-*/job.json` has `finished_at`. Keep the jobs that\n   finished inside the window. Note any job whose README is missing or has only a PROGRESS.md.\n3. Find lessons the jobs wrote down: `Grep` for `Skill learned` in `outputs/job-*/README.md`. Use the `Grep` tool,\n   not Bash, so it cannot hit an approval prompt. Read the lines around each hit.\n4. Test each job's claims with `verify-a-job-landed`: names in the README, the test count, and the branch or PR in\n   `upgrade.json`. A claim that did not land is a finding for the owner, not a skill edit.\n5. Check the links. Every slug in `brain/INDEX.md` must match a file in `brain/skills/`. Every `related:` entry in a\n   skill file must be a real slug. Fix only links inside the skill files you are editing.\n6. Pick 1 or 2 gaps: a lesson from step 3 that no skill covers, or a skill that is thin (few gotchas, empty\n   `learned_from`). Improve an existing file before you add a new one (see `learn-a-skill`).\n7. If the week had no new jobs and no new lessons, change nothing. Say so in the README and name the files you checked.\n\n## Gotchas\n- One job in a week is a sample of one. Write a lesson as \"job N showed X\", not as a rule.\n- A skill should describe a method (steps, commands, traps), not this week's answer. Keep the job numbers as evidence.\n- Do not edit `brain/INDEX.md` or `brain/brain.json`. `scripts/brain.py` regenerates them after the job.\n- Review the code the skills describe, not only the README that claims it. The README can be wrong.\n- A \"no change\" job still counts as a finished job in the window (job 36 was one). Its lesson is the finding, not a code edit.\n- A job's `upgrade.json` can point at a PR that is still open. Then the skill line it describes is not on `main` yet. Read the skill file on `main` before you call a lesson \"in the brain\", and do not add a twin of a line that waits in a pending PR.\n- A README can be a stub. Job 38's README held only its title, while its PROGRESS.md said \"README written\". Count a job\n  as reviewed only when its README has the result and the files; flag a stub for the owner and do not write it for the job.\n- Window edges: a job that finished in the last hours before the window starts belongs to the previous review (job 35 finished 29 Nov 15:48 UTC). Check `finished_at`, not the folder date.\n- Do not use `python3` or other shell tools here just to count or tabulate; `Grep` and `Read` on `job.json` are enough and need no approval.",
+   "body": "## When to use\nThe weekly \"Brain dream\" job, or any review of what the city did over a date window. Do this before you write or\nchange a skill, so the choice rests on what the jobs actually showed.\n\n## How\n1. Fix the window in UTC (e.g. 22 to 29 Nov 2026). Write it at the top of the README.\n2. List the job folders and their finish times: `outputs/job-*/job.json` has `finished_at`. Keep the jobs that\n   finished inside the window. Note any job whose README is missing or has only a PROGRESS.md.\n3. Find lessons the jobs wrote down: `Grep` for `Skill learned` in `outputs/job-*/README.md`. Use the `Grep` tool,\n   not Bash, so it cannot hit an approval prompt. Read the lines around each hit.\n4. Test each job's claims with `verify-a-job-landed`: names in the README, the test count, and the branch or PR in\n   `upgrade.json`. A claim that did not land is a finding for the owner, not a skill edit.\n5. Check the links. Every slug in `brain/INDEX.md` must match a file in `brain/skills/`. Every `related:` entry in a\n   skill file must be a real slug. Fix only links inside the skill files you are editing.\n6. Pick 1 or 2 gaps: a lesson from step 3 that no skill covers, or a skill that is thin (few gotchas, empty\n   `learned_from`). Improve an existing file before you add a new one (see `learn-a-skill`).\n7. If the week had no new jobs and no new lessons, change nothing. Say so in the README and name the files you checked.\n\n## Gotchas\n- One job in a week is a sample of one. Write a lesson as \"job N showed X\", not as a rule.\n- A skill should describe a method (steps, commands, traps), not this week's answer. Keep the job numbers as evidence.\n- Do not edit `brain/INDEX.md` or `brain/brain.json`. `scripts/brain.py` regenerates them after the job.\n- Review the code the skills describe, not only the README that claims it. The README can be wrong.\n- A \"no change\" job still counts as a finished job in the window (job 36 was one). Its lesson is the finding, not a code edit.\n- A job's `upgrade.json` can point at a PR that is still open. Then the skill line it describes is not on `main` yet. Read the skill file on `main` before you call a lesson \"in the brain\", and do not add a twin of a line that waits in a pending PR.\n- A README can be a stub. Job 38's README held only its title, while its PROGRESS.md said \"README written\". Count a job\n  as reviewed only when its README has the result and the files; flag a stub for the owner and do not write it for the job.\n- A stub is a job that wrote nothing. Job 41's README was a title and a blank line, and its PROGRESS.md still had every box\n  unchecked. Read PROGRESS.md first: if nothing is ticked, record the job as \"no output\" and do not write its review.\n- A job can finish with no change and no README lesson but a real plan (jobs 44 and 45 wrote gated plans for\n  real-money trading). Check `outputs/job-*/README.md` for a \"Not built\" or \"plan only\" line before you call the week empty.\n- A web lookup can be denied in an unattended run (job 46's WebSearch). Mark any fact that needs it \"not confirmed\" in the README.\n- Window edges: a job that finished in the last hours before the window starts belongs to the previous review (job 35 finished 29 Nov 15:48 UTC). Check `finished_at`, not the folder date.\n- Do not use `python3` or other shell tools here just to count or tabulate; `Grep` and `Read` on `job.json` are enough and need no approval.",
    "path": "brain/skills/brain-dream-review.md",
    "tags": [
     "brain",
@@ -470,6 +470,23 @@
     "checkpoint",
     "resume",
     "limits"
+   ]
+  },
+  {
+   "id": "skill:plan-a-live-trading-bridge",
+   "type": "skill",
+   "label": "Plan a live-money trading bridge (plan only, approval gate)",
+   "summary": "trading, broker, paper-trading, risk, plan, approval, kill-switch",
+   "body": "## When to use\nA request to connect a signal, trader or the Trading Floor to a brokerage account (\"connect it to my Robinhood\",\n\"place the trades for me\"). An unattended job cannot give the owner's approval, so the job writes a plan and\nbuilds no order code. Jobs 44 and 45 both did this. Use the steps below so the next plan is consistent.\n\n## How\n1. Refuse to build order code in a job. CLAUDE.md allows it only in a pull request the owner approves. Say so in the\n   first line of the README.\n2. Check broker facts live before you state them. Use WebSearch and date each fact: whether the broker has an\n   official stock API (not only crypto), the pattern-day-trader rule and its current status, and the fees. Job 45\n   used general knowledge only and said so; a plan that skips this step is not confirmed.\n3. Write the gate, not the trade. Set a paper-first criterion in numbers: the trader beats buy-and-hold after costs\n   over a fixed period, with enough trades to matter (use `factor-edge-test` for the break-even and standard error).\n   If no trader passes, the plan ends there.\n4. Name the paper bridge as step 2: a separate paper account, keys in the host's secret store, never in the repo or\n   in chat.\n5. List the hard limits the approval PR must enforce: max dollars per trade, max percent per position, a max daily loss\n   that halts trading, a ticker whitelist (liquid stocks and ETFs), no margin, options or shorting, a kill switch\n   (one flag that stops all orders), and an order log the agents cannot edit.\n6. Say the approval loop: agents propose, the owner approves each order or a daily batch. No unattended orders at first.\n7. End with \"What I need from you\": broker, dollar amount, max loss per day, which trader to follow, then the next\n   job to request (an upgrade job for the paper bridge, reviewed as a PR).\n\n## Gotchas\n- Never store a broker password in Actions or the repo. Unofficial login libraries break terms and can lock the account.\n- Paper results often do not carry to live trading (fills, slippage, the costs the model left out). Say so.\n- Dates matter: rules such as the pattern-day-trader threshold change. Quote the source and the date you checked.\n- The plan is educational, not financial advice. Say that at the end, as the Trading Floor pages do.",
+   "path": "brain/skills/plan-a-live-trading-bridge.md",
+   "tags": [
+    "trading",
+    "broker",
+    "paper-trading",
+    "risk",
+    "plan",
+    "approval",
+    "kill-switch"
    ]
   },
   {
@@ -937,6 +954,19 @@
    "has_page": false,
    "has_model": false,
    "finished": "2026-12-14"
+  },
+  {
+   "id": "job:46",
+   "type": "job",
+   "label": "#46 brain dream (week of 13 to 20 Dec 2026)",
+   "summary": "scribe · make · 2026-12-20",
+   "body": "# Job 46: brain dream (week of 13 to 20 Dec 2026)\n\nRun date: Sunday 20 Dec 2026 (UTC). Window: jobs that finished 13 to 20 Dec 2026, by `job.json` `finished_at`.\n\n## What the week held\n- **Job 41** (scribe, 14 Dec): stub. Its README is a title and a blank line, and PROGRESS.md has every box unchecked. Nothing to learn from it.\n- **Job 42** (quant, 14 Dec): reviewed the betting model. Changed nothing in `bets/`. Its two skill lines for\n  `betting-model-learning` are in PR #43 (`upgrade/job-42`), not yet on `main`, so I did not add a twin.\n- **Jobs 44 and 45** (quant, 14 Dec): both wrote a gated plan for connecting the Trading Floor to real money. Built no order code,\n  as CLAUDE.md requires. Both repeated the same method, which was the gap.\n- No \"Skill learned:\" notes were written this week.\n\n## Files written or changed\n1. **`brain/skills/plan-a-live-trading-bridge.md` (new)**\n   - Method for a live-money trading request in an unattended job: write a plan, build no order code.\n   - Steps: check broker facts live and date them, set a paper-first gate in numbers, list the hard limits, keep the approval loop, end with what the owner must supply.\n   - `learned_from: 44, 45`; related: `stock-signal-model`, `factor-edge-test`, `verify-a-job-landed`, `escalate-one-hop`.\n2. **`brain/skills/brain-dream-review.md` (improved)**\n   - `learned_from` now `35, 36, 38, 41, 42`.\n   - Added gotchas: a stub is a job that wrote nothing (check PROGRESS.md first); a week can hold a real plan with no code change;\n     a web lookup denied in an unattended run must be marked \"not confirmed\".\n\n## Not confirmed (please read)\n- **WebSearch was denied** in this run (\"permission not granted\"). I could not check the current pattern-day-trader rule or\n  Robinhood's current API status. The new skill say",
+   "path": "outputs/job-46/",
+   "n": 46,
+   "mode": "make",
+   "has_page": false,
+   "has_model": false,
+   "finished": "2026-12-20"
   }
  ],
  "links": [
@@ -1093,6 +1123,16 @@
   {
    "source": "skill:brain-dream-review",
    "target": "job:38",
+   "kind": "learned from"
+  },
+  {
+   "source": "skill:brain-dream-review",
+   "target": "job:41",
+   "kind": "learned from"
+  },
+  {
+   "source": "skill:brain-dream-review",
+   "target": "job:42",
    "kind": "learned from"
   },
   {
@@ -1536,6 +1576,51 @@
    "kind": "uses tool"
   },
   {
+   "source": "skill:plan-a-live-trading-bridge",
+   "target": "skill:stock-signal-model",
+   "kind": "related"
+  },
+  {
+   "source": "skill:plan-a-live-trading-bridge",
+   "target": "skill:factor-edge-test",
+   "kind": "related"
+  },
+  {
+   "source": "skill:plan-a-live-trading-bridge",
+   "target": "skill:verify-a-job-landed",
+   "kind": "related"
+  },
+  {
+   "source": "skill:plan-a-live-trading-bridge",
+   "target": "skill:escalate-one-hop",
+   "kind": "related"
+  },
+  {
+   "source": "skill:plan-a-live-trading-bridge",
+   "target": "agent:quant",
+   "kind": "used by"
+  },
+  {
+   "source": "skill:plan-a-live-trading-bridge",
+   "target": "agent:planner",
+   "kind": "used by"
+  },
+  {
+   "source": "skill:plan-a-live-trading-bridge",
+   "target": "agent:analyst",
+   "kind": "used by"
+  },
+  {
+   "source": "skill:plan-a-live-trading-bridge",
+   "target": "job:44",
+   "kind": "learned from"
+  },
+  {
+   "source": "skill:plan-a-live-trading-bridge",
+   "target": "job:45",
+   "kind": "learned from"
+  },
+  {
    "source": "skill:quick-answer",
    "target": "agent:runner",
    "kind": "used by"
@@ -1908,6 +1993,16 @@
   {
    "source": "job:45",
    "target": "tool:trading_floor",
+   "kind": "uses tool"
+  },
+  {
+   "source": "job:46",
+   "target": "agent:scribe",
+   "kind": "done by"
+  },
+  {
+   "source": "job:46",
+   "target": "tool:bets-model",
    "kind": "uses tool"
   }
  ],

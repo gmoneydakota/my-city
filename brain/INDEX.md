@@ -16,6 +16,7 @@ you start. If you work out something reusable that isn't here, add a skill (see 
 - learn-a-skill: Teach the brain a new skill [brain, memory, learning, skills, meta] (agents: analyst, cad, coder, forge, planner, quant, runner, scout, scribe, tutor)
 - mcp-connector: Build an MCP connector [mcp, connector, server, api, typescript, security] (agents: forge, scout)
 - pause-and-resume: Survive a usage limit mid-job [progress, checkpoint, resume, limits] (agents: analyst, cad, coder, forge, quant)
+- plan-a-live-trading-bridge: Plan a live-money trading bridge (plan only, approval gate) [trading, broker, paper-trading, risk, plan, approval, kill-switch] (agents: analyst, planner, quant)
 - quick-answer: Give a quick, exact answer [math, answer, lookup] (agents: runner)
 - secure-public-fetch: Fetch user-given public URLs safely [security, fetch, ssrf, dns, redirects, mcp] (agents: coder, forge)
 - static-job-page: Ship an app as a static page [web, html, app, game, dashboard, github-pages] (agents: coder, quant)
@@ -38,7 +39,6 @@ you start. If you work out something reusable that isn't here, add a skill (see 
 - watchlist.json: Tickers the free daily market scan follows
 
 ## Recent jobs (outputs/job-N/)
-- #29 Job #29 (scribe · make · 2026-11-15)
 - #30 weekly betting-model self-improvement (16 Nov 2026) (quant · upgrade · 2026-11-16)
 - #32 Brain dream (week of 15 to 22 Nov 2026) (scribe · make · 2026-11-22)
 - #33 weekly betting-model self-improvement (data as of 2026-11-23, graded 2026-10-31..11-22) (quant · upgrade · 2026-11-23)
@@ -50,3 +50,4 @@ you start. If you work out something reusable that isn't here, add a skill (see 
 - #42 weekly betting-model review (data as of 2026-12-14) (quant · upgrade · 2026-12-14)
 - #44 connecting the Trading Floor to real money (plan only, nothing built) (quant · make · 2026-12-14)
 - #45 connecting the Trading Floor to real money (Robinhood) (quant · make · 2026-12-14)
+- #46 brain dream (week of 13 to 20 Dec 2026) (scribe · make · 2026-12-20)

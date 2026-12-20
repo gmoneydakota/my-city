@@ -1229,21 +1229,21 @@
       "Not enough finished games yet to change anything. Still collecting results."
     ],
     "scoreboard": {
-      "graded_bets": 16496,
-      "graded_projections": 24104,
+      "graded_bets": 16594,
+      "graded_projections": 24269,
       "model_leans": {
-        "w": 448,
-        "l": 552,
+        "w": 449,
+        "l": 553,
         "p": 0,
-        "hit_rate": 0.448,
-        "roi_per_bet": -0.0463
+        "hit_rate": 0.4481,
+        "roi_per_bet": -0.0462
       },
       "strong_leans": {
-        "w": 253,
+        "w": 254,
         "l": 403,
         "p": 0,
-        "hit_rate": 0.3857,
-        "roi_per_bet": -0.1332
+        "hit_rate": 0.3866,
+        "roi_per_bet": -0.1315
       }
     }
   }

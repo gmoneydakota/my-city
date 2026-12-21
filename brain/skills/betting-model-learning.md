@@ -2,7 +2,7 @@
 title: Improve the self-learning betting model
 tags: bets, nfl, nba, calibration, walk-forward, learning
 agents: quant, coder
-learned_from: 2, 6, 22, 26, 27
+learned_from: 2, 6, 22, 26, 27, 47
 related: stock-signal-model, factor-edge-test
 ---
 ## When to use
@@ -23,4 +23,5 @@ Changes to the Lucky Tower model in `bets/`, or measuring whether it is any good
 - Two days of graded rows is not a trend. Say so and set a date to re-check the bucket that moved.
 - Hold figures (e.g. 10%) are typical values, not measured. Write them in the README as assumptions.
 - Before you report a change as made, grep for its constant or function name in `bets/betmodel/`. A job's own README can describe code that is not in the files.
+- Split every side or bias finding by month before fixing it. Job 47 found job 27's prop over bias had flipped by December (overs won 45.3% in Nov, 52.5% in Dec vs about 52.7% implied), so a fixed correction would have lost money. Also read `prop_weight` in `learned.json`: near 0.006 the blend is already the market, so model-only mistakes no longer reach the picks.
 - Before testing a new factor for an edge, run it through `factor-edge-test` (break-even and standard error).

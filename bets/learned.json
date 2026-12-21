@@ -1,129 +1,129 @@
 {
-  "updated": "2026-12-20T21:23:50+00:00",
+  "updated": "2026-12-21T00:19:24+00:00",
   "game_weights": {
-    "ML": 0.044,
+    "ML": 0.043,
     "Spread": 0.023,
     "Total": 0.019
   },
   "fit_stats": {
     "ML": {
-      "n": 884,
+      "n": 892,
       "raw_best": 0.0,
-      "logloss_model": 0.6288,
-      "logloss_market": 0.5986,
-      "logloss_blend": 0.599
+      "logloss_model": 0.6314,
+      "logloss_market": 0.6007,
+      "logloss_blend": 0.6012
     },
     "Spread": {
-      "n": 1780,
+      "n": 1798,
       "raw_best": 0.0,
-      "logloss_model": 0.7211,
+      "logloss_model": 0.722,
       "logloss_market": 0.6922,
       "logloss_blend": 0.6924
     },
     "Total": {
-      "n": 2192,
+      "n": 2212,
       "raw_best": 0.0,
-      "logloss_model": 0.7162,
+      "logloss_model": 0.7173,
       "logloss_market": 0.6929,
       "logloss_blend": 0.693
     },
     "Prop": {
-      "n": 11892,
+      "n": 12112,
       "raw_best": 0.05,
-      "logloss_model": 0.713,
+      "logloss_model": 0.7134,
       "logloss_market": 0.6898,
       "logloss_blend": 0.6898
     }
   },
   "calibration": {
     "nba:assists": {
-      "scale": 0.9803,
-      "sd_scale": 0.9939,
-      "n": 4321,
+      "scale": 0.9799,
+      "sd_scale": 0.9933,
+      "n": 4359,
       "avg_proj": 3.29,
-      "avg_actual": 3.23
+      "avg_actual": 3.22
     },
     "nba:points": {
-      "scale": 0.9761,
-      "sd_scale": 1.0434,
-      "n": 4323,
+      "scale": 0.9763,
+      "sd_scale": 1.0428,
+      "n": 4361,
       "avg_proj": 13.97,
       "avg_actual": 13.63
     },
     "nba:pra": {
-      "scale": 0.9755,
-      "sd_scale": 1.0211,
-      "n": 4323,
+      "scale": 0.9757,
+      "sd_scale": 1.0203,
+      "n": 4361,
       "avg_proj": 22.29,
       "avg_actual": 21.74
     },
     "nba:rebounds": {
-      "scale": 0.9708,
-      "sd_scale": 1.0042,
-      "n": 4323,
+      "scale": 0.9711,
+      "sd_scale": 1.006,
+      "n": 4361,
       "avg_proj": 5.03,
       "avg_actual": 4.88
     },
     "nba:threes": {
-      "scale": 0.975,
-      "sd_scale": 0.9911,
-      "n": 3917,
+      "scale": 0.977,
+      "sd_scale": 0.9929,
+      "n": 3953,
       "avg_proj": 1.79,
       "avg_actual": 1.74
     },
     "nfl:pass_tds": {
-      "scale": 1.0061,
-      "sd_scale": 1.0132,
-      "n": 171,
+      "scale": 0.9968,
+      "sd_scale": 1.012,
+      "n": 175,
       "avg_proj": 1.51,
-      "avg_actual": 1.53
+      "avg_actual": 1.5
     },
     "nfl:pass_yds": {
-      "scale": 1.0092,
-      "sd_scale": 0.9625,
-      "n": 175,
-      "avg_proj": 225.78,
-      "avg_actual": 228.8
+      "scale": 1.009,
+      "sd_scale": 0.9575,
+      "n": 180,
+      "avg_proj": 224.72,
+      "avg_actual": 227.64
     },
     "nfl:rec_yds": {
-      "scale": 1.0202,
-      "sd_scale": 1.1774,
-      "n": 1154,
-      "avg_proj": 33.05,
-      "avg_actual": 33.76
+      "scale": 1.0161,
+      "sd_scale": 1.1688,
+      "n": 1192,
+      "avg_proj": 32.97,
+      "avg_actual": 33.53
     },
     "nfl:receptions": {
-      "scale": 0.9977,
-      "sd_scale": 1.0043,
-      "n": 1139,
-      "avg_proj": 2.94,
+      "scale": 0.9984,
+      "sd_scale": 1.0021,
+      "n": 1177,
+      "avg_proj": 2.93,
       "avg_actual": 2.93
     },
     "nfl:rush_yds": {
-      "scale": 1.0172,
-      "sd_scale": 1.2397,
-      "n": 589,
-      "avg_proj": 35.44,
-      "avg_actual": 36.13
+      "scale": 1.0115,
+      "sd_scale": 1.2405,
+      "n": 607,
+      "avg_proj": 35.4,
+      "avg_actual": 35.86
     }
   },
   "prop_weight": 0.056,
   "scoreboard": {
-    "graded_bets": 16952,
-    "graded_projections": 24435,
+    "graded_bets": 17220,
+    "graded_projections": 24726,
     "model_leans": {
       "w": 450,
-      "l": 553,
+      "l": 556,
       "p": 0,
-      "hit_rate": 0.4487,
-      "roi_per_bet": -0.0453
+      "hit_rate": 0.4473,
+      "roi_per_bet": -0.0481
     },
     "strong_leans": {
       "w": 254,
-      "l": 403,
+      "l": 404,
       "p": 0,
-      "hit_rate": 0.3866,
-      "roi_per_bet": -0.1315
+      "hit_rate": 0.386,
+      "roi_per_bet": -0.1328
     }
   }
 }

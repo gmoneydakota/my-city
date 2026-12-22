@@ -1,0 +1,53 @@
+kind,game,selection,line,dk_odds,p_model,p_market,p_blend,ev
+ML,NE @ KC,KC ML,,-640.0,0.6524,0.8524,0.8440,-0.0242
+ML,NE @ KC,NE ML,,469.0,0.3476,0.1476,0.1560,-0.1122
+Spread,NE @ KC,KC -10.5,-10.5,-110.0,0.3004,0.5012,0.4965,-0.0520
+Spread,NE @ KC,NE +10.5,10.5,-109.0,0.6996,0.4988,0.5035,-0.0347
+Total,NE @ KC,Over 36.5,36.5,-124.0,0.6354,0.5312,0.5331,-0.0369
+Total,NE @ KC,Under 36.5,36.5,103.0,0.3646,0.4688,0.4669,-0.0523
+ML,HOU @ PHI,PHI ML,,284.0,0.3880,0.2346,0.2411,-0.0743
+ML,HOU @ PHI,HOU ML,,-355.0,0.6120,0.7654,0.7589,-0.0273
+Spread,HOU @ PHI,PHI +7,7.0,-107.0,0.6276,0.4942,0.4972,-0.0380
+Spread,HOU @ PHI,HOU -7,-7.0,-112.0,0.3724,0.5058,0.5028,-0.0484
+Total,HOU @ PHI,Over 36.5,36.5,-116.0,0.6736,0.5151,0.5182,-0.0352
+Total,HOU @ PHI,Under 36.5,36.5,-103.0,0.3264,0.4849,0.4818,-0.0503
+Prop,NE @ KC,Travis Kelce over 43.5 rec_yds,43.5,-109,,,0.4940,-0.0528
+Prop,NE @ KC,Travis Kelce under 43.5 rec_yds,43.5,-115,,,0.5060,-0.0540
+Prop,NE @ KC,Josh Downs over 41.5 rec_yds,41.5,-111,,,0.5016,-0.0464
+Prop,NE @ KC,Josh Downs under 41.5 rec_yds,41.5,-113,,,0.4984,-0.0606
+Prop,NE @ KC,Rashee Rice over 35.5 rec_yds,35.5,-109,,,0.4917,-0.0571
+Prop,NE @ KC,Rashee Rice under 35.5 rec_yds,35.5,-115,,,0.5083,-0.0498
+Prop,NE @ KC,Mack Hollins over 27.5 rec_yds,27.5,-113,,,0.5007,-0.0561
+Prop,NE @ KC,Mack Hollins under 27.5 rec_yds,27.5,-111,,,0.4993,-0.0510
+Prop,NE @ KC,Romeo Doubs over 26.5 rec_yds,26.5,-111,,,0.5007,-0.0482
+Prop,NE @ KC,Romeo Doubs under 26.5 rec_yds,26.5,-113,,,0.4993,-0.0589
+Prop,NE @ KC,Hunter Henry over 26.5 rec_yds,26.5,-110,,,0.5009,-0.0437
+Prop,NE @ KC,Hunter Henry under 26.5 rec_yds,26.5,-114,,,0.4991,-0.0631
+Prop,NE @ KC,DeMario Douglas over 22.5 rec_yds,22.5,-113,,,0.5034,-0.0512
+Prop,NE @ KC,DeMario Douglas under 22.5 rec_yds,22.5,-111,,,0.4966,-0.0560
+Prop,NE @ KC,Cyrus Allen over 19.5 rec_yds,19.5,-113,,,0.5002,-0.0571
+Prop,NE @ KC,Cyrus Allen under 19.5 rec_yds,19.5,-111,,,0.4998,-0.0500
+Prop,NE @ KC,Rhamondre Stevenson over 19.5 rec_yds,19.5,-112,,,0.5001,-0.0533
+Prop,NE @ KC,Rhamondre Stevenson under 19.5 rec_yds,19.5,-112,,,0.4999,-0.0538
+Prop,NE @ KC,Eli Raridon over 19.5 rec_yds,19.5,-109,,,0.4751,-0.0891
+Prop,NE @ KC,Eli Raridon under 19.5 rec_yds,19.5,-115,,,0.5249,-0.0186
+Prop,NE @ KC,Kenneth Walker III over 17.5 rec_yds,17.5,-112,,,0.5005,-0.0527
+Prop,NE @ KC,Kenneth Walker III under 17.5 rec_yds,17.5,-112,,,0.4995,-0.0544
+Prop,NE @ KC,Emmett Johnson over 14.5 rec_yds,14.5,-116,,,0.5100,-0.0504
+Prop,NE @ KC,Emmett Johnson under 14.5 rec_yds,14.5,-108,,,0.4900,-0.0562
+Prop,NE @ KC,Xavier Worthy over 14.5 rec_yds,14.5,-111,,,0.5009,-0.0479
+Prop,NE @ KC,Xavier Worthy under 14.5 rec_yds,14.5,-113,,,0.4991,-0.0591
+Prop,NE @ KC,Noah Gray over 11.5 rec_yds,11.5,-113,,,0.5023,-0.0531
+Prop,NE @ KC,Noah Gray under 11.5 rec_yds,11.5,-111,,,0.4977,-0.0540
+Prop,NE @ KC,Kenneth Walker III over 87.5 rush_yds,87.5,-113,,,0.4999,-0.0576
+Prop,NE @ KC,Kenneth Walker III under 87.5 rush_yds,87.5,-111,,,0.5001,-0.0494
+Prop,NE @ KC,Rhamondre Stevenson over 52.5 rush_yds,52.5,-112,,,0.4998,-0.0539
+Prop,NE @ KC,Rhamondre Stevenson under 52.5 rush_yds,52.5,-112,,,0.5002,-0.0532
+Prop,NE @ KC,Corey Kiner over 18.5 rush_yds,18.5,-109,,,0.4925,-0.0556
+Prop,NE @ KC,Corey Kiner under 18.5 rush_yds,18.5,-116,,,0.5075,-0.0551
+Prop,NE @ KC,Tommy DeVito over 15.5 rush_yds,15.5,-117,,,0.4987,-0.0751
+Prop,NE @ KC,Tommy DeVito under 15.5 rush_yds,15.5,-107,,,0.5013,-0.0301
+Prop,NE @ KC,Emmett Johnson over 14.5 rush_yds,14.5,-112,,,0.5008,-0.0520
+Prop,NE @ KC,Emmett Johnson under 14.5 rush_yds,14.5,-112,,,0.4992,-0.0551
+Prop,NE @ KC,Patrick Mahomes over 6.5 rush_yds,6.5,-117,,,0.4999,-0.0729
+Prop,NE @ KC,Patrick Mahomes under 6.5 rush_yds,6.5,-107,,,0.5001,-0.0325

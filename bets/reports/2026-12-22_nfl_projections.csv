@@ -1,45 +1,10 @@
 game,team,player,stat,proj,sd,fair_line,higher_if_line_le,lower_if_line_ge,status
-NE @ KC,KC,Kenneth Walker III,rush_yds,85.39,64.91,85.5,74.5,96.5,2 games back from a 3-game absence
-NE @ KC,KC,Kenneth Walker III,rec_yds,22.65,21.54,22.5,18.5,26.5,2 games back from a 3-game absence
-NE @ KC,KC,Kenneth Walker III,receptions,3.00,2.02,2.5,1.5,3.5,2 games back from a 3-game absence
-NE @ KC,KC,Kenneth Walker III,anytime_td,0.98,1.29,52% (-108),,,2 games back from a 3-game absence
-NE @ KC,KC,Patrick Mahomes,pass_yds,268.06,91.40,268.5,253.5,283.5,
-NE @ KC,KC,Patrick Mahomes,pass_tds,1.74,1.60,1.5,0.5,2.5,
-NE @ KC,KC,Patrick Mahomes,rush_yds,13.69,13.66,13.5,11.5,16.5,
-NE @ KC,KC,Emmett Johnson,rush_yds,34.55,45.67,34.5,26.5,42.5,
-NE @ KC,KC,Emmett Johnson,rec_yds,30.96,35.50,30.5,24.5,37.5,
-NE @ KC,KC,Emmett Johnson,receptions,2.54,1.98,2.5,1.5,2.5,
-NE @ KC,KC,Emmett Johnson,anytime_td,0.54,0.74,43% (+132),,,
-NE @ KC,KC,Travis Kelce,rec_yds,59.13,35.55,59.5,53.5,65.5,
-NE @ KC,KC,Travis Kelce,receptions,4.37,2.12,4.5,3.5,5.5,
-NE @ KC,KC,Travis Kelce,anytime_td,0.48,0.71,40% (+151),,,
-NE @ KC,KC,Josh Downs,rec_yds,40.85,29.09,40.5,35.5,45.5,
-NE @ KC,KC,Josh Downs,receptions,3.68,2.13,3.5,2.5,4.5,
-NE @ KC,KC,Rashee Rice,rec_yds,48.03,32.28,48.5,42.5,53.5,
-NE @ KC,KC,Rashee Rice,receptions,4.25,2.19,4.5,3.5,4.5,
-NE @ KC,KC,Tyquan Thornton,rec_yds,43.23,49.94,43.5,34.5,51.5,returning from injury (missed last 9 team games)
-NE @ KC,KC,Tyquan Thornton,receptions,2.09,2.07,1.5,0.5,2.5,returning from injury (missed last 9 team games)
-NE @ KC,KC,Tyquan Thornton,anytime_td,0.39,0.88,29% (+249),,,returning from injury (missed last 9 team games)
-NE @ KC,KC,Cyrus Allen,rec_yds,21.63,17.55,21.5,18.5,24.5,
-NE @ KC,KC,Cyrus Allen,receptions,1.20,1.11,1.5,0.5,1.5,
-NE @ KC,NE,Rhamondre Stevenson,rush_yds,48.89,38.38,48.5,42.5,55.5,
-NE @ KC,NE,Rhamondre Stevenson,rec_yds,21.11,23.60,21.5,16.5,25.5,
-NE @ KC,NE,Rhamondre Stevenson,receptions,2.88,1.72,2.5,1.5,3.5,
-NE @ KC,NE,Rhamondre Stevenson,anytime_td,0.62,1.04,40% (+153),,,
-NE @ KC,NE,Mack Hollins,rec_yds,36.87,23.46,36.5,32.5,41.5,
-NE @ KC,NE,Mack Hollins,receptions,3.40,1.87,3.5,2.5,4.5,
-NE @ KC,NE,DeMario Douglas,rec_yds,42.58,32.81,42.5,36.5,48.5,
-NE @ KC,NE,DeMario Douglas,receptions,2.96,1.75,2.5,2.5,3.5,
-NE @ KC,NE,Corey Kiner,rush_yds,23.55,19.95,23.5,19.5,27.5,
-NE @ KC,NE,Corey Kiner,rec_yds,0.84,2.63,0.5,,0.5,
-NE @ KC,NE,Romeo Doubs,rec_yds,38.00,30.00,37.5,32.5,43.5,2 games back from a 5-game absence
-NE @ KC,NE,Romeo Doubs,receptions,2.30,2.03,1.5,1.5,2.5,2 games back from a 5-game absence
 HOU @ PHI,PHI,Jalen Hurts,pass_yds,150.75,75.52,150.5,138.5,163.5,returning from injury (missed last 9 team games)
 HOU @ PHI,PHI,Jalen Hurts,pass_tds,1.14,1.26,0.5,0.5,1.5,returning from injury (missed last 9 team games)
 HOU @ PHI,PHI,Jalen Hurts,rush_yds,17.22,18.32,17.5,13.5,20.5,returning from injury (missed last 9 team games)
-HOU @ PHI,PHI,DeVonta Smith,rec_yds,68.44,55.10,68.5,59.5,77.5,
-HOU @ PHI,PHI,DeVonta Smith,receptions,4.72,2.94,4.5,3.5,5.5,
-HOU @ PHI,PHI,DeVonta Smith,anytime_td,0.55,0.75,43% (+131),,,
+HOU @ PHI,PHI,DeVonta Smith,rec_yds,68.44,55.10,68.5,59.5,77.5,Questionable
+HOU @ PHI,PHI,DeVonta Smith,receptions,4.72,2.94,4.5,3.5,5.5,Questionable
+HOU @ PHI,PHI,DeVonta Smith,anytime_td,0.55,0.75,43% (+131),,,Questionable
 HOU @ PHI,PHI,Saquon Barkley,rush_yds,46.23,37.26,46.5,39.5,52.5,Questionable
 HOU @ PHI,PHI,Saquon Barkley,rec_yds,7.34,9.16,4.5,2.5,5.5,Questionable
 HOU @ PHI,PHI,Saquon Barkley,receptions,0.95,0.99,0.5,0.5,1.5,Questionable
@@ -66,10 +31,10 @@ HOU @ PHI,HOU,Nico Collins,anytime_td,0.37,0.61,34% (+190),,,
 HOU @ PHI,HOU,Jawhar Jordan,rush_yds,27.90,29.63,27.5,22.5,33.5,2 games back from a 6-game absence
 HOU @ PHI,HOU,Jawhar Jordan,rec_yds,5.63,5.18,4.5,3.5,5.5,2 games back from a 6-game absence
 HOU @ PHI,HOU,Jawhar Jordan,receptions,1.54,1.61,1.5,0.5,1.5,2 games back from a 6-game absence
-HOU @ PHI,HOU,Xavier Hutchinson,rec_yds,36.07,26.32,36.5,31.5,40.5,
-HOU @ PHI,HOU,Xavier Hutchinson,receptions,3.25,1.83,3.5,2.5,3.5,
+HOU @ PHI,HOU,Xavier Hutchinson,rec_yds,36.07,26.32,36.5,31.5,40.5,Questionable
+HOU @ PHI,HOU,Xavier Hutchinson,receptions,3.25,1.83,3.5,2.5,3.5,Questionable
 HOU @ PHI,HOU,Marvin Harrison Jr.,rec_yds,36.53,24.41,36.5,32.5,40.5,
 HOU @ PHI,HOU,Marvin Harrison Jr.,receptions,2.95,1.74,2.5,2.5,3.5,
 HOU @ PHI,HOU,Marvin Harrison Jr.,anytime_td,0.38,0.62,35% (+184),,,
-HOU @ PHI,HOU,Tank Dell,rec_yds,46.32,30.31,46.5,41.5,51.5,
-HOU @ PHI,HOU,Tank Dell,receptions,3.50,1.90,3.5,2.5,4.5,
+HOU @ PHI,HOU,Tank Dell,rec_yds,46.32,30.31,46.5,41.5,51.5,Questionable
+HOU @ PHI,HOU,Tank Dell,receptions,3.50,1.90,3.5,2.5,4.5,Questionable

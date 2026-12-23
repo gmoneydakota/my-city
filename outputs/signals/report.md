@@ -9,7 +9,7 @@ _Educational signals from simple technical rules, not financial advice. Past beh
 | AMZN | 269.62 | +1.98% | **BUY ZONE** | 5 | 60.7 | 253.18 | 55.3% of 302 |
 | META | 722.49 | +1.41% | **WATCH / ACCUMULATE** | 4 | 66.7 | 671.64 | 64.2% of 226 |
 | MSFT | 458.76 | +1.46% | **WATCH / ACCUMULATE** | 3 | 46.1 | 428.1 | 56.0% of 184 |
-| SPY | 731.48 | +0.56% | **HOLD / NEUTRAL** | 1 | 54.0 | 705.33 | 68.7% of 265 |
+| SPY | 731.48 | +0.56% | **HOLD / NEUTRAL** | 1 | 54.0 | 705.33 | 69.8% of 242 |
 | QQQ | 677.99 | +0.19% | **AVOID** | -1 | 56.5 | 643.79 | 61.6% of 310 |
 | NVDA | 141.44 | +0.16% | **AVOID** | -1 | 46.3 | 123.1 | 61.6% of 292 |
 | GOOGL | 290.16 | +2.72% | **AVOID** | -1 | 54.2 | 269.47 | 54.1% of 185 |

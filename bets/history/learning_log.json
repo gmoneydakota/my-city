@@ -1322,17 +1322,17 @@
   {
     "date": "2026-12-24",
     "lessons": [
-      "Player props: trusting the model 1% \u2192 6% after 12950 graded props."
+      "Not enough finished games yet to change anything. Still collecting results."
     ],
     "scoreboard": {
-      "graded_bets": 18454,
-      "graded_projections": 26791,
+      "graded_bets": 18610,
+      "graded_projections": 27045,
       "model_leans": {
         "w": 455,
-        "l": 562,
+        "l": 564,
         "p": 0,
-        "hit_rate": 0.4474,
-        "roi_per_bet": -0.0488
+        "hit_rate": 0.4465,
+        "roi_per_bet": -0.0507
       },
       "strong_leans": {
         "w": 257,

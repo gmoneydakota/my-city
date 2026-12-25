@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:12:01+00:00",
+  "updated": "2026-12-25T04:44:10+00:00",
   "game_weights": {
     "ML": 0.04,
     "Spread": 0.021,
@@ -7,31 +7,31 @@
   },
   "fit_stats": {
     "ML": {
-      "n": 970,
+      "n": 972,
       "raw_best": 0.0,
-      "logloss_model": 0.6287,
-      "logloss_market": 0.6001,
-      "logloss_blend": 0.6005
+      "logloss_model": 0.6284,
+      "logloss_market": 0.5996,
+      "logloss_blend": 0.5999
     },
     "Spread": {
-      "n": 1958,
+      "n": 1962,
       "raw_best": 0.0,
-      "logloss_model": 0.7186,
-      "logloss_market": 0.6923,
-      "logloss_blend": 0.6924
+      "logloss_model": 0.7181,
+      "logloss_market": 0.6922,
+      "logloss_blend": 0.6923
     },
     "Total": {
-      "n": 2424,
+      "n": 2430,
       "raw_best": 0.0,
-      "logloss_model": 0.7154,
+      "logloss_model": 0.7164,
       "logloss_market": 0.6929,
       "logloss_blend": 0.693
     },
     "Prop": {
-      "n": 13052,
+      "n": 13086,
       "raw_best": 0.05,
-      "logloss_model": 0.7127,
-      "logloss_market": 0.6898,
+      "logloss_model": 0.7126,
+      "logloss_market": 0.6899,
       "logloss_blend": 0.6898
     }
   },
@@ -72,45 +72,45 @@
       "avg_actual": 1.75
     },
     "nfl:pass_tds": {
-      "scale": 0.9955,
-      "sd_scale": 1.0162,
-      "n": 182,
+      "scale": 0.9962,
+      "sd_scale": 1.0143,
+      "n": 183,
       "avg_proj": 1.51,
       "avg_actual": 1.5
     },
     "nfl:pass_yds": {
-      "scale": 1.0049,
-      "sd_scale": 0.9608,
-      "n": 187,
-      "avg_proj": 225.28,
-      "avg_actual": 226.87
+      "scale": 1.0027,
+      "sd_scale": 0.9636,
+      "n": 188,
+      "avg_proj": 225.39,
+      "avg_actual": 226.27
     },
     "nfl:rec_yds": {
-      "scale": 1.0081,
-      "sd_scale": 1.1586,
-      "n": 1237,
-      "avg_proj": 33.09,
-      "avg_actual": 33.37
+      "scale": 1.006,
+      "sd_scale": 1.159,
+      "n": 1245,
+      "avg_proj": 33.1,
+      "avg_actual": 33.31
     },
     "nfl:receptions": {
-      "scale": 0.9998,
-      "sd_scale": 1.0037,
-      "n": 1220,
-      "avg_proj": 2.94,
-      "avg_actual": 2.94
+      "scale": 1.0001,
+      "sd_scale": 1.0041,
+      "n": 1228,
+      "avg_proj": 2.95,
+      "avg_actual": 2.95
     },
     "nfl:rush_yds": {
-      "scale": 1.0176,
-      "sd_scale": 1.2595,
-      "n": 628,
-      "avg_proj": 35.52,
-      "avg_actual": 36.23
+      "scale": 1.0209,
+      "sd_scale": 1.2594,
+      "n": 631,
+      "avg_proj": 35.46,
+      "avg_actual": 36.3
     }
   },
   "prop_weight": 0.055,
   "scoreboard": {
-    "graded_bets": 18610,
-    "graded_projections": 27045,
+    "graded_bets": 18656,
+    "graded_projections": 27066,
     "model_leans": {
       "w": 455,
       "l": 564,

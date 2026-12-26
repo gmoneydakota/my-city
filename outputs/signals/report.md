@@ -1,38 +1,39 @@
-# Market signals - 2026-12-23
+# Market signals - 2026-12-24
 
 _Educational signals from simple technical rules, not financial advice. Past behaviour of a rule does not guarantee future results. Do your own research._
 
 | Symbol | Price | Day | Signal | Score | RSI | Stop | Past BUY-ZONE hit rate |
 |---|---|---|---|---|---|---|---|
-| AAPL | 342.43 | +0.26% | **BUY ZONE** | 6 | 49.9 | 328.68 | 65.3% of 251 |
-| AMZN | 273.24 | +0.15% | **BUY ZONE** | 5 | 63.0 | 258.11 | 55.3% of 302 |
-| TSLA | 394.02 | +0.47% | **BUY ZONE** | 5 | 55.5 | 359.8 | 51.0% of 100 |
-| SPY | 734.44 | +0.79% | **WATCH / ACCUMULATE** | 3 | 55.1 | 709.84 | 66.7% of 237 |
-| MSFT | 460.21 | +0.28% | **WATCH / ACCUMULATE** | 3 | 46.8 | 431.99 | 56.0% of 184 |
-| META | 730.22 | -0.25% | **HOLD / NEUTRAL** | 2 | 67.6 | 682.56 | 64.2% of 226 |
-| QQQ | 677.26 | +1.21% | **AVOID** | -1 | 55.8 | 644.21 | 61.6% of 310 |
-| NVDA | 140.81 | +4.36% | **AVOID** | -1 | 46.7 | 122.89 | 61.6% of 292 |
-| GOOGL | 289.42 | -0.17% | **AVOID** | -1 | 53.7 | 270.64 | 54.1% of 185 |
+| AAPL | 345.67 | +0.95% | **BUY ZONE** | 7 | 53.1 | 332.41 | 65.3% of 251 |
+| AMZN | 274.21 | +0.35% | **BUY ZONE** | 5 | 63.7 | 259.81 | 55.3% of 302 |
+| TSLA | 393.52 | -0.13% | **BUY ZONE** | 5 | 55.3 | 360.82 | 51.0% of 100 |
+| SPY | 740.23 | +0.79% | **WATCH / ACCUMULATE** | 3 | 57.5 | 716.53 | 63.1% of 260 |
+| MSFT | 466.63 | +1.40% | **WATCH / ACCUMULATE** | 3 | 49.8 | 439.47 | 56.0% of 184 |
+| META | 736.89 | +0.91% | **WATCH / ACCUMULATE** | 3 | 68.7 | 690.48 | 64.2% of 226 |
+| QQQ | 680.84 | +0.53% | **AVOID** | -1 | 56.9 | 649.26 | 61.6% of 310 |
+| NVDA | 141.83 | +0.72% | **AVOID** | -1 | 47.4 | 124.66 | 61.6% of 292 |
+| GOOGL | 292.91 | +1.21% | **AVOID** | -1 | 56.0 | 274.89 | 54.1% of 185 |
 
 ## Why
 ### AAPL - BUY ZONE
 - price above 200-day average (long-term uptrend)
 - 50-day above 200-day (golden-cross regime)
-- up 2.0% over 3 months
+- up 1.4% over 3 months
 - outperforming the benchmark over 3 months
+- MACD momentum positive and rising
 - pulled back to the 50-day in an uptrend (classic entry zone)
 
 ### AMZN - BUY ZONE
 - price above 200-day average (long-term uptrend)
 - 50-day above 200-day (golden-cross regime)
-- up 9.6% over 3 months
+- up 9.8% over 3 months
 - outperforming the benchmark over 3 months
 - MACD momentum positive and rising
 
 ### TSLA - BUY ZONE
 - price above 200-day average (long-term uptrend)
 - 50-day above 200-day (golden-cross regime)
-- up 4.3% over 3 months
+- up 5.8% over 3 months
 - outperforming the benchmark over 3 months
 - MACD momentum positive and rising
 
@@ -46,9 +47,10 @@ _Educational signals from simple technical rules, not financial advice. Past beh
 - 50-day above 200-day (golden-cross regime)
 - MACD momentum positive and rising
 
-### META - HOLD / NEUTRAL
+### META - WATCH / ACCUMULATE
 - price above 200-day average (long-term uptrend)
 - 50-day above 200-day (golden-cross regime)
+- outperforming the benchmark over 3 months
 
 ### QQQ - AVOID
 - price below 200-day average (long-term downtrend)

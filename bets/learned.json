@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-26T19:15:23+00:00",
+  "updated": "2026-12-26T21:37:42+00:00",
   "game_weights": {
-    "ML": 0.04,
+    "ML": 0.039,
     "Spread": 0.021,
     "Total": 0.017
   },
   "fit_stats": {
     "ML": {
-      "n": 988,
+      "n": 990,
       "raw_best": 0.0,
-      "logloss_model": 0.627,
-      "logloss_market": 0.5987,
-      "logloss_blend": 0.599
+      "logloss_model": 0.6283,
+      "logloss_market": 0.5997,
+      "logloss_blend": 0.6001
     },
     "Spread": {
-      "n": 2004,
+      "n": 2006,
       "raw_best": 0.0,
-      "logloss_model": 0.7188,
+      "logloss_model": 0.7189,
       "logloss_market": 0.6923,
       "logloss_blend": 0.6924
     },
     "Total": {
-      "n": 2478,
+      "n": 2480,
       "raw_best": 0.0,
       "logloss_model": 0.7145,
       "logloss_market": 0.6929,
@@ -38,36 +38,36 @@
   "calibration": {
     "nba:assists": {
       "scale": 0.9788,
-      "sd_scale": 0.9954,
-      "n": 4870,
+      "sd_scale": 0.9962,
+      "n": 4883,
       "avg_proj": 3.29,
       "avg_actual": 3.22
     },
     "nba:points": {
-      "scale": 0.9748,
-      "sd_scale": 1.0423,
-      "n": 4872,
+      "scale": 0.9752,
+      "sd_scale": 1.0444,
+      "n": 4885,
       "avg_proj": 14.0,
       "avg_actual": 13.64
     },
     "nba:pra": {
-      "scale": 0.9745,
-      "sd_scale": 1.0221,
-      "n": 4872,
+      "scale": 0.9748,
+      "sd_scale": 1.0243,
+      "n": 4885,
       "avg_proj": 22.33,
-      "avg_actual": 21.75
+      "avg_actual": 21.76
     },
     "nba:rebounds": {
-      "scale": 0.9706,
-      "sd_scale": 1.0021,
-      "n": 4872,
+      "scale": 0.9712,
+      "sd_scale": 1.0047,
+      "n": 4885,
       "avg_proj": 5.04,
       "avg_actual": 4.89
     },
     "nba:threes": {
-      "scale": 0.9771,
-      "sd_scale": 0.9894,
-      "n": 4416,
+      "scale": 0.9768,
+      "sd_scale": 0.9902,
+      "n": 4429,
       "avg_proj": 1.79,
       "avg_actual": 1.75
     },
@@ -109,8 +109,8 @@
   },
   "prop_weight": 0.055,
   "scoreboard": {
-    "graded_bets": 18988,
-    "graded_projections": 27477,
+    "graded_bets": 18994,
+    "graded_projections": 27542,
     "model_leans": {
       "w": 455,
       "l": 564,

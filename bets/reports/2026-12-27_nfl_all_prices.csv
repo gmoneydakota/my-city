@@ -1,64 +1,64 @@
 kind,game,selection,line,dk_odds,p_model,p_market,p_blend,ev
-ML,TB @ ATL,ATL ML,,149.0,0.4271,0.3790,0.3808,-0.0517
-ML,TB @ ATL,TB ML,,-177.0,0.5729,0.6210,0.6192,-0.0310
-Spread,TB @ ATL,ATL +3.5,3.5,-113.0,0.5482,0.5082,0.5090,-0.0406
-Spread,TB @ ATL,TB -3.5,-3.5,-106.0,0.4518,0.4918,0.4910,-0.0458
+ML,TB @ ATL,ATL ML,,145.0,0.4271,0.3857,0.3873,-0.0511
+ML,TB @ ATL,TB ML,,-172.0,0.5729,0.6143,0.6127,-0.0311
+Spread,TB @ ATL,ATL +3,3.0,-102.0,0.5309,0.4814,0.4825,-0.0445
+Spread,TB @ ATL,TB -3,-3.0,-118.0,0.4691,0.5186,0.5175,-0.0439
 Total,TB @ ATL,Over 40.5,40.5,-116.0,0.5992,0.5151,0.5166,-0.0381
 Total,TB @ ATL,Under 40.5,40.5,-103.0,0.4008,0.4849,0.4834,-0.0472
-ML,LAC @ MIA,MIA ML,,175.0,0.4579,0.3399,0.3445,-0.0525
-ML,LAC @ MIA,LAC ML,,-210.0,0.5421,0.6601,0.6555,-0.0324
+ML,LAC @ MIA,MIA ML,,176.0,0.4580,0.3388,0.3434,-0.0522
+ML,LAC @ MIA,LAC ML,,-211.0,0.5420,0.6612,0.6566,-0.0322
 Spread,LAC @ MIA,MIA +4.5,4.5,-114.0,0.6128,0.5105,0.5126,-0.0377
 Spread,LAC @ MIA,LAC -4.5,-4.5,-105.0,0.3872,0.4895,0.4874,-0.0485
 Total,LAC @ MIA,Over 42.5,42.5,-105.0,0.4414,0.4895,0.4887,-0.0459
 Total,LAC @ MIA,Under 42.5,42.5,-114.0,0.5586,0.5105,0.5113,-0.0402
 ML,ARI @ NO,NO ML,,-346.0,0.4770,0.7609,0.7499,-0.0334
-ML,ARI @ NO,ARI ML,,278.0,0.5230,0.2391,0.2501,-0.0545
-Spread,ARI @ NO,NO -7,-7.0,-114.0,0.2522,0.5105,0.5051,-0.0519
-Spread,ARI @ NO,ARI +7,7.0,-105.0,0.7478,0.4895,0.4949,-0.0337
+ML,ARI @ NO,ARI ML,,278.0,0.5230,0.2391,0.2501,-0.0544
+Spread,ARI @ NO,NO -7,-7.0,-114.0,0.2521,0.5105,0.5051,-0.0519
+Spread,ARI @ NO,ARI +7,7.0,-105.0,0.7479,0.4895,0.4949,-0.0337
 Total,ARI @ NO,Over 44.5,44.5,-113.0,0.6890,0.5082,0.5112,-0.0364
 Total,ARI @ NO,Under 44.5,44.5,-106.0,0.3110,0.4918,0.4888,-0.0501
-ML,NE @ NYJ,NYJ ML,,-139.0,0.4151,0.5626,0.5569,-0.0425
-ML,NE @ NYJ,NE ML,,118.0,0.5849,0.4374,0.4431,-0.0340
+ML,NE @ NYJ,NYJ ML,,-139.0,0.4152,0.5616,0.5559,-0.0442
+ML,NE @ NYJ,NE ML,,117.0,0.5848,0.4384,0.4441,-0.0363
 Spread,NE @ NYJ,NYJ -2.5,-2.5,-113.0,0.3328,0.5082,0.5045,-0.0491
 Spread,NE @ NYJ,NE +2.5,2.5,-106.0,0.6672,0.4918,0.4955,-0.0370
 Total,NE @ NYJ,Over 40.5,40.5,-114.0,0.6435,0.5105,0.5127,-0.0375
 Total,NE @ NYJ,Under 40.5,40.5,-105.0,0.3565,0.4895,0.4873,-0.0487
-ML,CAR @ PIT,PIT ML,,130.0,0.3793,0.4125,0.4112,-0.0541
-ML,CAR @ PIT,CAR ML,,-154.0,0.6207,0.5875,0.5888,-0.0289
-Spread,CAR @ PIT,PIT +3,3.0,-115.0,0.4817,0.5128,0.5122,-0.0425
-Spread,CAR @ PIT,CAR -3,-3.0,-104.0,0.5183,0.4872,0.4878,-0.0431
+ML,CAR @ PIT,PIT ML,,127.0,0.3793,0.4187,0.4172,-0.0530
+ML,CAR @ PIT,CAR ML,,-150.0,0.6207,0.5813,0.5828,-0.0286
+Spread,CAR @ PIT,PIT +2.5,2.5,-101.0,0.4644,0.4802,0.4799,-0.0450
+Spread,CAR @ PIT,CAR -2.5,-2.5,-118.0,0.5356,0.5198,0.5201,-0.0391
 Total,CAR @ PIT,Over 42.5,42.5,-119.0,0.6604,0.5209,0.5233,-0.0370
 Total,CAR @ PIT,Under 42.5,42.5,-101.0,0.3396,0.4791,0.4767,-0.0513
-ML,CLE @ BAL,BAL ML,,-153.0,0.3609,0.5857,0.5769,-0.0460
-ML,CLE @ BAL,CLE ML,,129.0,0.6391,0.4143,0.4231,-0.0312
-Spread,CLE @ BAL,BAL -3,-3.0,-109.0,0.2684,0.4988,0.4940,-0.0528
-Spread,CLE @ BAL,CLE +3,3.0,-110.0,0.7316,0.5012,0.5060,-0.0340
-Total,CLE @ BAL,Over 41.5,41.5,-111.0,0.4902,0.5035,0.5033,-0.0433
-Total,CLE @ BAL,Under 41.5,41.5,-108.0,0.5098,0.4965,0.4967,-0.0433
-ML,TEN @ LV,LV ML,,-158.0,0.5872,0.5943,0.5940,-0.0300
-ML,TEN @ LV,TEN ML,,134.0,0.4128,0.4057,0.4060,-0.0500
+ML,CLE @ BAL,BAL ML,,-155.0,0.3609,0.5892,0.5803,-0.0453
+ML,CLE @ BAL,CLE ML,,131.0,0.6391,0.4108,0.4197,-0.0305
+Spread,CLE @ BAL,BAL -3,-3.0,-110.0,0.2684,0.5000,0.4951,-0.0547
+Spread,CLE @ BAL,CLE +3,3.0,-110.0,0.7316,0.5000,0.5049,-0.0362
+Total,CLE @ BAL,Over 41.5,41.5,-111.0,0.4903,0.5035,0.5033,-0.0433
+Total,CLE @ BAL,Under 41.5,41.5,-108.0,0.5097,0.4965,0.4967,-0.0433
+ML,TEN @ LV,LV ML,,-157.0,0.5872,0.5926,0.5924,-0.0303
+ML,TEN @ LV,TEN ML,,133.0,0.4128,0.4074,0.4076,-0.0503
 Spread,TEN @ LV,LV -3,-3.0,-107.0,0.4836,0.4942,0.4940,-0.0444
 Spread,TEN @ LV,TEN +3,3.0,-112.0,0.5164,0.5058,0.5060,-0.0421
-Total,TEN @ LV,Over 51.5,51.5,-118.0,0.6012,0.5186,0.5200,-0.0394
-Total,TEN @ LV,Under 51.5,51.5,-102.0,0.3988,0.4814,0.4800,-0.0494
-ML,SF @ KC,KC ML,,131.0,0.4417,0.4108,0.4120,-0.0483
-ML,SF @ KC,SF ML,,-155.0,0.5583,0.5892,0.5880,-0.0327
-Spread,SF @ KC,KC +2.5,2.5,-103.0,0.5284,0.4849,0.4858,-0.0426
-Spread,SF @ KC,SF -2.5,-2.5,-116.0,0.4716,0.5151,0.5142,-0.0425
+Total,TEN @ LV,Over 51.5,51.5,-118.0,0.6011,0.5186,0.5200,-0.0394
+Total,TEN @ LV,Under 51.5,51.5,-102.0,0.3989,0.4814,0.4800,-0.0494
+ML,SF @ KC,KC ML,,132.0,0.4417,0.4091,0.4104,-0.0480
+ML,SF @ KC,SF ML,,-156.0,0.5583,0.5909,0.5896,-0.0324
+Spread,SF @ KC,KC +3,3.0,-118.0,0.5457,0.5186,0.5191,-0.0409
+Spread,SF @ KC,SF -3,-3.0,-102.0,0.4543,0.4814,0.4809,-0.0477
 Total,SF @ KC,Over 46.5,46.5,-119.0,0.4860,0.5209,0.5203,-0.0425
 Total,SF @ KC,Under 46.5,46.5,-101.0,0.5140,0.4791,0.4797,-0.0454
-ML,JAX @ DAL,DAL ML,,152.0,0.2508,0.3739,0.3691,-0.0699
-ML,JAX @ DAL,JAX ML,,-181.0,0.7492,0.6261,0.6309,-0.0205
+ML,JAX @ DAL,DAL ML,,153.0,0.2508,0.3725,0.3677,-0.0697
+ML,JAX @ DAL,JAX ML,,-182.0,0.7492,0.6275,0.6323,-0.0203
 Spread,JAX @ DAL,DAL +3.5,3.5,-118.0,0.3568,0.5198,0.5164,-0.0460
 Spread,JAX @ DAL,JAX -3.5,-3.5,-101.0,0.6432,0.4802,0.4836,-0.0376
-Total,JAX @ DAL,Over 54.5,54.5,-111.0,0.5302,0.5035,0.5039,-0.0420
-Total,JAX @ DAL,Under 54.5,54.5,-108.0,0.4698,0.4965,0.4961,-0.0446
-ML,NYG @ DET,DET ML,,-281.0,0.7217,0.7217,0.7217,-0.0215
-ML,NYG @ DET,NYG ML,,230.0,0.2783,0.2783,0.2783,-0.0816
+Total,JAX @ DAL,Over 54.5,54.5,-111.0,0.5301,0.5035,0.5039,-0.0421
+Total,JAX @ DAL,Under 54.5,54.5,-108.0,0.4699,0.4965,0.4961,-0.0446
+ML,NYG @ DET,DET ML,,-286.0,0.7217,0.7253,0.7251,-0.0213
+ML,NYG @ DET,NYG ML,,234.0,0.2783,0.2747,0.2749,-0.0819
 Spread,NYG @ DET,DET -6,-6.0,-107.0,0.5259,0.4942,0.4948,-0.0427
 Spread,NYG @ DET,NYG +6,6.0,-112.0,0.4741,0.5058,0.5052,-0.0438
-Total,NYG @ DET,Over 50.5,50.5,-104.0,0.5133,0.4861,0.4865,-0.0456
-Total,NYG @ DET,Under 50.5,50.5,-116.0,0.4867,0.5139,0.5135,-0.0439
+Total,NYG @ DET,Over 50.5,50.5,-104.0,0.5132,0.4861,0.4865,-0.0456
+Total,NYG @ DET,Under 50.5,50.5,-116.0,0.4868,0.5139,0.5135,-0.0439
 Prop,ARI @ NO,Chris Olave over 69.5 rec_yds,69.5,-111,,,0.5076,-0.0350
 Prop,ARI @ NO,Chris Olave under 69.5 rec_yds,69.5,-113,,,0.4924,-0.0719
 Prop,ARI @ NO,Trey McBride over 62.5 rec_yds,62.5,-111,,,0.4981,-0.0531
@@ -77,62 +77,62 @@ Prop,ARI @ NO,Simi Fehoko over 18.5 rec_yds,18.5,-115,,,0.4871,-0.0894
 Prop,ARI @ NO,Simi Fehoko under 18.5 rec_yds,18.5,-109,,,0.5129,-0.0165
 Prop,ARI @ NO,Travis Etienne Jr. over 12.5 rec_yds,12.5,-112,,,0.5059,-0.0425
 Prop,ARI @ NO,Travis Etienne Jr. under 12.5 rec_yds,12.5,-112,,,0.4941,-0.0647
-Prop,TB @ ATL,Baker Mayfield over 213.5 pass_yds,213.5,-112,,,0.4985,-0.0564
-Prop,TB @ ATL,Baker Mayfield under 213.5 pass_yds,213.5,-112,,,0.5015,-0.0507
-Prop,TB @ ATL,Daniel Jones over 201.5 pass_yds,201.5,-112,,,0.4826,-0.0864
-Prop,TB @ ATL,Daniel Jones under 201.5 pass_yds,201.5,-112,,,0.5174,-0.0207
-Prop,TB @ ATL,Kyle Pitts Sr. over 45.5 rec_yds,45.5,-110,,,0.4872,-0.0698
-Prop,TB @ ATL,Kyle Pitts Sr. under 45.5 rec_yds,45.5,-114,,,0.5128,-0.0374
-Prop,TB @ ATL,Jahan Dotson over 43.5 rec_yds,43.5,-110,,,0.4898,-0.0650
-Prop,TB @ ATL,Jahan Dotson under 43.5 rec_yds,43.5,-114,,,0.5102,-0.0422
-Prop,TB @ ATL,Ted Hurst III over 40.5 rec_yds,40.5,-109,,,0.4886,-0.0631
-Prop,TB @ ATL,Ted Hurst III under 40.5 rec_yds,40.5,-115,,,0.5114,-0.0440
-Prop,TB @ ATL,Emeka Egbuka over 38.5 rec_yds,38.5,-111,,,0.4993,-0.0509
-Prop,TB @ ATL,Emeka Egbuka under 38.5 rec_yds,38.5,-113,,,0.5007,-0.0562
-Prop,TB @ ATL,Zachariah Branch over 34.5 rec_yds,34.5,-111,,,0.4907,-0.0672
-Prop,TB @ ATL,Zachariah Branch under 34.5 rec_yds,34.5,-113,,,0.5093,-0.0401
-Prop,TB @ ATL,Jalen McMillan over 27.5 rec_yds,27.5,-109,,,0.4855,-0.0692
-Prop,TB @ ATL,Jalen McMillan under 27.5 rec_yds,27.5,-115,,,0.5145,-0.0380
-Prop,TB @ ATL,Cade Otton over 25.5 rec_yds,25.5,-110,,,0.5057,-0.0345
-Prop,TB @ ATL,Cade Otton under 25.5 rec_yds,25.5,-114,,,0.4943,-0.0722
-Prop,TB @ ATL,Josh Williams over 20.5 rec_yds,20.5,-109,,,0.4814,-0.0769
-Prop,TB @ ATL,Josh Williams under 20.5 rec_yds,20.5,-115,,,0.5186,-0.0305
-Prop,TB @ ATL,Chris Godwin Jr. over 10.5 rec_yds,10.5,-111,,,0.5093,-0.0318
-Prop,TB @ ATL,Chris Godwin Jr. under 10.5 rec_yds,10.5,-113,,,0.4907,-0.0751
-Prop,TB @ ATL,Tez Johnson over 5.5 rec_yds,5.5,-111,,,0.5088,-0.0327
+Prop,TB @ ATL,Baker Mayfield over 213.5 pass_yds,213.5,-112,,,0.4982,-0.0569
+Prop,TB @ ATL,Baker Mayfield under 213.5 pass_yds,213.5,-112,,,0.5018,-0.0502
+Prop,TB @ ATL,Daniel Jones over 201.5 pass_yds,201.5,-112,,,0.4830,-0.0857
+Prop,TB @ ATL,Daniel Jones under 201.5 pass_yds,201.5,-112,,,0.5170,-0.0214
+Prop,TB @ ATL,Kyle Pitts Sr. over 45.5 rec_yds,45.5,-110,,,0.4875,-0.0694
+Prop,TB @ ATL,Kyle Pitts Sr. under 45.5 rec_yds,45.5,-114,,,0.5125,-0.0379
+Prop,TB @ ATL,Jahan Dotson over 43.5 rec_yds,43.5,-110,,,0.4899,-0.0647
+Prop,TB @ ATL,Jahan Dotson under 43.5 rec_yds,43.5,-114,,,0.5101,-0.0425
+Prop,TB @ ATL,Ted Hurst III over 40.5 rec_yds,40.5,-109,,,0.4885,-0.0634
+Prop,TB @ ATL,Ted Hurst III under 40.5 rec_yds,40.5,-115,,,0.5115,-0.0437
+Prop,TB @ ATL,Emeka Egbuka over 38.5 rec_yds,38.5,-111,,,0.4991,-0.0513
+Prop,TB @ ATL,Emeka Egbuka under 38.5 rec_yds,38.5,-113,,,0.5009,-0.0558
+Prop,TB @ ATL,Zachariah Branch over 34.5 rec_yds,34.5,-111,,,0.4909,-0.0669
+Prop,TB @ ATL,Zachariah Branch under 34.5 rec_yds,34.5,-113,,,0.5091,-0.0403
+Prop,TB @ ATL,Jalen McMillan over 27.5 rec_yds,27.5,-109,,,0.4853,-0.0694
+Prop,TB @ ATL,Jalen McMillan under 27.5 rec_yds,27.5,-115,,,0.5147,-0.0378
+Prop,TB @ ATL,Cade Otton over 25.5 rec_yds,25.5,-110,,,0.5056,-0.0347
+Prop,TB @ ATL,Cade Otton under 25.5 rec_yds,25.5,-114,,,0.4944,-0.0720
+Prop,TB @ ATL,Josh Williams over 20.5 rec_yds,20.5,-109,,,0.4813,-0.0771
+Prop,TB @ ATL,Josh Williams under 20.5 rec_yds,20.5,-115,,,0.5187,-0.0303
+Prop,TB @ ATL,Chris Godwin Jr. over 10.5 rec_yds,10.5,-111,,,0.5093,-0.0319
+Prop,TB @ ATL,Chris Godwin Jr. under 10.5 rec_yds,10.5,-113,,,0.4907,-0.0750
+Prop,TB @ ATL,Tez Johnson over 5.5 rec_yds,5.5,-111,,,0.5088,-0.0328
 Prop,TB @ ATL,Tez Johnson under 5.5 rec_yds,5.5,-113,,,0.4912,-0.0742
-Prop,TB @ ATL,Kyle Pitts Sr. over 4.5 receptions,4.5,-118,,,0.4945,-0.0865
-Prop,TB @ ATL,Kyle Pitts Sr. under 4.5 receptions,4.5,-108,,,0.5055,-0.0264
-Prop,TB @ ATL,Emeka Egbuka over 3.5 receptions,3.5,-132,,,0.5302,-0.0682
-Prop,TB @ ATL,Emeka Egbuka under 3.5 receptions,3.5,104,,,0.4698,-0.0416
-Prop,TB @ ATL,Zachariah Branch over 3.5 receptions,3.5,-107,,,0.4671,-0.0964
-Prop,TB @ ATL,Zachariah Branch under 3.5 receptions,3.5,-119,,,0.5329,-0.0192
-Prop,TB @ ATL,Ted Hurst III over 3.5 receptions,3.5,112,,,0.4201,-0.1094
-Prop,TB @ ATL,Ted Hurst III under 3.5 receptions,3.5,-143,,,0.5799,-0.0146
-Prop,TB @ ATL,Cade Otton over 3.5 receptions,3.5,125,,,0.4141,-0.0684
-Prop,TB @ ATL,Cade Otton under 3.5 receptions,3.5,-159,,,0.5859,-0.0455
-Prop,TB @ ATL,Jahan Dotson over 2.5 receptions,2.5,-172,,,0.5916,-0.0645
-Prop,TB @ ATL,Jahan Dotson under 2.5 receptions,2.5,134,,,0.4084,-0.0443
-Prop,TB @ ATL,Jalen McMillan over 2.5 receptions,2.5,-119,,,0.4909,-0.0966
-Prop,TB @ ATL,Jalen McMillan under 2.5 receptions,2.5,-107,,,0.5091,-0.0151
+Prop,TB @ ATL,Kyle Pitts Sr. over 4.5 receptions,4.5,-118,,,0.4947,-0.0861
+Prop,TB @ ATL,Kyle Pitts Sr. under 4.5 receptions,4.5,-108,,,0.5053,-0.0267
+Prop,TB @ ATL,Emeka Egbuka over 3.5 receptions,3.5,-132,,,0.5300,-0.0684
+Prop,TB @ ATL,Emeka Egbuka under 3.5 receptions,3.5,104,,,0.4700,-0.0413
+Prop,TB @ ATL,Zachariah Branch over 3.5 receptions,3.5,-107,,,0.4671,-0.0963
+Prop,TB @ ATL,Zachariah Branch under 3.5 receptions,3.5,-119,,,0.5329,-0.0193
+Prop,TB @ ATL,Ted Hurst III over 3.5 receptions,3.5,112,,,0.4200,-0.1096
+Prop,TB @ ATL,Ted Hurst III under 3.5 receptions,3.5,-143,,,0.5800,-0.0144
+Prop,TB @ ATL,Cade Otton over 3.5 receptions,3.5,125,,,0.4140,-0.0686
+Prop,TB @ ATL,Cade Otton under 3.5 receptions,3.5,-159,,,0.5860,-0.0454
+Prop,TB @ ATL,Jahan Dotson over 2.5 receptions,2.5,-172,,,0.5917,-0.0643
+Prop,TB @ ATL,Jahan Dotson under 2.5 receptions,2.5,134,,,0.4083,-0.0445
+Prop,TB @ ATL,Jalen McMillan over 2.5 receptions,2.5,-119,,,0.4908,-0.0967
+Prop,TB @ ATL,Jalen McMillan under 2.5 receptions,2.5,-107,,,0.5092,-0.0150
 Prop,TB @ ATL,Josh Williams over 2.5 receptions,2.5,-114,,,0.4859,-0.0879
-Prop,TB @ ATL,Josh Williams under 2.5 receptions,2.5,-112,,,0.5141,-0.0269
-Prop,TB @ ATL,Chris Godwin Jr. over 1.5 receptions,1.5,-128,,,0.5380,-0.0416
-Prop,TB @ ATL,Chris Godwin Jr. under 1.5 receptions,1.5,100,,,0.4620,-0.0761
-Prop,TB @ ATL,Tez Johnson over 0.5 receptions,0.5,-165,,,0.5860,-0.0588
-Prop,TB @ ATL,Tez Johnson under 0.5 receptions,0.5,129,,,0.4140,-0.0520
-Prop,TB @ ATL,Sean Tucker over 74.5 rush_yds,74.5,-112,,,0.4918,-0.0691
-Prop,TB @ ATL,Sean Tucker under 74.5 rush_yds,74.5,-112,,,0.5082,-0.0381
-Prop,TB @ ATL,Brian Robinson Jr. over 59.5 rush_yds,59.5,-112,,,0.4831,-0.0856
-Prop,TB @ ATL,Brian Robinson Jr. under 59.5 rush_yds,59.5,-112,,,0.5169,-0.0215
-Prop,TB @ ATL,Baker Mayfield over 16.5 rush_yds,16.5,-111,,,0.4997,-0.0500
-Prop,TB @ ATL,Baker Mayfield under 16.5 rush_yds,16.5,-113,,,0.5003,-0.0570
+Prop,TB @ ATL,Josh Williams under 2.5 receptions,2.5,-112,,,0.5141,-0.0268
+Prop,TB @ ATL,Chris Godwin Jr. over 1.5 receptions,1.5,-128,,,0.5380,-0.0418
+Prop,TB @ ATL,Chris Godwin Jr. under 1.5 receptions,1.5,100,,,0.4620,-0.0759
+Prop,TB @ ATL,Tez Johnson over 0.5 receptions,0.5,-165,,,0.5859,-0.0589
+Prop,TB @ ATL,Tez Johnson under 0.5 receptions,0.5,129,,,0.4141,-0.0518
+Prop,TB @ ATL,Sean Tucker over 74.5 rush_yds,74.5,-112,,,0.4917,-0.0692
+Prop,TB @ ATL,Sean Tucker under 74.5 rush_yds,74.5,-112,,,0.5083,-0.0379
+Prop,TB @ ATL,Brian Robinson Jr. over 59.5 rush_yds,59.5,-112,,,0.4832,-0.0854
+Prop,TB @ ATL,Brian Robinson Jr. under 59.5 rush_yds,59.5,-112,,,0.5168,-0.0217
+Prop,TB @ ATL,Baker Mayfield over 16.5 rush_yds,16.5,-111,,,0.4996,-0.0502
+Prop,TB @ ATL,Baker Mayfield under 16.5 rush_yds,16.5,-113,,,0.5004,-0.0568
 Prop,TB @ ATL,Josh Williams over 10.5 rush_yds,10.5,-105,,,0.4744,-0.0738
-Prop,TB @ ATL,Josh Williams under 10.5 rush_yds,10.5,-119,,,0.5256,-0.0328
-Prop,TB @ ATL,Khalil Herbert over 10.5 rush_yds,10.5,-103,,,0.4627,-0.0880
-Prop,TB @ ATL,Khalil Herbert under 10.5 rush_yds,10.5,-121,,,0.5373,-0.0187
-Prop,TB @ ATL,Daniel Jones over 9.5 rush_yds,9.5,-112,,,0.4938,-0.0654
-Prop,TB @ ATL,Daniel Jones under 9.5 rush_yds,9.5,-112,,,0.5062,-0.0418
+Prop,TB @ ATL,Josh Williams under 10.5 rush_yds,10.5,-119,,,0.5256,-0.0327
+Prop,TB @ ATL,Khalil Herbert over 10.5 rush_yds,10.5,-103,,,0.4628,-0.0879
+Prop,TB @ ATL,Khalil Herbert under 10.5 rush_yds,10.5,-121,,,0.5372,-0.0188
+Prop,TB @ ATL,Daniel Jones over 9.5 rush_yds,9.5,-112,,,0.4939,-0.0652
+Prop,TB @ ATL,Daniel Jones under 9.5 rush_yds,9.5,-112,,,0.5061,-0.0420
 Prop,CLE @ BAL,Jacoby Brissett over 227.5 pass_yds,227.5,-111,,,0.5008,-0.0480
 Prop,CLE @ BAL,Jacoby Brissett under 227.5 pass_yds,227.5,-113,,,0.4992,-0.0590
 Prop,CLE @ BAL,Shedeur Sanders over 216.5 pass_yds,216.5,-112,,,0.4884,-0.0755
@@ -207,54 +207,54 @@ Prop,CAR @ PIT,Bryce Young over 230.5 pass_yds,230.5,-113,,,0.5055,-0.0471
 Prop,CAR @ PIT,Bryce Young under 230.5 pass_yds,230.5,-111,,,0.4945,-0.0600
 Prop,CAR @ PIT,Tetairoa McMillan over 70.5 rec_yds,70.5,-111,,,0.5001,-0.0495
 Prop,CAR @ PIT,Tetairoa McMillan under 70.5 rec_yds,70.5,-113,,,0.4999,-0.0576
-Prop,CAR @ PIT,DK Metcalf over 43.5 rec_yds,43.5,-114,,,0.5037,-0.0544
-Prop,CAR @ PIT,DK Metcalf under 43.5 rec_yds,43.5,-110,,,0.4963,-0.0526
+Prop,CAR @ PIT,DK Metcalf over 43.5 rec_yds,43.5,-114,,,0.5039,-0.0541
+Prop,CAR @ PIT,DK Metcalf under 43.5 rec_yds,43.5,-110,,,0.4961,-0.0529
 Prop,CAR @ PIT,Tommy Tremble over 38.5 rec_yds,38.5,-113,,,0.4972,-0.0627
 Prop,CAR @ PIT,Tommy Tremble under 38.5 rec_yds,38.5,-111,,,0.5028,-0.0443
-Prop,CAR @ PIT,Germie Bernard over 26.5 rec_yds,26.5,-112,,,0.5043,-0.0454
-Prop,CAR @ PIT,Germie Bernard under 26.5 rec_yds,26.5,-111,,,0.4957,-0.0577
-Prop,CAR @ PIT,Darnell Washington over 21.5 rec_yds,21.5,-113,,,0.5032,-0.0516
-Prop,CAR @ PIT,Darnell Washington under 21.5 rec_yds,21.5,-111,,,0.4968,-0.0556
+Prop,CAR @ PIT,Germie Bernard over 26.5 rec_yds,26.5,-112,,,0.5044,-0.0452
+Prop,CAR @ PIT,Germie Bernard under 26.5 rec_yds,26.5,-111,,,0.4956,-0.0580
+Prop,CAR @ PIT,Darnell Washington over 21.5 rec_yds,21.5,-113,,,0.5033,-0.0514
+Prop,CAR @ PIT,Darnell Washington under 21.5 rec_yds,21.5,-111,,,0.4967,-0.0558
 Prop,CAR @ PIT,Chuba Hubbard over 19.5 rec_yds,19.5,-108,,,0.5018,-0.0336
 Prop,CAR @ PIT,Chuba Hubbard under 19.5 rec_yds,19.5,-116,,,0.4982,-0.0723
-Prop,CAR @ PIT,Jaylen Warren over 17.5 rec_yds,17.5,-107,,,0.4977,-0.0371
-Prop,CAR @ PIT,Jaylen Warren under 17.5 rec_yds,17.5,-117,,,0.5023,-0.0685
+Prop,CAR @ PIT,Jaylen Warren over 17.5 rec_yds,17.5,-107,,,0.4979,-0.0369
+Prop,CAR @ PIT,Jaylen Warren under 17.5 rec_yds,17.5,-117,,,0.5021,-0.0687
 Prop,CAR @ PIT,Mitchell Evans over 15.5 rec_yds,15.5,-108,,,0.4935,-0.0496
 Prop,CAR @ PIT,Mitchell Evans under 15.5 rec_yds,15.5,-116,,,0.5065,-0.0568
-Prop,CAR @ PIT,Michael Pittman Jr. over 8.5 rec_yds,8.5,-112,,,0.5085,-0.0375
-Prop,CAR @ PIT,Michael Pittman Jr. under 8.5 rec_yds,8.5,-112,,,0.4915,-0.0696
-Prop,CAR @ PIT,Rico Dowdle over 7.5 rec_yds,7.5,-120,,,0.5165,-0.0531
-Prop,CAR @ PIT,Rico Dowdle under 7.5 rec_yds,7.5,-104,,,0.4835,-0.0515
-Prop,CAR @ PIT,Roman Wilson over 5.5 rec_yds,5.5,-115,,,0.5008,-0.0638
+Prop,CAR @ PIT,Michael Pittman Jr. over 8.5 rec_yds,8.5,-112,,,0.5085,-0.0374
+Prop,CAR @ PIT,Michael Pittman Jr. under 8.5 rec_yds,8.5,-112,,,0.4915,-0.0697
+Prop,CAR @ PIT,Rico Dowdle over 7.5 rec_yds,7.5,-120,,,0.5166,-0.0530
+Prop,CAR @ PIT,Rico Dowdle under 7.5 rec_yds,7.5,-104,,,0.4834,-0.0517
+Prop,CAR @ PIT,Roman Wilson over 5.5 rec_yds,5.5,-115,,,0.5008,-0.0637
 Prop,CAR @ PIT,Roman Wilson under 5.5 rec_yds,5.5,-109,,,0.4992,-0.0428
 Prop,CAR @ PIT,Tetairoa McMillan over 5.5 receptions,5.5,-111,,,0.4659,-0.1144
 Prop,CAR @ PIT,Tetairoa McMillan under 5.5 receptions,5.5,-115,,,0.5341,-0.0014
 Prop,CAR @ PIT,Tommy Tremble over 3.5 receptions,3.5,-141,,,0.5456,-0.0675
 Prop,CAR @ PIT,Tommy Tremble under 3.5 receptions,3.5,111,,,0.4544,-0.0412
-Prop,CAR @ PIT,DK Metcalf over 3.5 receptions,3.5,-103,,,0.4786,-0.0568
-Prop,CAR @ PIT,DK Metcalf under 3.5 receptions,3.5,-124,,,0.5214,-0.0581
-Prop,CAR @ PIT,Germie Bernard over 3.5 receptions,3.5,135,,,0.4096,-0.0375
-Prop,CAR @ PIT,Germie Bernard under 3.5 receptions,3.5,-172,,,0.5904,-0.0663
+Prop,CAR @ PIT,DK Metcalf over 3.5 receptions,3.5,-103,,,0.4787,-0.0565
+Prop,CAR @ PIT,DK Metcalf under 3.5 receptions,3.5,-124,,,0.5213,-0.0583
+Prop,CAR @ PIT,Germie Bernard over 3.5 receptions,3.5,135,,,0.4097,-0.0373
+Prop,CAR @ PIT,Germie Bernard under 3.5 receptions,3.5,-172,,,0.5903,-0.0665
 Prop,CAR @ PIT,Chuba Hubbard over 2.5 receptions,2.5,-165,,,0.5970,-0.0412
 Prop,CAR @ PIT,Chuba Hubbard under 2.5 receptions,2.5,129,,,0.4030,-0.0772
-Prop,CAR @ PIT,Jaylen Warren over 2.5 receptions,2.5,-122,,,0.5164,-0.0604
-Prop,CAR @ PIT,Jaylen Warren under 2.5 receptions,2.5,-105,,,0.4836,-0.0558
-Prop,CAR @ PIT,Darnell Washington over 2.5 receptions,2.5,114,,,0.4265,-0.0872
-Prop,CAR @ PIT,Darnell Washington under 2.5 receptions,2.5,-146,,,0.5735,-0.0338
+Prop,CAR @ PIT,Jaylen Warren over 2.5 receptions,2.5,-122,,,0.5165,-0.0601
+Prop,CAR @ PIT,Jaylen Warren under 2.5 receptions,2.5,-105,,,0.4835,-0.0561
+Prop,CAR @ PIT,Darnell Washington over 2.5 receptions,2.5,114,,,0.4266,-0.0870
+Prop,CAR @ PIT,Darnell Washington under 2.5 receptions,2.5,-146,,,0.5734,-0.0339
 Prop,CAR @ PIT,Mitchell Evans over 1.5 receptions,1.5,-158,,,0.5800,-0.0530
 Prop,CAR @ PIT,Mitchell Evans under 1.5 receptions,1.5,123,,,0.4200,-0.0633
-Prop,CAR @ PIT,Rico Dowdle over 1.5 receptions,1.5,-108,,,0.4929,-0.0507
-Prop,CAR @ PIT,Rico Dowdle under 1.5 receptions,1.5,-118,,,0.5071,-0.0632
-Prop,CAR @ PIT,Michael Pittman Jr. over 1.5 receptions,1.5,160,,,0.3727,-0.0310
-Prop,CAR @ PIT,Michael Pittman Jr. under 1.5 receptions,1.5,-206,,,0.6273,-0.0682
-Prop,CAR @ PIT,Roman Wilson over 0.5 receptions,0.5,-162,,,0.5855,-0.0531
-Prop,CAR @ PIT,Roman Wilson under 0.5 receptions,0.5,127,,,0.4145,-0.0591
+Prop,CAR @ PIT,Rico Dowdle over 1.5 receptions,1.5,-108,,,0.4930,-0.0505
+Prop,CAR @ PIT,Rico Dowdle under 1.5 receptions,1.5,-118,,,0.5070,-0.0633
+Prop,CAR @ PIT,Michael Pittman Jr. over 1.5 receptions,1.5,160,,,0.3728,-0.0308
+Prop,CAR @ PIT,Michael Pittman Jr. under 1.5 receptions,1.5,-206,,,0.6272,-0.0683
+Prop,CAR @ PIT,Roman Wilson over 0.5 receptions,0.5,-162,,,0.5856,-0.0530
+Prop,CAR @ PIT,Roman Wilson under 0.5 receptions,0.5,127,,,0.4144,-0.0592
 Prop,CAR @ PIT,Chuba Hubbard over 81.5 rush_yds,81.5,-110,,,0.4995,-0.0464
 Prop,CAR @ PIT,Chuba Hubbard under 81.5 rush_yds,81.5,-114,,,0.5005,-0.0605
-Prop,CAR @ PIT,Jaylen Warren over 52.5 rush_yds,52.5,-112,,,0.5022,-0.0494
-Prop,CAR @ PIT,Jaylen Warren under 52.5 rush_yds,52.5,-112,,,0.4978,-0.0577
-Prop,CAR @ PIT,Rico Dowdle over 37.5 rush_yds,37.5,-110,,,0.4971,-0.0510
-Prop,CAR @ PIT,Rico Dowdle under 37.5 rush_yds,37.5,-114,,,0.5029,-0.0560
+Prop,CAR @ PIT,Jaylen Warren over 52.5 rush_yds,52.5,-112,,,0.5023,-0.0492
+Prop,CAR @ PIT,Jaylen Warren under 52.5 rush_yds,52.5,-112,,,0.4977,-0.0579
+Prop,CAR @ PIT,Rico Dowdle over 37.5 rush_yds,37.5,-110,,,0.4972,-0.0507
+Prop,CAR @ PIT,Rico Dowdle under 37.5 rush_yds,37.5,-114,,,0.5028,-0.0562
 Prop,CAR @ PIT,Jonathon Brooks over 17.5 rush_yds,17.5,-111,,,0.5022,-0.0454
 Prop,CAR @ PIT,Jonathon Brooks under 17.5 rush_yds,17.5,-113,,,0.4978,-0.0616
 Prop,CAR @ PIT,Bryce Young over 3.5 rush_yds,3.5,-116,,,0.4868,-0.0936
@@ -421,80 +421,80 @@ Prop,TEN @ LV,Fernando Mendoza over 20.5 rush_yds,20.5,-111,,,0.5005,-0.0486
 Prop,TEN @ LV,Fernando Mendoza under 20.5 rush_yds,20.5,-113,,,0.4995,-0.0585
 Prop,TEN @ LV,Cam Ward over 14.5 rush_yds,14.5,-115,,,0.5080,-0.0504
 Prop,TEN @ LV,Cam Ward under 14.5 rush_yds,14.5,-109,,,0.4920,-0.0565
-Prop,SF @ KC,Brock Purdy over 255.5 pass_yds,255.5,-112,,,0.4983,-0.0569
-Prop,SF @ KC,Brock Purdy under 255.5 pass_yds,255.5,-111,,,0.5017,-0.0462
-Prop,SF @ KC,Patrick Mahomes over 243.5 pass_yds,243.5,-112,,,0.4989,-0.0556
-Prop,SF @ KC,Patrick Mahomes under 243.5 pass_yds,243.5,-112,,,0.5011,-0.0516
-Prop,SF @ KC,George Kittle over 64.5 rec_yds,64.5,-112,,,0.4893,-0.0739
-Prop,SF @ KC,George Kittle under 64.5 rec_yds,64.5,-112,,,0.5107,-0.0333
-Prop,SF @ KC,Travis Kelce over 59.5 rec_yds,59.5,-110,,,0.4966,-0.0519
-Prop,SF @ KC,Travis Kelce under 59.5 rec_yds,59.5,-114,,,0.5034,-0.0551
-Prop,SF @ KC,Keenan Allen over 43.5 rec_yds,43.5,-113,,,0.4989,-0.0595
-Prop,SF @ KC,Keenan Allen under 43.5 rec_yds,43.5,-111,,,0.5011,-0.0475
-Prop,SF @ KC,Christian McCaffrey over 39.5 rec_yds,39.5,-115,,,0.5100,-0.0465
-Prop,SF @ KC,Christian McCaffrey under 39.5 rec_yds,39.5,-109,,,0.4900,-0.0605
-Prop,SF @ KC,Rashee Rice over 37.5 rec_yds,37.5,-109,,,0.5018,-0.0378
-Prop,SF @ KC,Rashee Rice under 37.5 rec_yds,37.5,-115,,,0.4982,-0.0686
-Prop,SF @ KC,Josh Downs over 36.5 rec_yds,36.5,-111,,,0.4991,-0.0513
-Prop,SF @ KC,Josh Downs under 36.5 rec_yds,36.5,-113,,,0.5009,-0.0558
-Prop,SF @ KC,Jordan Watkins over 31.5 rec_yds,31.5,-115,,,0.4976,-0.0697
-Prop,SF @ KC,Jordan Watkins under 31.5 rec_yds,31.5,-109,,,0.5024,-0.0367
-Prop,SF @ KC,Demarcus Robinson over 17.5 rec_yds,17.5,-112,,,0.4884,-0.0755
-Prop,SF @ KC,Demarcus Robinson under 17.5 rec_yds,17.5,-112,,,0.5116,-0.0316
-Prop,SF @ KC,Cyrus Allen over 17.5 rec_yds,17.5,-111,,,0.5018,-0.0462
-Prop,SF @ KC,Cyrus Allen under 17.5 rec_yds,17.5,-113,,,0.4982,-0.0608
-Prop,SF @ KC,Kenneth Walker III over 16.5 rec_yds,16.5,-117,,,0.5097,-0.0547
-Prop,SF @ KC,Kenneth Walker III under 16.5 rec_yds,16.5,-107,,,0.4903,-0.0514
-Prop,SF @ KC,Noah Gray over 14.5 rec_yds,14.5,-112,,,0.5042,-0.0456
-Prop,SF @ KC,Noah Gray under 14.5 rec_yds,14.5,-112,,,0.4958,-0.0615
-Prop,SF @ KC,Xavier Worthy over 12.5 rec_yds,12.5,-111,,,0.4971,-0.0550
-Prop,SF @ KC,Xavier Worthy under 12.5 rec_yds,12.5,-113,,,0.5029,-0.0521
-Prop,SF @ KC,Emmett Johnson over 10.5 rec_yds,10.5,-107,,,0.4969,-0.0387
-Prop,SF @ KC,Emmett Johnson under 10.5 rec_yds,10.5,-117,,,0.5031,-0.0669
+Prop,SF @ KC,Brock Purdy over 255.5 pass_yds,255.5,-112,,,0.4984,-0.0565
+Prop,SF @ KC,Brock Purdy under 255.5 pass_yds,255.5,-111,,,0.5016,-0.0466
+Prop,SF @ KC,Patrick Mahomes over 243.5 pass_yds,243.5,-112,,,0.4986,-0.0562
+Prop,SF @ KC,Patrick Mahomes under 243.5 pass_yds,243.5,-112,,,0.5014,-0.0510
+Prop,SF @ KC,George Kittle over 64.5 rec_yds,64.5,-112,,,0.4894,-0.0737
+Prop,SF @ KC,George Kittle under 64.5 rec_yds,64.5,-112,,,0.5106,-0.0335
+Prop,SF @ KC,Travis Kelce over 59.5 rec_yds,59.5,-110,,,0.4964,-0.0523
+Prop,SF @ KC,Travis Kelce under 59.5 rec_yds,59.5,-114,,,0.5036,-0.0546
+Prop,SF @ KC,Keenan Allen over 43.5 rec_yds,43.5,-113,,,0.4990,-0.0594
+Prop,SF @ KC,Keenan Allen under 43.5 rec_yds,43.5,-111,,,0.5010,-0.0477
+Prop,SF @ KC,Christian McCaffrey over 39.5 rec_yds,39.5,-115,,,0.5101,-0.0464
+Prop,SF @ KC,Christian McCaffrey under 39.5 rec_yds,39.5,-109,,,0.4899,-0.0606
+Prop,SF @ KC,Rashee Rice over 37.5 rec_yds,37.5,-109,,,0.5017,-0.0381
+Prop,SF @ KC,Rashee Rice under 37.5 rec_yds,37.5,-115,,,0.4983,-0.0683
+Prop,SF @ KC,Josh Downs over 36.5 rec_yds,36.5,-111,,,0.4989,-0.0515
+Prop,SF @ KC,Josh Downs under 36.5 rec_yds,36.5,-113,,,0.5011,-0.0555
+Prop,SF @ KC,Jordan Watkins over 31.5 rec_yds,31.5,-115,,,0.4977,-0.0695
+Prop,SF @ KC,Jordan Watkins under 31.5 rec_yds,31.5,-109,,,0.5023,-0.0369
+Prop,SF @ KC,Demarcus Robinson over 17.5 rec_yds,17.5,-112,,,0.4938,-0.0652
+Prop,SF @ KC,Demarcus Robinson under 17.5 rec_yds,17.5,-112,,,0.5062,-0.0419
+Prop,SF @ KC,Cyrus Allen over 17.5 rec_yds,17.5,-111,,,0.5016,-0.0465
+Prop,SF @ KC,Cyrus Allen under 17.5 rec_yds,17.5,-113,,,0.4984,-0.0606
+Prop,SF @ KC,Kenneth Walker III over 16.5 rec_yds,16.5,-117,,,0.5096,-0.0549
+Prop,SF @ KC,Kenneth Walker III under 16.5 rec_yds,16.5,-107,,,0.4904,-0.0512
+Prop,SF @ KC,Noah Gray over 14.5 rec_yds,14.5,-112,,,0.5041,-0.0458
+Prop,SF @ KC,Noah Gray under 14.5 rec_yds,14.5,-112,,,0.4959,-0.0613
+Prop,SF @ KC,Xavier Worthy over 12.5 rec_yds,12.5,-111,,,0.4971,-0.0551
+Prop,SF @ KC,Xavier Worthy under 12.5 rec_yds,12.5,-113,,,0.5029,-0.0520
+Prop,SF @ KC,Emmett Johnson over 10.5 rec_yds,10.5,-107,,,0.4969,-0.0388
+Prop,SF @ KC,Emmett Johnson under 10.5 rec_yds,10.5,-117,,,0.5031,-0.0668
 Prop,SF @ KC,Brandin Cooks over 8.5 rec_yds,8.5,-116,,,0.5037,-0.0621
-Prop,SF @ KC,Brandin Cooks under 8.5 rec_yds,8.5,-108,,,0.4963,-0.0441
-Prop,SF @ KC,George Kittle over 5.5 receptions,5.5,102,,,0.4712,-0.0483
-Prop,SF @ KC,George Kittle under 5.5 receptions,5.5,-131,,,0.5288,-0.0675
-Prop,SF @ KC,Travis Kelce over 5.5 receptions,5.5,124,,,0.3914,-0.1234
-Prop,SF @ KC,Travis Kelce under 5.5 receptions,5.5,-158,,,0.6086,-0.0061
-Prop,SF @ KC,Keenan Allen over 4.5 receptions,4.5,114,,,0.4323,-0.0748
-Prop,SF @ KC,Keenan Allen under 4.5 receptions,4.5,-146,,,0.5677,-0.0435
-Prop,SF @ KC,Christian McCaffrey over 4.5 receptions,4.5,116,,,0.4224,-0.0876
-Prop,SF @ KC,Christian McCaffrey under 4.5 receptions,4.5,-148,,,0.5776,-0.0321
-Prop,SF @ KC,Rashee Rice over 3.5 receptions,3.5,-121,,,0.5091,-0.0702
-Prop,SF @ KC,Rashee Rice under 3.5 receptions,3.5,-105,,,0.4909,-0.0416
-Prop,SF @ KC,Josh Downs over 3.5 receptions,3.5,113,,,0.4237,-0.0975
-Prop,SF @ KC,Josh Downs under 3.5 receptions,3.5,-144,,,0.5763,-0.0235
-Prop,SF @ KC,Kenneth Walker III over 2.5 receptions,2.5,-155,,,0.5548,-0.0873
-Prop,SF @ KC,Kenneth Walker III under 2.5 receptions,2.5,121,,,0.4452,-0.0161
-Prop,SF @ KC,Jordan Watkins over 2.5 receptions,2.5,100,,,0.4494,-0.1011
-Prop,SF @ KC,Jordan Watkins under 2.5 receptions,2.5,-128,,,0.5506,-0.0193
-Prop,SF @ KC,Noah Gray over 1.5 receptions,1.5,-152,,,0.5714,-0.0528
-Prop,SF @ KC,Noah Gray under 1.5 receptions,1.5,119,,,0.4286,-0.0613
-Prop,SF @ KC,Demarcus Robinson over 1.5 receptions,1.5,-121,,,0.5208,-0.0489
-Prop,SF @ KC,Demarcus Robinson under 1.5 receptions,1.5,-105,,,0.4792,-0.0643
-Prop,SF @ KC,Cyrus Allen over 1.5 receptions,1.5,-107,,,0.4755,-0.0801
-Prop,SF @ KC,Cyrus Allen under 1.5 receptions,1.5,-119,,,0.5245,-0.0347
-Prop,SF @ KC,Emmett Johnson over 1.5 receptions,1.5,113,,,0.4327,-0.0783
-Prop,SF @ KC,Emmett Johnson under 1.5 receptions,1.5,-145,,,0.5673,-0.0415
-Prop,SF @ KC,Xavier Worthy over 1.5 receptions,1.5,123,,,0.4137,-0.0775
-Prop,SF @ KC,Xavier Worthy under 1.5 receptions,1.5,-157,,,0.5863,-0.0402
-Prop,SF @ KC,Brandin Cooks over 1.5 receptions,1.5,184,,,0.3179,-0.0970
-Prop,SF @ KC,Brandin Cooks under 1.5 receptions,1.5,-239,,,0.6821,-0.0326
-Prop,SF @ KC,Kenneth Walker III over 78.5 rush_yds,78.5,-113,,,0.4996,-0.0583
-Prop,SF @ KC,Kenneth Walker III under 78.5 rush_yds,78.5,-111,,,0.5004,-0.0487
-Prop,SF @ KC,Christian McCaffrey over 57.5 rush_yds,57.5,-112,,,0.4999,-0.0537
-Prop,SF @ KC,Christian McCaffrey under 57.5 rush_yds,57.5,-112,,,0.5001,-0.0534
-Prop,SF @ KC,Kaelon Black over 28.5 rush_yds,28.5,-108,,,0.4940,-0.0486
-Prop,SF @ KC,Kaelon Black under 28.5 rush_yds,28.5,-116,,,0.5060,-0.0578
-Prop,SF @ KC,Brock Purdy over 17.5 rush_yds,17.5,-108,,,0.4954,-0.0459
-Prop,SF @ KC,Brock Purdy under 17.5 rush_yds,17.5,-116,,,0.5046,-0.0604
-Prop,SF @ KC,Patrick Mahomes over 12.5 rush_yds,12.5,-113,,,0.5047,-0.0487
-Prop,SF @ KC,Patrick Mahomes under 12.5 rush_yds,12.5,-111,,,0.4953,-0.0584
-Prop,SF @ KC,Emmett Johnson over 11.5 rush_yds,11.5,-111,,,0.5072,-0.0360
-Prop,SF @ KC,Emmett Johnson under 11.5 rush_yds,11.5,-113,,,0.4928,-0.0710
+Prop,SF @ KC,Brandin Cooks under 8.5 rec_yds,8.5,-108,,,0.4963,-0.0442
+Prop,SF @ KC,George Kittle over 5.5 receptions,5.5,102,,,0.4712,-0.0482
+Prop,SF @ KC,George Kittle under 5.5 receptions,5.5,-131,,,0.5288,-0.0676
+Prop,SF @ KC,Travis Kelce over 5.5 receptions,5.5,124,,,0.3912,-0.1237
+Prop,SF @ KC,Travis Kelce under 5.5 receptions,5.5,-158,,,0.6088,-0.0059
+Prop,SF @ KC,Keenan Allen over 4.5 receptions,4.5,114,,,0.4324,-0.0747
+Prop,SF @ KC,Keenan Allen under 4.5 receptions,4.5,-146,,,0.5676,-0.0436
+Prop,SF @ KC,Christian McCaffrey over 4.5 receptions,4.5,116,,,0.4225,-0.0875
+Prop,SF @ KC,Christian McCaffrey under 4.5 receptions,4.5,-148,,,0.5775,-0.0322
+Prop,SF @ KC,Rashee Rice over 3.5 receptions,3.5,-121,,,0.5090,-0.0704
+Prop,SF @ KC,Rashee Rice under 3.5 receptions,3.5,-105,,,0.4910,-0.0413
+Prop,SF @ KC,Josh Downs over 3.5 receptions,3.5,113,,,0.4236,-0.0978
+Prop,SF @ KC,Josh Downs under 3.5 receptions,3.5,-144,,,0.5764,-0.0233
+Prop,SF @ KC,Kenneth Walker III over 2.5 receptions,2.5,-155,,,0.5547,-0.0875
+Prop,SF @ KC,Kenneth Walker III under 2.5 receptions,2.5,121,,,0.4453,-0.0158
+Prop,SF @ KC,Jordan Watkins over 2.5 receptions,2.5,100,,,0.4495,-0.1011
+Prop,SF @ KC,Jordan Watkins under 2.5 receptions,2.5,-128,,,0.5505,-0.0194
+Prop,SF @ KC,Noah Gray over 1.5 receptions,1.5,-152,,,0.5712,-0.0529
+Prop,SF @ KC,Noah Gray under 1.5 receptions,1.5,119,,,0.4288,-0.0610
+Prop,SF @ KC,Demarcus Robinson over 1.5 receptions,1.5,-121,,,0.5208,-0.0488
+Prop,SF @ KC,Demarcus Robinson under 1.5 receptions,1.5,-105,,,0.4792,-0.0644
+Prop,SF @ KC,Cyrus Allen over 1.5 receptions,1.5,-107,,,0.4754,-0.0803
+Prop,SF @ KC,Cyrus Allen under 1.5 receptions,1.5,-119,,,0.5246,-0.0346
+Prop,SF @ KC,Emmett Johnson over 1.5 receptions,1.5,113,,,0.4327,-0.0785
+Prop,SF @ KC,Emmett Johnson under 1.5 receptions,1.5,-145,,,0.5673,-0.0414
+Prop,SF @ KC,Xavier Worthy over 1.5 receptions,1.5,123,,,0.4136,-0.0776
+Prop,SF @ KC,Xavier Worthy under 1.5 receptions,1.5,-157,,,0.5864,-0.0401
+Prop,SF @ KC,Brandin Cooks over 1.5 receptions,1.5,184,,,0.3180,-0.0969
+Prop,SF @ KC,Brandin Cooks under 1.5 receptions,1.5,-239,,,0.6820,-0.0326
+Prop,SF @ KC,Kenneth Walker III over 78.5 rush_yds,78.5,-113,,,0.4994,-0.0586
+Prop,SF @ KC,Kenneth Walker III under 78.5 rush_yds,78.5,-111,,,0.5006,-0.0485
+Prop,SF @ KC,Christian McCaffrey over 57.5 rush_yds,57.5,-112,,,0.5000,-0.0536
+Prop,SF @ KC,Christian McCaffrey under 57.5 rush_yds,57.5,-112,,,0.5000,-0.0536
+Prop,SF @ KC,Kaelon Black over 28.5 rush_yds,28.5,-108,,,0.4941,-0.0485
+Prop,SF @ KC,Kaelon Black under 28.5 rush_yds,28.5,-116,,,0.5059,-0.0579
+Prop,SF @ KC,Brock Purdy over 17.5 rush_yds,17.5,-108,,,0.4955,-0.0458
+Prop,SF @ KC,Brock Purdy under 17.5 rush_yds,17.5,-116,,,0.5045,-0.0605
+Prop,SF @ KC,Patrick Mahomes over 12.5 rush_yds,12.5,-113,,,0.5046,-0.0489
+Prop,SF @ KC,Patrick Mahomes under 12.5 rush_yds,12.5,-111,,,0.4954,-0.0582
+Prop,SF @ KC,Emmett Johnson over 11.5 rush_yds,11.5,-111,,,0.5071,-0.0360
+Prop,SF @ KC,Emmett Johnson under 11.5 rush_yds,11.5,-113,,,0.4929,-0.0710
 Prop,JAX @ DAL,Dak Prescott over 260.5 pass_yds,260.5,-112,,,0.4975,-0.0583
-Prop,JAX @ DAL,Dak Prescott under 260.5 pass_yds,260.5,-112,,,0.5025,-0.0488
+Prop,JAX @ DAL,Dak Prescott under 260.5 pass_yds,260.5,-112,,,0.5025,-0.0489
 Prop,JAX @ DAL,Trevor Lawrence over 253.5 pass_yds,253.5,-112,,,0.5007,-0.0522
 Prop,JAX @ DAL,Trevor Lawrence under 253.5 pass_yds,253.5,-112,,,0.4993,-0.0550
 Prop,JAX @ DAL,CeeDee Lamb over 88.5 rec_yds,88.5,-113,,,0.5023,-0.0532

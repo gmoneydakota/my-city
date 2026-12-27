@@ -1,235 +1,73 @@
 kind,game,selection,line,dk_odds,p_model,p_market,p_blend,ev
-ML,DET @ CHI,CHI ML,,155.0,0.4143,0.3682,0.3700,-0.0565
-ML,DET @ CHI,DET ML,,-186.0,0.5857,0.6318,0.6300,-0.0313
-Spread,DET @ CHI,CHI +4.5,4.5,-106.0,0.5429,0.4907,0.4918,-0.0442
-Spread,DET @ CHI,DET -4.5,-4.5,-114.0,0.4571,0.5093,0.5082,-0.0460
-Total,DET @ CHI,Over 225.5,225.5,-110.0,0.5741,0.5000,0.5013,-0.0431
-Total,DET @ CHI,Under 225.5,225.5,-110.0,0.4259,0.5000,0.4987,-0.0479
-ML,PHX @ DAL,DAL ML,,-146.0,0.5560,0.5740,0.5733,-0.0340
-ML,PHX @ DAL,PHX ML,,123.0,0.4440,0.4260,0.4267,-0.0485
-Spread,PHX @ DAL,DAL -2.5,-2.5,-113.0,0.4844,0.5070,0.5065,-0.0453
-Spread,PHX @ DAL,PHX +2.5,2.5,-107.0,0.5156,0.4930,0.4935,-0.0453
-Total,PHX @ DAL,Over 220.5,220.5,-107.0,0.6261,0.4930,0.4953,-0.0418
-Total,PHX @ DAL,Under 220.5,220.5,-113.0,0.3739,0.5070,0.5047,-0.0487
-ML,MEM @ LAC,LAC ML,,311.0,0.1693,0.2169,0.2151,-0.1160
-ML,MEM @ LAC,MEM ML,,-394.0,0.8307,0.7831,0.7849,-0.0159
-Spread,MEM @ LAC,LAC +9.5,9.5,-111.0,0.3925,0.5023,0.5000,-0.0495
-Spread,MEM @ LAC,MEM -9.5,-9.5,-109.0,0.6075,0.4977,0.5000,-0.0413
-Total,MEM @ LAC,Over 221.5,221.5,-114.0,0.5096,0.5093,0.5093,-0.0440
-Total,MEM @ LAC,Under 221.5,221.5,-106.0,0.4904,0.4907,0.4907,-0.0464
-ML,OKC @ HOU,HOU ML,,-970.0,0.8953,0.8953,0.8953,-0.0124
-ML,OKC @ HOU,OKC ML,,640.0,0.1047,0.1047,0.1047,-0.2251
-Spread,OKC @ HOU,HOU -13.5,-13.5,-116.0,0.6113,0.5139,0.5160,-0.0392
-Spread,OKC @ HOU,OKC +13.5,13.5,-104.0,0.3887,0.4861,0.4840,-0.0506
-Total,OKC @ HOU,Over 216.5,216.5,-110.0,0.7115,0.5000,0.5036,-0.0386
-Total,OKC @ HOU,Under 216.5,216.5,-110.0,0.2885,0.5000,0.4964,-0.0523
-Prop,POR @ DET,Ausar Thompson over 5.5 assists,5.5,-111,,,0.4877,-0.0729
-Prop,POR @ DET,Ausar Thompson under 5.5 assists,5.5,-119,,,0.5123,-0.0572
-Prop,CHI @ ATL,Josh Giddey over 7.5 assists,7.5,-127,,,0.5276,-0.0569
-Prop,CHI @ ATL,Josh Giddey under 7.5 assists,7.5,-104,,,0.4724,-0.0734
-Prop,POR @ DET,Daniss Jenkins over 4.5 assists,4.5,-141,,,0.5569,-0.0481
-Prop,POR @ DET,Daniss Jenkins under 4.5 assists,4.5,107,,,0.4431,-0.0829
-Prop,POR @ DET,Duncan Robinson over 2.5 assists,2.5,105,,,0.4502,-0.0770
-Prop,POR @ DET,Duncan Robinson under 2.5 assists,2.5,-139,,,0.5498,-0.0547
-Prop,POR @ DET,Kevin Huerter over 3.5 assists,3.5,114,,,0.4292,-0.0816
-Prop,POR @ DET,Kevin Huerter under 3.5 assists,3.5,-151,,,0.5708,-0.0511
-Prop,CHI @ ATL,Caleb Wilson over 12.5 points,12.5,-112,,,0.4995,-0.0544
-Prop,CHI @ ATL,Caleb Wilson under 12.5 points,12.5,-114,,,0.5005,-0.0606
-Prop,POR @ DET,John Collins over 14.5 points,14.5,-103,,,0.4689,-0.0758
-Prop,POR @ DET,John Collins under 14.5 points,14.5,-124,,,0.5311,-0.0406
-Prop,CHI @ ATL,Tre Jones over 10.5 points,10.5,-112,,,0.4988,-0.0558
-Prop,CHI @ ATL,Tre Jones under 10.5 points,10.5,-114,,,0.5012,-0.0592
-Prop,CHI @ ATL,Isaac Okoro over 6.5 points,6.5,-110,,,0.5069,-0.0323
-Prop,CHI @ ATL,Isaac Okoro under 6.5 points,6.5,-116,,,0.4931,-0.0818
-Prop,CHI @ ATL,Norman Powell over 20.5 points,20.5,-113,,,0.5130,-0.0331
-Prop,CHI @ ATL,Norman Powell under 20.5 points,20.5,-112,,,0.4870,-0.0781
-Prop,CHI @ ATL,Nic Claxton over 8.5 points,8.5,-112,,,0.4997,-0.0541
-Prop,CHI @ ATL,Nic Claxton under 8.5 points,8.5,-113,,,0.5003,-0.0570
-Prop,POR @ DET,Isaiah Joe over 15.5 points,15.5,-112,,,0.4956,-0.0620
-Prop,POR @ DET,Isaiah Joe under 15.5 points,15.5,-114,,,0.5044,-0.0531
-Prop,CHI @ ATL,Matas Buzelis over 14.5 points,14.5,-103,,,0.4896,-0.0350
-Prop,CHI @ ATL,Matas Buzelis under 14.5 points,14.5,-123,,,0.5104,-0.0747
-Prop,CHI @ ATL,Josh Giddey over 10.5 points,10.5,-120,,,0.5275,-0.0329
-Prop,CHI @ ATL,Josh Giddey under 10.5 points,10.5,-106,,,0.4725,-0.0818
-Prop,POR @ DET,Kevin Huerter over 9.5 points,9.5,-109,,,0.4802,-0.0792
-Prop,POR @ DET,Kevin Huerter under 9.5 points,9.5,-117,,,0.5198,-0.0359
-Prop,POR @ DET,Ausar Thompson over 12.5 points,12.5,-112,,,0.4709,-0.1086
-Prop,POR @ DET,Ausar Thompson under 12.5 points,12.5,-114,,,0.5291,-0.0068
-Prop,POR @ DET,Daniss Jenkins over 15.5 points,15.5,-111,,,0.4924,-0.0641
-Prop,POR @ DET,Daniss Jenkins under 15.5 points,15.5,-115,,,0.5076,-0.0509
-Prop,POR @ DET,John Collins over 6.5 rebounds,6.5,113,,,0.4309,-0.0823
-Prop,POR @ DET,John Collins under 6.5 rebounds,6.5,-149,,,0.5691,-0.0489
-Prop,POR @ DET,Paul Reed over 6.5 rebounds,6.5,102,,,0.4511,-0.0888
-Prop,POR @ DET,Paul Reed under 6.5 rebounds,6.5,-134,,,0.5489,-0.0415
-Prop,CHI @ ATL,Nic Claxton over 6.5 rebounds,6.5,113,,,0.4376,-0.0679
-Prop,CHI @ ATL,Nic Claxton under 6.5 rebounds,6.5,-149,,,0.5624,-0.0602
-Prop,CHI @ ATL,Caleb Wilson over 4.5 rebounds,4.5,111,,,0.4399,-0.0717
-Prop,CHI @ ATL,Caleb Wilson under 4.5 rebounds,4.5,-147,,,0.5601,-0.0590
-Prop,POR @ DET,Duncan Robinson over 2.5 rebounds,2.5,105,,,0.4411,-0.0957
-Prop,POR @ DET,Duncan Robinson under 2.5 rebounds,2.5,-138,,,0.5589,-0.0361
-Prop,POR @ DET,Isaiah Joe over 2.5 rebounds,2.5,-144,,,0.5500,-0.0681
-Prop,POR @ DET,Isaiah Joe under 2.5 rebounds,2.5,109,,,0.4500,-0.0595
-Prop,CHI @ ATL,Norman Powell over 2.5 rebounds,2.5,-109,,,0.4771,-0.0852
-Prop,CHI @ ATL,Norman Powell under 2.5 rebounds,2.5,-120,,,0.5229,-0.0414
-Prop,CHI @ ATL,Isaac Okoro over 2.5 rebounds,2.5,-109,,,0.4912,-0.0582
-Prop,CHI @ ATL,Isaac Okoro under 2.5 rebounds,2.5,-121,,,0.5088,-0.0706
-Prop,POR @ DET,Daniss Jenkins over 3.5 rebounds,3.5,112,,,0.4280,-0.0926
-Prop,POR @ DET,Daniss Jenkins under 3.5 rebounds,3.5,-148,,,0.5720,-0.0415
-Prop,CHI @ ATL,Tre Jones over 3.5 assists,3.5,-159,,,0.5748,-0.0638
-Prop,CHI @ ATL,Tre Jones under 3.5 assists,3.5,120,,,0.4252,-0.0645
-Prop,CHI @ ATL,Norman Powell over 1.5 assists,1.5,-175,,,0.6162,-0.0317
-Prop,CHI @ ATL,Norman Powell under 1.5 assists,1.5,132,,,0.3838,-0.1095
-Prop,POR @ DET,Paul Reed over 10.5 points,10.5,-111,,,0.4800,-0.0877
-Prop,POR @ DET,Paul Reed under 10.5 points,10.5,-115,,,0.5200,-0.0277
-Prop,POR @ DET,Ausar Thompson over 7.5 rebounds,7.5,-144,,,0.5518,-0.0650
-Prop,POR @ DET,Ausar Thompson under 7.5 rebounds,7.5,109,,,0.4482,-0.0632
-Prop,CHI @ ATL,Matas Buzelis over 4.5 rebounds,4.5,-140,,,0.5517,-0.0543
-Prop,CHI @ ATL,Matas Buzelis under 4.5 rebounds,4.5,106,,,0.4483,-0.0765
-Prop,POR @ DET,Isaiah Joe over 3.5 assists,3.5,131,,,0.3976,-0.0815
-Prop,POR @ DET,Isaiah Joe under 3.5 assists,3.5,-173,,,0.6024,-0.0494
-Prop,POR @ DET,Duncan Robinson over 12.5 points,12.5,-122,,,0.5245,-0.0456
-Prop,POR @ DET,Duncan Robinson under 12.5 points,12.5,-104,,,0.4755,-0.0672
-Prop,CHI @ ATL,Josh Giddey over 6.5 rebounds,6.5,-148,,,0.5631,-0.0565
-Prop,CHI @ ATL,Josh Giddey under 6.5 rebounds,6.5,112,,,0.4369,-0.0737
-Prop,MIA @ DAL,Cooper Flagg over 8.5 assists,8.5,-111,,,0.4949,-0.0593
-Prop,MIA @ DAL,Cooper Flagg under 8.5 assists,8.5,-119,,,0.5051,-0.0704
-Prop,GS @ PHX,Devin Booker over 4.5 assists,4.5,-137,,,0.5333,-0.0774
-Prop,GS @ PHX,Devin Booker under 4.5 assists,4.5,104,,,0.4667,-0.0479
-Prop,GS @ PHX,Dejounte Murray over 3.5 assists,3.5,-148,,,0.5748,-0.0369
-Prop,GS @ PHX,Dejounte Murray under 3.5 assists,3.5,112,,,0.4252,-0.0985
-Prop,MIA @ DAL,Caleb Martin over 2.5 assists,2.5,-167,,,0.5856,-0.0638
-Prop,MIA @ DAL,Caleb Martin under 2.5 assists,2.5,126,,,0.4144,-0.0634
-Prop,GS @ PHX,Collin Gillespie over 2.5 assists,2.5,-147,,,0.5648,-0.0510
-Prop,GS @ PHX,Collin Gillespie under 2.5 assists,2.5,111,,,0.4352,-0.0817
-Prop,GS @ PHX,Miles Bridges over 2.5 assists,2.5,111,,,0.4388,-0.0741
-Prop,GS @ PHX,Miles Bridges under 2.5 assists,2.5,-146,,,0.5612,-0.0545
-Prop,MIA @ DAL,Daniel Gafford over 2.5 assists,2.5,113,,,0.4268,-0.0910
-Prop,MIA @ DAL,Daniel Gafford under 2.5 assists,2.5,-149,,,0.5732,-0.0421
-Prop,MIA @ DAL,Morez Johnson Jr. over 2.5 assists,2.5,118,,,0.4085,-0.1094
-Prop,MIA @ DAL,Morez Johnson Jr. under 2.5 assists,2.5,-155,,,0.5915,-0.0270
-Prop,MIA @ DAL,Naji Marshall over 2.5 assists,2.5,124,,,0.3997,-0.1046
-Prop,MIA @ DAL,Naji Marshall under 2.5 assists,2.5,-164,,,0.6003,-0.0337
-Prop,MIA @ DAL,Santi Aldama over 2.5 assists,2.5,144,,,0.3715,-0.0936
-Prop,MIA @ DAL,Santi Aldama under 2.5 assists,2.5,-191,,,0.6285,-0.0424
-Prop,MIA @ DAL,Zaccharie Risacher over 1.5 assists,1.5,158,,,0.3535,-0.0880
-Prop,MIA @ DAL,Zaccharie Risacher under 1.5 assists,1.5,-210,,,0.6465,-0.0456
-Prop,MIA @ DAL,Cooper Flagg over 30.5 points,30.5,-107,,,0.4914,-0.0494
-Prop,MIA @ DAL,Cooper Flagg under 30.5 points,30.5,-119,,,0.5086,-0.0639
-Prop,GS @ PHX,Devin Booker over 28.5 points,28.5,-119,,,0.5143,-0.0536
-Prop,GS @ PHX,Devin Booker under 28.5 points,28.5,-107,,,0.4857,-0.0603
-Prop,GS @ PHX,Miles Bridges over 15.5 points,15.5,-126,,,0.5242,-0.0598
-Prop,GS @ PHX,Miles Bridges under 15.5 points,15.5,-101,,,0.4758,-0.0531
-Prop,GS @ PHX,Dejounte Murray over 14.5 points,14.5,-105,,,0.4743,-0.0739
-Prop,GS @ PHX,Dejounte Murray under 14.5 points,14.5,-121,,,0.5257,-0.0399
-Prop,MIA @ DAL,Daniel Gafford over 12.5 points,12.5,-110,,,0.4933,-0.0582
-Prop,MIA @ DAL,Daniel Gafford under 12.5 points,12.5,-116,,,0.5067,-0.0566
-Prop,MIA @ DAL,Zaccharie Risacher over 12.5 points,12.5,-103,,,0.4781,-0.0577
-Prop,MIA @ DAL,Zaccharie Risacher under 12.5 points,12.5,-123,,,0.5219,-0.0539
-Prop,MIA @ DAL,Morez Johnson Jr. over 11.5 points,11.5,-121,,,0.4911,-0.1031
-Prop,MIA @ DAL,Morez Johnson Jr. under 11.5 points,11.5,-105,,,0.5089,-0.0064
-Prop,MIA @ DAL,Naji Marshall over 9.5 points,9.5,-111,,,0.4867,-0.0748
-Prop,MIA @ DAL,Naji Marshall under 9.5 points,9.5,-114,,,0.5133,-0.0364
-Prop,MIA @ DAL,Santi Aldama over 9.5 points,9.5,100,,,0.4678,-0.0643
-Prop,MIA @ DAL,Santi Aldama under 9.5 points,9.5,-127,,,0.5322,-0.0488
-Prop,GS @ PHX,Collin Gillespie over 8.5 points,8.5,-111,,,0.5124,-0.0259
-Prop,GS @ PHX,Collin Gillespie under 8.5 points,8.5,-115,,,0.4876,-0.0885
-Prop,MIA @ DAL,Caleb Martin over 8.5 points,8.5,-105,,,0.4968,-0.0301
-Prop,MIA @ DAL,Caleb Martin under 8.5 points,8.5,-121,,,0.5032,-0.0809
-Prop,GS @ PHX,Khaman Maluach over 8.5 points,8.5,109,,,0.4705,-0.0166
-Prop,GS @ PHX,Khaman Maluach under 8.5 points,8.5,-140,,,0.5295,-0.0923
-Prop,GS @ PHX,Jordan Goodwin over 7.5 points,7.5,-102,,,0.4812,-0.0469
-Prop,GS @ PHX,Jordan Goodwin under 7.5 points,7.5,-125,,,0.5188,-0.0662
-Prop,MIA @ DAL,Max Christie over 6.5 points,6.5,-125,,,0.4920,-0.1144
-Prop,MIA @ DAL,Max Christie under 6.5 points,6.5,-102,,,0.5080,0.0060
-Prop,MIA @ DAL,Daniel Gafford over 7.5 rebounds,7.5,-111,,,0.4960,-0.0572
-Prop,MIA @ DAL,Daniel Gafford under 7.5 rebounds,7.5,-118,,,0.5040,-0.0688
-Prop,MIA @ DAL,Morez Johnson Jr. over 6.5 rebounds,6.5,-147,,,0.5596,-0.0596
-Prop,MIA @ DAL,Morez Johnson Jr. under 6.5 rebounds,6.5,111,,,0.4404,-0.0709
-Prop,MIA @ DAL,Cooper Flagg over 6.5 rebounds,6.5,-135,,,0.5530,-0.0373
-Prop,MIA @ DAL,Cooper Flagg under 6.5 rebounds,6.5,103,,,0.4470,-0.0927
-Prop,GS @ PHX,Khaman Maluach over 6.5 rebounds,6.5,-120,,,0.5359,-0.0174
-Prop,GS @ PHX,Khaman Maluach under 6.5 rebounds,6.5,-109,,,0.4641,-0.1102
-Prop,GS @ PHX,Miles Bridges over 5.5 rebounds,5.5,-140,,,0.5397,-0.0748
-Prop,GS @ PHX,Miles Bridges under 5.5 rebounds,5.5,107,,,0.4603,-0.0471
-Prop,GS @ PHX,Jordan Goodwin over 4.5 rebounds,4.5,103,,,0.4708,-0.0444
-Prop,GS @ PHX,Jordan Goodwin under 4.5 rebounds,4.5,-135,,,0.5292,-0.0787
-Prop,MIA @ DAL,Santi Aldama over 4.5 rebounds,4.5,106,,,0.4632,-0.0458
-Prop,MIA @ DAL,Santi Aldama under 4.5 rebounds,4.5,-139,,,0.5368,-0.0770
-Prop,MIA @ DAL,Zaccharie Risacher over 4.5 rebounds,4.5,109,,,0.4600,-0.0386
-Prop,MIA @ DAL,Zaccharie Risacher under 4.5 rebounds,4.5,-143,,,0.5400,-0.0824
-Prop,GS @ PHX,Dejounte Murray over 4.5 rebounds,4.5,122,,,0.4118,-0.0859
-Prop,GS @ PHX,Dejounte Murray under 4.5 rebounds,4.5,-160,,,0.5882,-0.0441
-Prop,MIA @ DAL,Caleb Martin over 3.5 rebounds,3.5,-122,,,0.5277,-0.0398
-Prop,MIA @ DAL,Caleb Martin under 3.5 rebounds,3.5,-108,,,0.4723,-0.0903
-Prop,GS @ PHX,Devin Booker over 3.5 rebounds,3.5,-104,,,0.4554,-0.1066
-Prop,GS @ PHX,Devin Booker under 3.5 rebounds,3.5,-126,,,0.5446,-0.0232
-Prop,GS @ PHX,Collin Gillespie over 2.5 rebounds,2.5,100,,,0.4837,-0.0327
-Prop,GS @ PHX,Collin Gillespie under 2.5 rebounds,2.5,-132,,,0.5163,-0.0925
-Prop,MIA @ DAL,Naji Marshall over 2.5 rebounds,2.5,129,,,0.4043,-0.0741
-Prop,MIA @ DAL,Naji Marshall under 2.5 rebounds,2.5,-170,,,0.5957,-0.0539
-Prop,SA @ MEM,Cam Spencer over 6.5 assists,6.5,-136,,,0.5499,-0.0457
-Prop,SA @ MEM,Cam Spencer under 6.5 assists,6.5,103,,,0.4501,-0.0864
-Prop,LAC @ IND,Brandon Ingram over 3.5 assists,3.5,-122,,,0.5180,-0.0574
-Prop,LAC @ IND,Brandon Ingram under 3.5 assists,3.5,-108,,,0.4820,-0.0717
-Prop,SA @ MEM,Cameron Boozer over 3.5 assists,3.5,115,,,0.4462,-0.0406
-Prop,SA @ MEM,Cameron Boozer under 3.5 assists,3.5,-151,,,0.5538,-0.0795
-Prop,SA @ MEM,Cedric Coward over 3.5 assists,3.5,115,,,0.4405,-0.0530
-Prop,SA @ MEM,Cedric Coward under 3.5 assists,3.5,-152,,,0.5595,-0.0723
-Prop,LAC @ IND,Keaton Wagler over 2.5 assists,2.5,-173,,,0.5868,-0.0740
-Prop,LAC @ IND,Keaton Wagler under 2.5 assists,2.5,131,,,0.4132,-0.0456
-Prop,LAC @ IND,Aaron Gordon over 2.5 assists,2.5,-145,,,0.5607,-0.0526
-Prop,LAC @ IND,Aaron Gordon under 2.5 assists,2.5,110,,,0.4393,-0.0774
-Prop,SA @ MEM,Cedric Coward over 19.5 points,19.5,-119,,,0.5000,-0.0799
-Prop,SA @ MEM,Cedric Coward under 19.5 points,19.5,-107,,,0.5000,-0.0327
-Prop,LAC @ IND,Brandon Ingram over 19.5 points,19.5,-111,,,0.4833,-0.0814
-Prop,LAC @ IND,Brandon Ingram under 19.5 points,19.5,-115,,,0.5167,-0.0339
-Prop,SA @ MEM,Cam Spencer over 16.5 points,16.5,-110,,,0.4820,-0.0798
-Prop,SA @ MEM,Cam Spencer under 16.5 points,16.5,-116,,,0.5180,-0.0355
-Prop,LAC @ IND,Keaton Wagler over 15.5 points,15.5,100,,,0.4663,-0.0674
-Prop,LAC @ IND,Keaton Wagler under 15.5 points,15.5,-127,,,0.5337,-0.0461
-Prop,LAC @ IND,Aaron Gordon over 13.5 points,13.5,-106,,,0.4736,-0.0797
-Prop,LAC @ IND,Aaron Gordon under 13.5 points,13.5,-121,,,0.5264,-0.0385
-Prop,SA @ MEM,Cameron Boozer over 12.5 points,12.5,-120,,,0.5048,-0.0745
-Prop,SA @ MEM,Cameron Boozer under 12.5 points,12.5,-106,,,0.4952,-0.0377
-Prop,SA @ MEM,Jerami Grant over 10.5 points,10.5,-129,,,0.5307,-0.0580
-Prop,SA @ MEM,Jerami Grant under 10.5 points,10.5,101,,,0.4693,-0.0566
-Prop,LAC @ IND,Brook Lopez over 9.5 points,9.5,-123,,,0.5213,-0.0548
-Prop,LAC @ IND,Brook Lopez under 9.5 points,9.5,-104,,,0.4787,-0.0611
-Prop,SA @ MEM,Zach Edey over 9.5 points,9.5,-121,,,0.5224,-0.0459
-Prop,SA @ MEM,Zach Edey under 9.5 points,9.5,-105,,,0.4776,-0.0675
-Prop,LAC @ IND,Baba Miller over 8.5 points,8.5,-123,,,0.4953,-0.1021
-Prop,LAC @ IND,Baba Miller under 8.5 points,8.5,-103,,,0.5047,-0.0052
-Prop,SA @ MEM,Jaylen Wells over 8.5 points,8.5,100,,,0.4920,-0.0160
-Prop,SA @ MEM,Jaylen Wells under 8.5 points,8.5,-127,,,0.5080,-0.0920
-Prop,LAC @ IND,Yanic Konan Niederhauser over 7.5 points,7.5,-128,,,0.5169,-0.0793
-Prop,LAC @ IND,Yanic Konan Niederhauser under 7.5 points,7.5,100,,,0.4831,-0.0338
-Prop,LAC @ IND,Kobe Sanders over 7.5 points,7.5,-123,,,0.5246,-0.0490
-Prop,LAC @ IND,Kobe Sanders under 7.5 points,7.5,-103,,,0.4754,-0.0630
-Prop,SA @ MEM,Kris Murray over 5.5 points,5.5,-117,,,0.4937,-0.0844
-Prop,SA @ MEM,Kris Murray under 5.5 points,5.5,-109,,,0.5063,-0.0292
-Prop,SA @ MEM,Zach Edey over 7.5 rebounds,7.5,-106,,,0.4853,-0.0568
-Prop,SA @ MEM,Zach Edey under 7.5 rebounds,7.5,-124,,,0.5147,-0.0703
-Prop,SA @ MEM,Cedric Coward over 7.5 rebounds,7.5,104,,,0.4635,-0.0545
-Prop,SA @ MEM,Cedric Coward under 7.5 rebounds,7.5,-136,,,0.5365,-0.0690
-Prop,SA @ MEM,Cameron Boozer over 6.5 rebounds,6.5,104,,,0.4559,-0.0700
-Prop,SA @ MEM,Cameron Boozer under 6.5 rebounds,6.5,-137,,,0.5441,-0.0587
-Prop,LAC @ IND,Aaron Gordon over 5.5 rebounds,5.5,-113,,,0.4653,-0.1229
-Prop,LAC @ IND,Aaron Gordon under 5.5 rebounds,5.5,-117,,,0.5347,-0.0083
-Prop,LAC @ IND,Yanic Konan Niederhauser over 5.5 rebounds,5.5,108,,,0.4224,-0.1214
-Prop,LAC @ IND,Yanic Konan Niederhauser under 5.5 rebounds,5.5,-143,,,0.5776,-0.0185
-Prop,LAC @ IND,Brandon Ingram over 4.5 rebounds,4.5,-149,,,0.5544,-0.0735
-Prop,LAC @ IND,Brandon Ingram under 4.5 rebounds,4.5,113,,,0.4456,-0.0509
-Prop,LAC @ IND,Baba Miller over 4.5 rebounds,4.5,-122,,,0.5029,-0.0849
-Prop,LAC @ IND,Baba Miller under 4.5 rebounds,4.5,-108,,,0.4971,-0.0426
-Prop,LAC @ IND,Keaton Wagler over 4.5 rebounds,4.5,111,,,0.4213,-0.1110
-Prop,LAC @ IND,Keaton Wagler under 4.5 rebounds,4.5,-146,,,0.5787,-0.0250
-Prop,LAC @ IND,Brook Lopez over 3.5 rebounds,3.5,-147,,,0.5545,-0.0683
-Prop,LAC @ IND,Brook Lopez under 3.5 rebounds,3.5,112,,,0.4455,-0.0555
-Prop,SA @ MEM,Kris Murray over 3.5 rebounds,3.5,-146,,,0.5353,-0.0980
-Prop,SA @ MEM,Kris Murray under 3.5 rebounds,3.5,111,,,0.4647,-0.0195
-Prop,SA @ MEM,Cam Spencer over 3.5 rebounds,3.5,-117,,,0.4979,-0.0766
-Prop,SA @ MEM,Cam Spencer under 3.5 rebounds,3.5,-112,,,0.5021,-0.0496
-Prop,SA @ MEM,Jaylen Wells over 2.5 rebounds,2.5,-148,,,0.5560,-0.0684
-Prop,SA @ MEM,Jaylen Wells under 2.5 rebounds,2.5,112,,,0.4440,-0.0586
-Prop,LAC @ IND,Kobe Sanders over 2.5 rebounds,2.5,101,,,0.4726,-0.0500
-Prop,LAC @ IND,Kobe Sanders under 2.5 rebounds,2.5,-133,,,0.5274,-0.0761
+ML,OKC @ HOU,HOU ML,,-920.0,0.8967,0.8907,0.8910,-0.0122
+ML,OKC @ HOU,OKC ML,,620.0,0.1033,0.1093,0.1090,-0.2149
+Spread,OKC @ HOU,HOU -15.5,-15.5,-106.0,0.5547,0.4907,0.4921,-0.0437
+Spread,OKC @ HOU,OKC +15.5,15.5,-114.0,0.4453,0.5093,0.5079,-0.0465
+Total,OKC @ HOU,Over 217.5,217.5,-108.0,0.6932,0.4954,0.4987,-0.0395
+Total,OKC @ HOU,Under 217.5,217.5,-112.0,0.3068,0.5046,0.5013,-0.0512
+ML,WSH @ CLE,CLE ML,,-511.0,0.6876,0.8229,0.8176,-0.0224
+ML,WSH @ CLE,WSH ML,,389.0,0.3124,0.1771,0.1824,-0.1082
+Spread,WSH @ CLE,CLE -11.5,-11.5,-106.0,0.3647,0.4907,0.4881,-0.0515
+Spread,WSH @ CLE,WSH +11.5,11.5,-114.0,0.6353,0.5093,0.5119,-0.0390
+Total,WSH @ CLE,Over 228.5,228.5,-110.0,0.5606,0.5000,0.5010,-0.0435
+Total,WSH @ CLE,Under 228.5,228.5,-110.0,0.4394,0.5000,0.4990,-0.0474
+ML,CHA @ MIA,MIA ML,,-393.0,0.6425,0.7828,0.7773,-0.0249
+ML,CHA @ MIA,CHA ML,,311.0,0.3575,0.2172,0.2227,-0.0848
+Spread,CHA @ MIA,MIA -9.5,-9.5,-110.0,0.3728,0.5000,0.4973,-0.0506
+Spread,CHA @ MIA,CHA +9.5,9.5,-110.0,0.6272,0.5000,0.5027,-0.0404
+Total,CHA @ MIA,Over 218.5,218.5,-113.0,0.6307,0.5070,0.5091,-0.0404
+Total,CHA @ MIA,Under 218.5,218.5,-107.0,0.3693,0.4930,0.4909,-0.0502
+ML,BKN @ NY,NY ML,,-522.0,0.6101,0.8259,0.8175,-0.0259
+ML,BKN @ NY,BKN ML,,396.0,0.3899,0.1741,0.1825,-0.0946
+Spread,BKN @ NY,NY -11.5,-11.5,-108.0,0.2893,0.4954,0.4910,-0.0543
+Spread,BKN @ NY,BKN +11.5,11.5,-112.0,0.7107,0.5046,0.5090,-0.0366
+Total,BKN @ NY,Over 213.5,213.5,-105.0,0.5467,0.4884,0.4894,-0.0445
+Total,BKN @ NY,Under 213.5,213.5,-115.0,0.4533,0.5116,0.5106,-0.0454
+ML,MIL @ ORL,ORL ML,,-309.0,0.6244,0.7398,0.7353,-0.0267
+ML,MIL @ ORL,MIL ML,,250.0,0.3756,0.2602,0.2647,-0.0736
+Spread,MIL @ ORL,ORL -7.5,-7.5,-114.0,0.4100,0.5093,0.5072,-0.0479
+Spread,MIL @ ORL,MIL +7.5,7.5,-106.0,0.5900,0.4907,0.4928,-0.0423
+Total,MIL @ ORL,Over 220.5,220.5,-112.0,0.5440,0.5046,0.5053,-0.0435
+Total,MIL @ ORL,Under 220.5,220.5,-108.0,0.4560,0.4954,0.4947,-0.0473
+ML,UTAH @ SAC,SAC ML,,116.0,0.5315,0.4413,0.4448,-0.0392
+ML,UTAH @ SAC,UTAH ML,,-137.0,0.4685,0.5587,0.5552,-0.0396
+Spread,UTAH @ SAC,SAC +2.5,2.5,-111.0,0.6028,0.5023,0.5044,-0.0411
+Spread,UTAH @ SAC,UTAH -2.5,-2.5,-109.0,0.3972,0.4977,0.4956,-0.0498
+Total,UTAH @ SAC,Over 233.5,233.5,-110.0,0.4078,0.5000,0.4984,-0.0484
+Total,UTAH @ SAC,Under 233.5,233.5,-110.0,0.5922,0.5000,0.5016,-0.0425
+ML,POR @ DET,DET ML,,-151.0,0.4947,0.5822,0.5788,-0.0379
+ML,POR @ DET,POR ML,,127.0,0.5053,0.4178,0.4212,-0.0438
+Spread,POR @ DET,DET -3.5,-3.5,-105.0,0.3946,0.4873,0.4853,-0.0524
+Spread,POR @ DET,POR +3.5,3.5,-116.0,0.6054,0.5127,0.5147,-0.0417
+Total,POR @ DET,Over 217.5,217.5,-110.0,0.5660,0.5000,0.5011,-0.0433
+Total,POR @ DET,Under 217.5,217.5,-110.0,0.4340,0.5000,0.4989,-0.0476
+ML,ATL @ SA,SA ML,,-237.0,0.6541,0.6864,0.6852,-0.0257
+ML,ATL @ SA,ATL ML,,196.0,0.3459,0.3136,0.3148,-0.0682
+Spread,ATL @ SA,SA -5.5,-5.5,-116.0,0.4988,0.5139,0.5136,-0.0436
+Spread,ATL @ SA,ATL +5.5,5.5,-104.0,0.5012,0.4861,0.4864,-0.0459
+Total,ATL @ SA,Over 219.5,219.5,-110.0,0.4709,0.5000,0.4995,-0.0464
+Total,ATL @ SA,Under 219.5,219.5,-110.0,0.5291,0.5000,0.5005,-0.0445
+ML,IND @ DEN,DEN ML,,-387.0,0.5560,0.7800,0.7713,-0.0294
+ML,IND @ DEN,IND ML,,306.0,0.4440,0.2200,0.2287,-0.0715
+Spread,IND @ DEN,DEN -9.5,-9.5,-110.0,0.2916,0.5000,0.4956,-0.0538
+Spread,IND @ DEN,IND +9.5,9.5,-110.0,0.7084,0.5000,0.5044,-0.0371
+Total,IND @ DEN,Over 232.5,232.5,-107.0,0.4361,0.4930,0.4921,-0.0480
+Total,IND @ DEN,Under 232.5,232.5,-113.0,0.5639,0.5070,0.5079,-0.0426
+ML,MIN @ GS,GS ML,,110.0,0.4652,0.4546,0.4550,-0.0445
+ML,MIN @ GS,MIN ML,,-130.0,0.5348,0.5454,0.5450,-0.0358
+Spread,MIN @ GS,GS +2.5,2.5,-118.0,0.5375,0.5174,0.5178,-0.0434
+Spread,MIN @ GS,MIN -2.5,-2.5,-103.0,0.4625,0.4826,0.4822,-0.0496
+Total,MIN @ GS,Over 226.5,226.5,-109.0,0.4777,0.4977,0.4973,-0.0464
+Total,MIN @ GS,Under 226.5,226.5,-111.0,0.5223,0.5023,0.5027,-0.0445
+ML,PHI @ LAC,LAC ML,,269.0,0.3247,0.2452,0.2483,-0.0839
+ML,PHI @ LAC,PHI ML,,-335.0,0.6753,0.7548,0.7517,-0.0239
+Spread,PHI @ LAC,LAC +8.5,8.5,-117.0,0.5646,0.5150,0.5161,-0.0428
+Spread,PHI @ LAC,PHI -8.5,-8.5,-104.0,0.4354,0.4850,0.4839,-0.0508
+Total,PHI @ LAC,Over 220.5,220.5,-113.0,0.5435,0.5070,0.5076,-0.0432
+Total,PHI @ LAC,Under 220.5,220.5,-107.0,0.4565,0.4930,0.4924,-0.0474
+ML,MEM @ LAL,LAL ML,,-131.0,0.4428,0.5475,0.5434,-0.0418
+ML,MEM @ LAL,MEM ML,,111.0,0.5572,0.4525,0.4566,-0.0366
+Spread,MEM @ LAL,LAL -2.5,-2.5,-109.0,0.3724,0.4977,0.4950,-0.0508
+Spread,MEM @ LAL,MEM +2.5,2.5,-111.0,0.6276,0.5023,0.5050,-0.0401
+Total,MEM @ LAL,Over 221.5,221.5,-110.0,0.5909,0.5000,0.5015,-0.0425
+Total,MEM @ LAL,Under 221.5,221.5,-110.0,0.4091,0.5000,0.4985,-0.0484

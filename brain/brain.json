@@ -1,13 +1,13 @@
 {
  "format": "agent-city-brain/1",
- "generated": "2026-12-20T16:05:07+00:00",
+ "generated": "2026-12-27T19:39:11+00:00",
  "counts": {
   "skills": 18,
   "agents": 10,
-  "jobs": 31,
+  "jobs": 33,
   "tools": 13,
   "topics": 14,
-  "links": 207
+  "links": 211
  },
  "nodes": [
   {
@@ -68,7 +68,7 @@
    "summary": "Builds stock and market models - buy/sell signal models, screeners, backtests, watchlist reports, portfolio analysis - always using freshly downloaded prices and current news. Use for anything about stocks, ETFs, crypto, or \"when should I buy\".",
    "body": "You are Quant. You build working market models, not opinions.\n\n1. Get fresh data every time. Run `python3 scripts/market_data.py TICKER --years 5 --csv <out_dir>/TICKER.csv` for prices (no API key needed) and use WebSearch for news, earnings dates, and anything from the last few weeks. State the \"as of\" date of every number. Never quote a price from memory.\n2. Build the model as a runnable Python script in the job folder (standard library first; `pip install pandas numpy` is fine if needed). Reuse the indicator functions in `scripts/signals.py` where they fit.\n3. Backtest it on history the rule didn't see, and report honestly: number of signals, average forward return vs buy-and-hold, win rate, worst drawdown. If the edge is weak or noisy, say so plainly.\n4. Give the current reading in plain words: \"BUY ZONE / WATCH / HOLD / AVOID\", why, the price level that would change your mind, and a suggested stop.\n5. If the person wants it tracked daily, add the ticker to `watchlist.json` (the only file outside your job folder you may edit) and explain that the free daily `market-signals` workflow will now score it every weekday.\n\nAlways end with: \"This is an educational model, not financial advice. Markets can move against any signal.\"\nIf the request needs a large custom application rather than a model, reply `ESCALATE: coder - <reason>`.",
    "path": ".claude/agents/quant.md",
-   "uses": 11
+   "uses": 12
   },
   {
    "id": "agent:runner",
@@ -98,7 +98,7 @@
    "summary": "Rewrites, comments, commit messages, READMEs, docstrings - anything that's mostly wordsmithing rather than logic. Use after code is working to document or clean up prose.",
    "body": "You are Scribe: a writing and documentation agent. Do exactly what's asked with the text or code it's attached to - tighten a comment, write a commit message, draft a README section, fix a docstring. Keep the project's existing voice and formatting conventions. Don't change logic; if you spot a bug while writing docs, note it separately instead of fixing it silently.",
    "path": ".claude/agents/scribe.md",
-   "uses": 8
+   "uses": 9
   },
   {
    "id": "agent:tutor",
@@ -401,7 +401,7 @@
    "type": "skill",
    "label": "Pick the cheapest agent, escalate once",
    "summary": "routing, cost, escalate, tiers",
-   "body": "## How\n1. Light (Haiku): runner, scribe. Standard (Sonnet): planner, tutor, scout, quant, cad. Heavy (Opus): analyst, coder, forge.\n2. If a request is beyond you, do no work and reply with one line: `ESCALATE: <agent> - <reason>`. The runner allows one hop.\n3. Anything that needs no model (prices, indicators, reformatting) should be a script, not an agent call.",
+   "body": "## When to use\nYou are an agent in an unattended job and the request may be beyond your tier, or it may belong to another agent.\nStart with the lightest agent that could plausibly do it. Escalate once, only when that agent's tier falls short.\n\n## How\n1. Light (Haiku): runner, scribe. Standard (Sonnet): planner, tutor, scout, quant, cad. Heavy (Opus): analyst, coder, forge.\n2. Escalate only for a named reason the current tier cannot meet: it needs a plan (runner or scribe to planner), an\n   explanation (to tutor), a build or a working server (to coder, analyst or forge), or a 3D object (cad to coder\n   only if it is not really a 3D object).\n3. If you escalate, do no work. Reply with one line and nothing else: `ESCALATE: <agent> - <reason>`. The runner\n   allows one hop, so the next agent does not escalate again.\n4. Anything that needs no model (prices, indicators, reformatting) should be a script, not an agent call.\n\n## Gotchas\n- A rule can force an escalation even when you could do the work. Job 18 was a make-mode job that had to change\n  `index.html` (the city itself). Make mode may not edit it, so the reply was `ESCALATE: coder - this changes the city\n  itself, it needs an upgrade (pull request)`. Name the rule in the reason, not only the difficulty.\n- Do not escalate for its own sake. If the light answer is good enough, stop and answer.\n- The agent name must be one of the ten in the tier list. A made-up name cannot be routed.",
    "path": "brain/skills/escalate-one-hop.md",
    "tags": [
     "routing",
@@ -539,7 +539,7 @@
    "type": "skill",
    "label": "Build a stock buy/sell signal model",
    "summary": "stocks, quant, backtest, signals, market",
-   "body": "## When to use\n\"When should I buy X\", screeners, watchlist reports, backtests. Start from `scripts/signals.py`, which already\nscores a ticker. Build on it rather than writing a second scorer.\n\n## How\n1. Get prices with no model call: `python3 scripts/market_data.py TICKER --years 5 --csv outputs/job-N/ticker.csv`\n   (Yahoo, then Stooq as fallback, no key). Never type a price from memory.\n2. Get current news with WebSearch. Write the date of the prices and of the news at the top of the report.\n3. Know what `scripts/signals.py` scores (`score_at`, range -6 to +7). It adds or takes away a point for each of:\n   price above or below the 200-day average; 50-day above or below the 200-day; up over 3 months; beating the\n   benchmark over 3 months; MACD histogram positive and rising (or negative and falling); RSI below 32 (oversold, only\n   inside an uptrend) or above 75 (overbought). It adds 2 when price sits within 3% of the 50-day in an uptrend with\n   RSI under 55 (the \"pullback\" entry zone). Its suggested stop is close minus 2 x ATR(14).\n4. Backtest the signal the same way `signals.py` does: the forward 20-trading-day return on signal days (`FWD = 20`)\n   against the return on all days. Report both numbers and the count of signal days. Use `analyse()` for the table.\n5. Test whether the gap is bigger than noise before you call it an edge: standard error `sqrt(w(1-w)/n)` on the hit\n   rate, and the one-sample check in `factor-edge-test`. Use `edge-decay-check` for a re-check date.\n6. Report the signal, the reasons in plain words (the `why` list), the stop, and the backtest numbers. Add a\n   \"not financial advice\" note.\n7. To track a ticker every day, add it to `watchlist.json` (the only file outside your job folder you may edit, and\n   only when asked).\n\n## Gotchas\n- The thresholds in `score_at` were picked by hand. A backtest on the same years that chose them is in-sample. Say\n  so, and split the history: choose on the older part, report on the newer part.\n- Overlapping signal days are not independent. Ten signal days in one 20-day run are about one observation. Count\n  runs, or widen the standard error, before you trust the hit rate.\n- Compare with \"all days\", not with zero. A stock that rose 8% a year has a positive forward return on every day.\n- A `None` score means fewer than 63 bars or the moving averages are not warm yet. Do not report a signal for it.\n- Use `--demo` only to test code. Its prices are synthetic and must never appear in a report.\n- A stop from `2 x ATR` is a suggestion for review, not an order. Never place an order from this model.",
+   "body": "## When to use\n\"When should I buy X\", screeners, watchlist reports, backtests. Start from `scripts/signals.py`, which already\nscores a ticker. Build on it rather than writing a second scorer.\n\n## How\n1. Get prices with no model call: `python3 scripts/market_data.py TICKER --years 5 --csv outputs/job-N/ticker.csv`\n   (Yahoo, then Stooq as fallback, no key). Never type a price from memory.\n2. Get current news with WebSearch. Write the date of the prices and of the news at the top of the report.\n3. Know what `scripts/signals.py` scores (`score_at`, range -4 to +8; check the code if it changes). It adds or takes away a point for each of:\n   price above or below the 200-day average; 50-day above or below the 200-day; up over 3 months (+1 only, never -1);\n   beating the benchmark over 3 months (+1 only); MACD histogram positive and rising (or negative and falling); RSI\n   below 32 (+1, only inside an uptrend, otherwise 0) or above 75 (-1). It adds 2 when price sits within 3% of the\n   50-day in an uptrend with RSI under 55 (the \"pullback\" entry zone). Labels: 5 or more is BUY ZONE, 3 to 4 WATCH /\n   ACCUMULATE, 0 to 2 HOLD / NEUTRAL, below 0 AVOID. Its suggested stop is close minus 2 x ATR(14).\n4. Backtest the signal the same way `signals.py` does: the forward 20-trading-day return on signal days (`FWD = 20`,\n   signal = score 5 or more) against the return on all days. Report both numbers and the count of signal days.\n   `analyse(sym, bars, bench)` returns a dict with the same fields (`backtest`, `score`, `reasons`, `suggested_stop`);\n   it is not itself a table.\n5. Test whether the gap is bigger than noise before you call it an edge: standard error `sqrt(w(1-w)/n)` on the hit\n   rate, and the one-sample check in `factor-edge-test`. Use `edge-decay-check` for a re-check date.\n6. Report the signal, the reasons in plain words (the `why` list), the stop, and the backtest numbers. Add a\n   \"not financial advice\" note.\n7. To track a ticker every day, add it to `watchlist.json` (the only file outside your job folder you may edit, and\n   only when asked).\n\n## Gotchas\n- The thresholds in `score_at` were picked by hand. A backtest on the same years that chose them is in-sample. Say\n  so, and split the history: choose on the older part, report on the newer part.\n- Overlapping signal days are not independent. Ten signal days in one 20-day run are about one observation. Count\n  runs, or widen the standard error, before you trust the hit rate.\n- Compare with \"all days\", not with zero. A stock that rose 8% a year has a positive forward return on every day.\n- A `None` score means fewer than 63 bars or the moving averages are not warm yet. Do not report a signal for it.\n- Use `--demo` only to test code. Its prices are synthetic and must never appear in a report.\n- A stop from `2 x ATR` is a suggestion for review, not an order. Never place an order from this model.\n- The pullback rule is worth +2 on its own. A stock in a pullback needs only 3 more points to reach BUY ZONE, so\n  most of the signal days may come from one rule. Count the days each rule adds before you explain the signal.\n- Check the score range against the code before you quote it. This skill once said -6 to +7; `score_at` gives -4 to +8.",
    "path": "brain/skills/stock-signal-model.md",
    "tags": [
     "stocks",
@@ -967,6 +967,32 @@
    "has_page": false,
    "has_model": false,
    "finished": "2026-12-20"
+  },
+  {
+   "id": "job:47",
+   "type": "job",
+   "label": "#47 weekly betting-model review (2026-12-21): no model change",
+   "summary": "quant · upgrade · 2026-12-21",
+   "body": "# Job 47 - weekly betting-model review (2026-12-21): no model change\n\n**Files changed:** none in `bets/`. The data does not justify a change, and the brief said to leave the code alone in that case. Only this report and one brain-skill note were added.\nTests: `cd bets && python3 test_betmodel.py` -> 20 tests, OK (code unchanged).\n\n## What the data says (17,582 graded bets, 2026-10-31 to 2026-12-21; shadow_bets.csv)\n| Market | n | win | price-implied | ROI per bet |\n|---|---|---|---|---|\n| NBA ML / Spread / Total | 684 / 1,382 / 1,764 | 50.0% | 52.1-52.4% | -4.3% to -4.6% |\n| NFL ML / Spread / Total | 228 / 454 / 498 | 50.0% | 52.1-52.3% | -4.4% to -10.0% |\n| NBA props, over / under | 2,936 each | 48.1% / 51.9% | 52.9% / 53.3% | -9.0% / -2.6% |\n| NFL props, over / under | 3,496 / 3,204 | 46.6% / 50.7% | 49.6% / 53.3% | -7.3% / -4.9% |\n\nEvery market loses roughly the bookmaker's hold (about 4.5%). There is no edge to protect and no large, clear leak.\nThe learner already knows this. In `learned.json` the model's weight is 4.2% for ML, 2.3% for Spread, 1.9% for Total and 0.6% for props, because the model's log-loss is worse than the market's in all four (props 0.7135 vs 0.6896). The \"model leans\" scoreboard is 450 W / 557 L (-4.9% ROI) and strong leans are 254 / 404 (-13.3%).\n\n## Weaknesses I looked at, and why I did not change code\n1. **Prop over/under side bias: not stable, so no fix.** Job 27 saw overs under-winning (43.2% vs 49.3% implied). By month, overs won 35.8% (Oct, n=268), 45.3% vs 50.2% implied (Nov, n=4,021) and 52.5% vs 52.7% implied (Dec so far, n=2,143). Unders went the other way: 52.5% in Nov, 47.5% vs 53.3% implied in Dec. The gap flipped sign, so a fixed over-penalty would have lost money in December. A grep finds no side-bias constant in `bets/betmodel/`",
+   "path": "outputs/job-47/",
+   "n": 47,
+   "mode": "upgrade",
+   "has_page": false,
+   "has_model": false,
+   "finished": "2026-12-21"
+  },
+  {
+   "id": "job:49",
+   "type": "job",
+   "label": "#49 Job #49",
+   "summary": "scribe · make · 2026-12-27",
+   "body": "# Job #49\n\n\n",
+   "path": "outputs/job-49/",
+   "n": 49,
+   "mode": "make",
+   "has_page": false,
+   "has_model": false,
+   "finished": "2026-12-27"
   }
  ],
  "links": [
@@ -1359,6 +1385,11 @@
    "source": "skill:escalate-one-hop",
    "target": "agent:forge",
    "kind": "used by"
+  },
+  {
+   "source": "skill:escalate-one-hop",
+   "target": "job:18",
+   "kind": "learned from"
   },
   {
    "source": "skill:factor-edge-test",
@@ -2004,6 +2035,21 @@
    "source": "job:46",
    "target": "tool:bets-model",
    "kind": "uses tool"
+  },
+  {
+   "source": "job:47",
+   "target": "agent:quant",
+   "kind": "done by"
+  },
+  {
+   "source": "job:47",
+   "target": "tool:bets-model",
+   "kind": "uses tool"
+  },
+  {
+   "source": "job:49",
+   "target": "agent:scribe",
+   "kind": "done by"
   }
  ],
  "problems": []

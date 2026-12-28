@@ -45,7 +45,9 @@ def build(results, bankroll: float, be3: float) -> dict:
                          "book": "Underdog", "game": l["game"], "start": l["start"].isoformat(),
                          "selection": f"{l['player']} {'Higher' if l['side'] == 'over' else 'Lower'} {l['line']:g} {l['stat']}"
                                       + (f" ({l['mult']:g}x)" if l.get("mult", 1) != 1 else ""),
-                         "odds": None, "prob": _r(l["p"]), "model_prob": None, "market_prob": _r(l.get("p_market_over")),
+                         "odds": None, "prob": _r(l["p"]), "model_prob": None,
+                         "market_prob": _r(l["p_market_over"] if l["side"] == "over" or l.get("p_market_over") is None
+                                           else 1 - l["p_market_over"]),
                          "ev": _r(l["value"] - be3), "stake": 0, "note": l.get("notes", ""), "proj": _r(l.get("proj"), 2)})
         for e in res["entries"]:
             bets.append({"league": lg, "tier": "best", "kind": "Entry", "book": "Underdog",

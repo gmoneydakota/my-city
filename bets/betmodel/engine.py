@@ -175,6 +175,11 @@ def one_sided_fair(books: dict) -> list[float]:
     return out
 
 
+def dfs_prior(mult: float) -> float:
+    """What a pick'em line itself says about a side: 50/50 at a 1x payout, less likely if it pays more."""
+    return min(0.75, 0.5 / mult) if mult > 0 else 0.5
+
+
 def prop_bets(league: str, games: list[dict], model, pbook: props.PlayerBook, quotes: list[dict],
               inj: dict, avail=None) -> tuple[list[dict], list[dict], list[str]]:
     """Returns (DraftKings prop bets, Underdog legs, warnings).
@@ -248,8 +253,13 @@ def prop_bets(league: str, games: list[dict], model, pbook: props.PlayerBook, qu
                     continue
                 p_side = p_over if side == "over" else 1 - p_over
                 if bk in oddsapi.DFS_BOOKS:
-                    ud_legs.append(dict(base, side=side, p=p_side, mult=q.get("mult", 1.0),
-                                        value=p_side * q.get("mult", 1.0)))
+                    mult, leg_note = q.get("mult", 1.0), note
+                    # Job 50: with no sportsbook price these legs were the model alone (every "best" leg, up to
+                    # 67%) although on graded lines the model alone does worse than a coin flip. Anchor on the line.
+                    if p_mkt is None and stat not in ONE_SIDED_STATS:
+                        p_side = w_prop * p_side + (1 - w_prop) * dfs_prior(mult)
+                        leg_note = (note + " | " if note else "") + "no sportsbook price at this line"
+                    ud_legs.append(dict(base, side=side, p=p_side, mult=mult, value=p_side * mult, notes=leg_note))
                 elif bk == "draftkings" and q.get("price"):
                     pw = p_side * (1 - push)  # pushes refund the stake
                     pl = (1 - p_side) * (1 - push)
@@ -330,6 +340,7 @@ def projection_sheet(league: str, games: list[dict], model, pbook: props.PlayerB
                                      player=p["name"], stat=stat, proj=proj["mean"], sd=proj["sd"],
                                      fair=fair, over_at=over_at, under_at=under_at,
                                      last5=proj["last5"],
+                                     cal_scale=proj.get("cal_scale"), cal_sd=proj.get("cal_sd"),
                                      status=(injury["status"] if injury else "") or proj.get("avail_note", "")))
     return rows
 

@@ -172,11 +172,44 @@ def negbin_pmf_list(mu: float, var: float, kmax: int) -> list[float]:
     return out
 
 
-def prob_over_under(line: float, mu: float, sd: float, discrete: bool) -> tuple[float, float, float]:
+def gamma_cdf(x: float, mu: float, sd: float) -> float:
+    """P(X <= x) for a gamma variable with this mean and sd (right-skewed, never below zero)."""
+    if x <= 0:
+        return 0.0
+    k, theta = (mu / sd) ** 2, sd * sd / mu
+    z = x / theta
+    front = math.exp(k * math.log(z) - z - math.lgamma(k))
+    if z < k + 1:  # series for the lower incomplete gamma
+        term = total = 1.0 / k
+        for i in range(1, 1000):
+            term *= z / (k + i)
+            total += term
+            if term < total * 1e-12:
+                break
+        return min(1.0, total * front)
+    b, c = z + 1 - k, 1e300  # continued fraction for the upper tail (Lentz)
+    d = 1 / b
+    h = d
+    for i in range(1, 1000):
+        an = -i * (i - k)
+        b += 2
+        d = an * d + b
+        d = 1 / (d if abs(d) > 1e-300 else 1e-300)
+        c = b + an / c
+        c = c if abs(c) > 1e-300 else 1e-300
+        h *= d * c
+        if abs(d * c - 1) < 1e-12:
+            break
+    return max(0.0, 1 - front * h)
+
+
+def prob_over_under(line: float, mu: float, sd: float, discrete: bool,
+                    skew: bool = False) -> tuple[float, float, float]:
     """Return (P(over), P(under), P(push)) for a stat with mean mu and sd.
 
     discrete=True uses a negative binomial (good for low counts: threes, receptions,
-    TDs, rebounds); otherwise a normal with continuity correction (points, yards).
+    TDs, rebounds); otherwise a normal with continuity correction (points, yards),
+    or a gamma with skew=True (yardage, where the typical game is below the average).
     """
     mu = max(mu, 0.01)
     sd = max(sd, 0.5)
@@ -190,11 +223,12 @@ def prob_over_under(line: float, mu: float, sd: float, discrete: bool) -> tuple[
         push = pmf[int(round(line))] if integer_line and 0 <= round(line) <= kmax else 0.0
         over = max(0.0, 1 - under - push)
         return over, under, push
+    cdf = gamma_cdf if skew else norm_cdf
     if integer_line:
-        under = norm_cdf(line - 0.5, mu, sd)
-        over = 1 - norm_cdf(line + 0.5, mu, sd)
+        under = cdf(line - 0.5, mu, sd)
+        over = 1 - cdf(line + 0.5, mu, sd)
         return over, under, 1 - over - under
-    over = 1 - norm_cdf(line, mu, sd)
+    over = 1 - cdf(line, mu, sd)
     return over, 1 - over, 0.0
 
 

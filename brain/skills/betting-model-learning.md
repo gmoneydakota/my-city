@@ -18,6 +18,9 @@ Changes to the Lucky Tower model in `bets/`, or measuring whether it is any good
 7. Never edit `bets/history/` or `learned.json`; the daily learner owns them.
 
 ## Gotchas
+- A self-correcting fit must divide out the correction already inside the logged values, or it settles near the square root of the true value. Log the applied factor on each row (`cal_scale`, `cal_sd`). Sign of the bug: the leftover bias is about equal to the correction applied (job 50).
+- Check calibration at the model's own 50/50 line, per stat: share of actuals above it. A matching average hides skew (NFL yardage). Score any new distribution on real quoted lines too; job 50's pure gamma overshot.
+- Look for picks with no market anchor (`market_prob` null on the board). Compare their probabilities with anchored ones, and check they get graded at all.
 - With thin data, the right change is often no change plus a short report. Job 22 changed one thing (one-sided props) and left NBA overs and the other markets alone: fewer than 50 graded rows each.
 - A side-bias fix (step 4) should be about half the observed gap, written as a named constant, with a date to re-check it and a rule for raising or dropping it. Half the gap is a judgement, not a fit; say so.
 - Two days of graded rows is not a trend. Say so and set a date to re-check the bucket that moved.

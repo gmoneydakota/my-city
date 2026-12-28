@@ -10,7 +10,7 @@ from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from betmodel import common, engine, oddsapi, props, ratings  # noqa: E402
+from betmodel import common, engine, learn, oddsapi, props, ratings  # noqa: E402
 
 
 class OddsMath(unittest.TestCase):
@@ -146,6 +146,136 @@ class OddsBudget(unittest.TestCase):
         self.assertEqual(len(oddsapi.cached_event("nfl", "g1")), 1)
         self.assertIsNone(oddsapi.cached_event("nfl", "g1", max_age_hours=-1))   # too old
         self.assertIsNone(oddsapi.cached_event("nba", "g1"))                      # per league
+
+
+class Calibration(unittest.TestCase):
+    """Job 50: the learner must fit on un-scaled projections, or it only corrects about half of a bias."""
+
+    def setUp(self):
+        self._old = learn._cache
+
+    def tearDown(self):
+        learn._cache = self._old
+
+    def test_refit_does_not_compound(self):
+        scale, sd_scale = 1.0, 1.0
+        for _ in range(5):  # daily refits on rows logged with yesterday's scale; truth is mean x0.90, sd x1.40
+            learn._cache = {"calibration": {"nba:points": {"scale": scale, "sd_scale": sd_scale}}}
+            used = learn.adjust("nba", "points", {"mean": 20.0, "sd": 5.0})
+            rows = [learn._uncalibrated({"league": "nba", "stat": "points", "proj": used["mean"], "sd": used["sd"],
+                                         "actual": 18.0 + d, "cal_scale": used["cal_scale"], "cal_sd": used["cal_sd"]})
+                    for d in (-7.0, 7.0)] * 4000
+            fit = learn._fit_calibration(rows)
+            scale, sd_scale = fit["scale"], fit["sd_scale"]
+            self.assertAlmostEqual(scale, 0.90, 2)
+            self.assertAlmostEqual(sd_scale, 1.40, 1)
+
+    def test_old_rows_use_frozen_scale(self):
+        scale, sd_scale = learn.LEGACY_CAL["nfl:rush_yds"]
+        p, s, a = learn._uncalibrated({"league": "nfl", "stat": "rush_yds", "proj": "40", "sd": "20",
+                                       "actual": "33", "cal_scale": "", "cal_sd": ""})
+        self.assertAlmostEqual(p, 40 / scale)
+        self.assertAlmostEqual(s, 20 / sd_scale)
+        self.assertEqual(a, 33)
+
+    def test_no_calibration_is_stamped_as_one(self):
+        learn._cache = {}
+        out = learn.adjust("nba", "points", {"mean": 20.0, "sd": 5.0})
+        self.assertEqual((out["mean"], out["cal_scale"], out["cal_sd"]), (20.0, 1.0, 1.0))
+
+    def test_record_saves_the_stamp(self):
+        import tempfile
+        from pathlib import Path
+        tmp = Path(tempfile.mkdtemp())
+        old = (learn.SHADOW, learn.PROJ)
+        learn.SHADOW, learn.PROJ = tmp / "s.csv", tmp / "p.csv"
+        try:
+            row = dict(event_id="e", athlete_id="1", player="P", stat="points", proj=20.0, sd=5.0,
+                       start=datetime.now(timezone.utc), cal_scale=0.95, cal_sd=1.1)
+            learn.record({"league": "nba", "game_bets": [], "prop_bets": [], "sheet": [row]})
+            saved = learn._read(learn.PROJ, learn.PROJ_FIELDS)[0]
+            self.assertEqual((saved["cal_scale"], saved["cal_sd"]), ("0.9500", "1.1000"))
+        finally:
+            learn.SHADOW, learn.PROJ = old
+
+
+class SkewedYardage(unittest.TestCase):
+    def test_gamma_cdf(self):
+        # shape 1 (mean == sd) is the exponential distribution; the points hit both halves of the algorithm
+        for x in (0.5, 5.0, 25.0):
+            self.assertAlmostEqual(common.gamma_cdf(x, 10, 10), 1 - 2.718281828459045 ** (-x / 10), 9)
+        self.assertEqual(common.gamma_cdf(0, 10, 10), 0.0)
+        self.assertGreater(common.gamma_cdf(40, 40, 25), 0.55)  # median below the mean
+
+    def test_only_nfl_yardage_is_skewed(self):
+        rows = [{"rushingYards": v, "passingYards": v, "points": v, "minutes": 30} for v in (20, 90, 35, 60, 15, 80)]
+        self.assertEqual(props.project("nfl", rows, "rush_yds")["skew"], props.SKEW_MIX)
+        self.assertEqual(props.project("nfl", rows, "pass_yds")["skew"], 0.0)
+        self.assertEqual(props.project("nba", rows, "points")["skew"], 0.0)
+
+    def test_skew_lowers_over_and_fair_line(self):
+        plain = {"mean": 45.0, "sd": 35.0, "discrete": False}
+        skewed = dict(plain, skew=props.SKEW_MIX)
+        self.assertLess(props.model_probs(skewed, 45.5)[0], props.model_probs(plain, 45.5)[0])
+        self.assertLess(props.fair_line(skewed), props.fair_line(plain))
+        o, u, push = props.raw_probs(skewed, 45.0)  # integer line: the three outcomes still add to 1
+        self.assertAlmostEqual(o + u + push, 1, 9)
+
+
+class UnderdogAnchor(unittest.TestCase):
+    """Job 50: a pick'em leg with no sportsbook price must not be the model on its own."""
+
+    def legs(self, extra_quotes=()):
+        class Book:
+            def find(self, name):
+                return {"id": "1", "name": name, "team_id": "H"}
+
+            def prefetch(self, ids):
+                pass
+
+            def log(self, athlete_id):
+                return [{"points": v, "minutes": 30} for v in (30, 31, 29, 32, 28, 30)]
+
+        class Model:
+            def team_baseline(self, team_id):
+                return 0
+
+        game = {"home": "H", "away": "A", "home_abbr": "HHH", "away_abbr": "AAA", "name": "A @ H",
+                "event_id": "e", "date": datetime.now(timezone.utc)}
+        quotes = [{"player": "P", "stat": "points", "line": 20.5, "side": s, "price": None, "book": "underdog",
+                   "mult": 1.0} for s in ("over", "under")] + list(extra_quotes)
+        old, learn._cache = learn._cache, {"prop_weight": 0.05}
+        try:
+            return {l["side"]: l for l in engine.prop_bets("nba", [game], Model(), Book(), quotes, {})[1]}
+        finally:
+            learn._cache = old
+
+    def test_unanchored_leg_stays_near_even(self):
+        over = self.legs()["over"]  # player averages 30, line 20.5: model alone would say ~85%
+        self.assertGreater(over["p"], 0.5)
+        self.assertLess(over["p"], engine.ud_breakeven(3))
+        self.assertIn("no sportsbook price", over["notes"])
+
+    def test_sportsbook_price_still_anchors(self):
+        book = [{"player": "P", "stat": "points", "line": 20.5, "side": s, "price": pr, "book": "draftkings"}
+                for s, pr in (("over", -200), ("under", 160))]
+        over = self.legs(book)["over"]
+        self.assertGreater(over["p"], 0.6)
+        self.assertNotIn("no sportsbook price", over["notes"])
+
+    def test_prior_follows_payout(self):
+        self.assertEqual(engine.dfs_prior(1.0), 0.5)
+        self.assertAlmostEqual(engine.dfs_prior(1.25), 0.4)
+        self.assertEqual(engine.dfs_prior(0.5), 0.75)
+
+    def test_board_shows_market_prob_of_the_side(self):
+        from betmodel import board
+        leg = dict(p=0.55, value=0.55, mult=1.0, game="g", start=datetime.now(timezone.utc), player="P",
+                   side="under", line=20.5, stat="points", p_market_over=0.4, proj=20.0)
+        res = {"league": "nba", "game_bets": [], "prop_bets": [], "ud_legs": [leg], "entries": [], "sheet": [],
+               "warnings": []}
+        row = board.build([(res, {"game": [], "prop": []})], 500.0, engine.ud_breakeven(3))["bets"][0]
+        self.assertAlmostEqual(row["market_prob"], 0.6)
 
 
 class AvailabilityTests(unittest.TestCase):

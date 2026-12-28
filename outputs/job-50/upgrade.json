@@ -1,0 +1,14 @@
+{
+  "branch": "upgrade/job-50",
+  "files": [
+    "bets/betmodel/board.py",
+    "bets/betmodel/common.py",
+    "bets/betmodel/engine.py",
+    "bets/betmodel/learn.py",
+    "bets/betmodel/props.py",
+    "bets/test_betmodel.py",
+    "brain/skills/betting-model-learning.md"
+  ],
+  "pr_url": "https://github.com/gmoneydakota/my-city/pull/51",
+  "compare_url": null
+}

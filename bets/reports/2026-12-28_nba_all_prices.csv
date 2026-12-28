@@ -1,0 +1,139 @@
+kind,game,selection,line,dk_odds,p_model,p_market,p_blend,ev
+ML,IND @ DEN,DEN ML,,-521.0,0.6927,0.8256,0.8205,-0.0220
+ML,IND @ DEN,IND ML,,395.0,0.3073,0.1744,0.1795,-0.1115
+Spread,IND @ DEN,DEN -12.5,-12.5,-106.0,0.3440,0.4896,0.4867,-0.0542
+Spread,IND @ DEN,IND +12.5,12.5,-115.0,0.6560,0.5104,0.5133,-0.0403
+Total,IND @ DEN,Over 231.5,231.5,-113.0,0.4587,0.5070,0.5061,-0.0459
+Total,IND @ DEN,Under 231.5,231.5,-107.0,0.5413,0.4930,0.4939,-0.0446
+ML,MIN @ GS,GS ML,,-113.0,0.5118,0.5093,0.5094,-0.0397
+ML,MIN @ GS,MIN ML,,-105.0,0.4882,0.4907,0.4906,-0.0422
+Spread,MIN @ GS,GS -1.5,-1.5,100.0,0.4685,0.4757,0.4756,-0.0489
+Spread,MIN @ GS,MIN +1.5,1.5,-121.0,0.5315,0.5243,0.5244,-0.0421
+Total,MIN @ GS,Over 230.5,230.5,-108.0,0.3873,0.4954,0.4935,-0.0495
+Total,MIN @ GS,Under 230.5,230.5,-112.0,0.6127,0.5046,0.5065,-0.0413
+ML,PHI @ LAC,LAC ML,,359.0,0.3265,0.1908,0.1960,-0.1005
+ML,PHI @ LAC,PHI ML,,-465.0,0.6735,0.8092,0.8040,-0.0231
+Spread,PHI @ LAC,LAC +10.5,10.5,-106.0,0.6220,0.4907,0.4933,-0.0412
+Spread,PHI @ LAC,PHI -10.5,-10.5,-114.0,0.3780,0.5093,0.5067,-0.0489
+Total,PHI @ LAC,Over 220.5,220.5,-109.0,0.5443,0.4977,0.4985,-0.0442
+Total,PHI @ LAC,Under 220.5,220.5,-111.0,0.4557,0.5023,0.5015,-0.0466
+ML,MEM @ LAL,LAL ML,,104.0,0.2879,0.4687,0.4618,-0.0579
+ML,MEM @ LAL,MEM ML,,-123.0,0.7121,0.5313,0.5382,-0.0243
+Spread,MEM @ LAL,LAL +1.5,1.5,-107.0,0.3260,0.4930,0.4897,-0.0526
+Spread,MEM @ LAL,MEM -1.5,-1.5,-113.0,0.6740,0.5070,0.5103,-0.0381
+Total,MEM @ LAL,Over 220.5,220.5,-108.0,0.6137,0.4954,0.4974,-0.0421
+Total,MEM @ LAL,Under 220.5,220.5,-112.0,0.3863,0.5046,0.5026,-0.0486
+Prop,MIN @ DEN,Christian Braun over 12.5 points,12.5,-112,,,0.4867,-0.0788
+Prop,MIN @ DEN,Christian Braun under 12.5 points,12.5,-114,,,0.5133,-0.0364
+Prop,MIN @ DEN,Cameron Johnson over 14.5 points,14.5,-104,,,0.4512,-0.1149
+Prop,MIN @ DEN,Cameron Johnson under 14.5 points,14.5,-123,,,0.5488,-0.0051
+Prop,MIN @ DEN,Jamal Murray over 26.5 points,26.5,-108,,,0.4884,-0.0594
+Prop,MIN @ DEN,Jamal Murray under 26.5 points,26.5,-118,,,0.5116,-0.0548
+Prop,MIN @ DEN,Julian Strawther over 11.5 points,11.5,-118,,,0.4969,-0.0821
+Prop,MIN @ DEN,Julian Strawther under 11.5 points,11.5,-108,,,0.5031,-0.0310
+Prop,MIN @ DEN,Derrick Jones Jr. over 11.5 points,11.5,-116,,,0.5147,-0.0417
+Prop,MIN @ DEN,Derrick Jones Jr. under 11.5 points,11.5,-110,,,0.4853,-0.0735
+Prop,LAC @ IND,Kelly Oubre Jr. over 13.5 points,13.5,-103,,,0.4822,-0.0496
+Prop,LAC @ IND,Kelly Oubre Jr. under 13.5 points,13.5,-124,,,0.5178,-0.0647
+Prop,MIN @ DEN,Nikola Jokic over 25.5 points,25.5,-123,,,0.4993,-0.0948
+Prop,MIN @ DEN,Nikola Jokic under 25.5 points,25.5,-104,,,0.5007,-0.0178
+Prop,MIN @ DEN,Kris Dunn over 5.5 points,5.5,-123,,,0.5104,-0.0746
+Prop,MIN @ DEN,Kris Dunn under 5.5 points,5.5,-104,,,0.4896,-0.0396
+Prop,LAC @ IND,Andrew Nembhard over 14.5 points,14.5,-107,,,0.4803,-0.0709
+Prop,LAC @ IND,Andrew Nembhard under 14.5 points,14.5,-119,,,0.5197,-0.0435
+Prop,LAC @ IND,Ivica Zubac over 13.5 points,13.5,-110,,,0.4963,-0.0525
+Prop,LAC @ IND,Ivica Zubac under 13.5 points,13.5,-116,,,0.5037,-0.0621
+Prop,MIN @ DEN,Rudy Gobert over 10.5 points,10.5,-121,,,0.5334,-0.0258
+Prop,MIN @ DEN,Rudy Gobert under 10.5 points,10.5,-105,,,0.4666,-0.0890
+Prop,MIN @ DEN,Jaden McDaniels over 18.5 points,18.5,-114,,,0.4806,-0.0979
+Prop,MIN @ DEN,Jaden McDaniels under 18.5 points,18.5,-112,,,0.5194,-0.0168
+Prop,HOU @ GS,Gui Santos over 8.5 points,8.5,-123,,,0.5196,-0.0580
+Prop,HOU @ GS,Gui Santos under 8.5 points,8.5,-103,,,0.4804,-0.0531
+Prop,MIN @ DEN,Ayo Dosunmu over 18.5 points,18.5,-120,,,0.5019,-0.0798
+Prop,MIN @ DEN,Ayo Dosunmu under 18.5 points,18.5,-106,,,0.4981,-0.0320
+Prop,MIN @ DEN,LaMelo Ball over 21.5 points,21.5,-122,,,0.5218,-0.0505
+Prop,MIN @ DEN,LaMelo Ball under 21.5 points,21.5,-105,,,0.4782,-0.0663
+Prop,HOU @ GS,Brandon Williams over 10.5 points,10.5,101,,,0.4709,-0.0534
+Prop,HOU @ GS,Brandon Williams under 10.5 points,10.5,-129,,,0.5291,-0.0608
+Prop,HOU @ GS,Draymond Green over 5.5 points,5.5,103,,,0.4540,-0.0784
+Prop,HOU @ GS,Draymond Green under 5.5 points,5.5,-132,,,0.5460,-0.0404
+Prop,HOU @ GS,Brandin Podziemski over 15.5 points,15.5,-106,,,0.4942,-0.0395
+Prop,HOU @ GS,Brandin Podziemski under 15.5 points,15.5,-121,,,0.5058,-0.0762
+Prop,HOU @ GS,Stephen Curry over 26.5 points,26.5,-113,,,0.5042,-0.0497
+Prop,HOU @ GS,Stephen Curry under 26.5 points,26.5,-113,,,0.4958,-0.0654
+Prop,HOU @ GS,Yaxel Lendeborg over 16.5 points,16.5,-122,,,0.5194,-0.0548
+Prop,HOU @ GS,Yaxel Lendeborg under 16.5 points,16.5,-105,,,0.4806,-0.0617
+Prop,LAC @ IND,Aaron Gordon over 12.5 points,12.5,-108,,,0.4992,-0.0386
+Prop,LAC @ IND,Aaron Gordon under 12.5 points,12.5,-118,,,0.5008,-0.0747
+Prop,PHI @ PHX,VJ Edgecombe over 13.5 points,13.5,-111,,,0.5002,-0.0491
+Prop,PHI @ PHX,VJ Edgecombe under 13.5 points,13.5,-115,,,0.4998,-0.0657
+Prop,LAC @ IND,Brook Lopez over 10.5 points,10.5,-102,,,0.5025,-0.0048
+Prop,LAC @ IND,Brook Lopez under 10.5 points,10.5,-125,,,0.4975,-0.1046
+Prop,LAC @ IND,Max Strus over 8.5 points,8.5,-120,,,0.4901,-0.1015
+Prop,LAC @ IND,Max Strus under 8.5 points,8.5,-106,,,0.5099,-0.0091
+Prop,PHI @ PHX,Jaylen Brown over 20.5 points,20.5,-105,,,0.4746,-0.0734
+Prop,PHI @ PHX,Jaylen Brown under 20.5 points,20.5,-121,,,0.5254,-0.0404
+Prop,LAC @ IND,Yanic Konan Niederhauser over 6.5 points,6.5,-103,,,0.4691,-0.0754
+Prop,LAC @ IND,Yanic Konan Niederhauser under 6.5 points,6.5,-124,,,0.5309,-0.0410
+Prop,PHI @ PHX,Tyrese Maxey over 25.5 points,25.5,-109,,,0.4874,-0.0655
+Prop,PHI @ PHX,Tyrese Maxey under 25.5 points,25.5,-117,,,0.5126,-0.0493
+Prop,LAC @ IND,Keaton Wagler over 14.5 points,14.5,-126,,,0.5153,-0.0757
+Prop,LAC @ IND,Keaton Wagler under 14.5 points,14.5,-101,,,0.4847,-0.0355
+Prop,SA @ MEM,Cedric Coward over 3.5 assists,3.5,-137,,,0.5296,-0.0839
+Prop,SA @ MEM,Cedric Coward under 3.5 assists,3.5,104,,,0.4704,-0.0403
+Prop,SA @ MEM,Cam Spencer over 7.5 assists,7.5,-110,,,0.4887,-0.0671
+Prop,SA @ MEM,Cam Spencer under 7.5 assists,7.5,-120,,,0.5113,-0.0626
+Prop,SA @ MEM,Cameron Boozer over 3.5 assists,3.5,-110,,,0.4801,-0.0835
+Prop,SA @ MEM,Cameron Boozer under 3.5 assists,3.5,-119,,,0.5199,-0.0431
+Prop,HOU @ LAL,Quentin Grimes over 4.5 assists,4.5,116,,,0.3995,-0.1371
+Prop,HOU @ LAL,Quentin Grimes under 4.5 assists,4.5,-153,,,0.6005,-0.0070
+Prop,HOU @ LAL,Jake LaRavia over 8.5 points,8.5,-105,,,0.5145,0.0044
+Prop,HOU @ LAL,Jake LaRavia under 8.5 points,8.5,-122,,,0.4855,-0.1165
+Prop,SA @ MEM,Zach Edey over 8.5 points,8.5,-119,,,0.4996,-0.0805
+Prop,SA @ MEM,Zach Edey under 8.5 points,8.5,-107,,,0.5004,-0.0320
+Prop,HOU @ LAL,Walker Kessler over 12.5 points,12.5,-110,,,0.4925,-0.0597
+Prop,HOU @ LAL,Walker Kessler under 12.5 points,12.5,-115,,,0.5075,-0.0513
+Prop,HOU @ LAL,Matisse Thybulle over 7.5 points,7.5,-109,,,0.4709,-0.0971
+Prop,HOU @ LAL,Matisse Thybulle under 7.5 points,7.5,-116,,,0.5291,-0.0147
+Prop,HOU @ LAL,Ziaire Williams over 8.5 points,8.5,101,,,0.4577,-0.0799
+Prop,HOU @ LAL,Ziaire Williams under 8.5 points,8.5,-129,,,0.5423,-0.0374
+Prop,HOU @ LAL,Quentin Grimes over 20.5 points,20.5,-117,,,0.4817,-0.1065
+Prop,HOU @ LAL,Quentin Grimes under 20.5 points,20.5,-109,,,0.5183,-0.0063
+Prop,HOU @ LAL,Collin Sexton over 15.5 points,15.5,-109,,,0.4761,-0.0870
+Prop,HOU @ LAL,Collin Sexton under 15.5 points,15.5,-117,,,0.5239,-0.0284
+Prop,SA @ MEM,Cameron Boozer over 12.5 points,12.5,-101,,,0.4703,-0.0641
+Prop,SA @ MEM,Cameron Boozer under 12.5 points,12.5,-126,,,0.5297,-0.0499
+Prop,SA @ MEM,Jaylen Wells over 8.5 points,8.5,-108,,,0.4681,-0.0984
+Prop,SA @ MEM,Jaylen Wells under 8.5 points,8.5,-118,,,0.5319,-0.0174
+Prop,SA @ MEM,Isaiah Stewart over 8.5 points,8.5,-119,,,0.5124,-0.0571
+Prop,SA @ MEM,Isaiah Stewart under 8.5 points,8.5,-108,,,0.4876,-0.0609
+Prop,SA @ MEM,Zach Edey over 6.5 rebounds,6.5,-117,,,0.5047,-0.0639
+Prop,SA @ MEM,Zach Edey under 6.5 rebounds,6.5,-113,,,0.4953,-0.0664
+Prop,HOU @ LAL,Collin Sexton over 2.5 rebounds,2.5,119,,,0.4082,-0.1061
+Prop,HOU @ LAL,Collin Sexton under 2.5 rebounds,2.5,-157,,,0.5918,-0.0312
+Prop,HOU @ LAL,Matisse Thybulle over 2.5 rebounds,2.5,-117,,,0.5071,-0.0596
+Prop,HOU @ LAL,Matisse Thybulle under 2.5 rebounds,2.5,-112,,,0.4929,-0.0669
+Prop,SA @ MEM,Cameron Boozer over 5.5 rebounds,5.5,-123,,,0.5314,-0.0365
+Prop,SA @ MEM,Cameron Boozer under 5.5 rebounds,5.5,-107,,,0.4686,-0.0935
+Prop,HOU @ LAL,Jake LaRavia over 4.5 rebounds,4.5,-144,,,0.5606,-0.0501
+Prop,HOU @ LAL,Jake LaRavia under 4.5 rebounds,4.5,109,,,0.4394,-0.0816
+Prop,HOU @ LAL,Quentin Grimes over 3.5 rebounds,3.5,-109,,,0.4861,-0.0680
+Prop,HOU @ LAL,Quentin Grimes under 3.5 rebounds,3.5,-120,,,0.5139,-0.0578
+Prop,SA @ MEM,Cam Spencer over 3.5 rebounds,3.5,-111,,,0.4708,-0.1051
+Prop,SA @ MEM,Cam Spencer under 3.5 rebounds,3.5,-119,,,0.5292,-0.0261
+Prop,SA @ MEM,Jaylen Wells over 2.5 rebounds,2.5,-137,,,0.5367,-0.0715
+Prop,SA @ MEM,Jaylen Wells under 2.5 rebounds,2.5,104,,,0.4633,-0.0549
+Prop,HOU @ LAL,Ziaire Williams over 2.5 rebounds,2.5,-112,,,0.5041,-0.0457
+Prop,HOU @ LAL,Ziaire Williams under 2.5 rebounds,2.5,-118,,,0.4959,-0.0839
+Prop,SA @ MEM,Cedric Coward over 7.5 rebounds,7.5,-105,,,0.4647,-0.0928
+Prop,SA @ MEM,Cedric Coward under 7.5 rebounds,7.5,-125,,,0.5353,-0.0364
+Prop,HOU @ LAL,Walker Kessler over 11.5 rebounds,11.5,-124,,,0.4960,-0.1040
+Prop,HOU @ LAL,Walker Kessler under 11.5 rebounds,11.5,-106,,,0.5040,-0.0205
+Prop,HOU @ LAL,Walker Kessler over 1.5 assists,1.5,-171,,,0.5977,-0.0527
+Prop,HOU @ LAL,Walker Kessler under 1.5 assists,1.5,129,,,0.4023,-0.0788
+Prop,SA @ MEM,Cedric Coward over 19.5 points,19.5,-110,,,0.4917,-0.0614
+Prop,SA @ MEM,Cedric Coward under 19.5 points,19.5,-116,,,0.5083,-0.0534
+Prop,SA @ MEM,Cam Spencer over 16.5 points,16.5,-109,,,0.4940,-0.0527
+Prop,SA @ MEM,Cam Spencer under 16.5 points,16.5,-117,,,0.5060,-0.0616
+Prop,SA @ MEM,Isaiah Stewart over 3.5 rebounds,3.5,-151,,,0.5713,-0.0504
+Prop,SA @ MEM,Isaiah Stewart under 3.5 rebounds,3.5,115,,,0.4287,-0.0783

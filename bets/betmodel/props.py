@@ -61,6 +61,11 @@ PRIOR_GAMES = 5  # strength of the variance prior
 CV_PRIOR = {"nba": 0.32, "nfl": 0.55}  # typical coefficient of variation for continuous stats
 DISCRETE_BELOW = 12.0  # mean below this -> negative binomial
 MODEL_SHRINK = 0.8  # pull raw model probabilities 20% toward 50% (models are overconfident)
+# Job 50: NFL yardage is right-skewed (a few huge games), so a plain normal overrates overs: at the model's own
+# 50/50 line only 45% of rec_yds and 43% of rush_yds went over (2,110 graded). A pure gamma overshot (58% / 56%),
+# so blend the two half and half. The weight is a judgement, not a fit. Re-check 2027-01-25.
+SKEW_STATS = {("nfl", "rec_yds"), ("nfl", "rush_yds")}
+SKEW_MIX = 0.5
 
 
 def _sum(r, *keys):
@@ -175,12 +180,23 @@ def project(league: str, rows: list[dict], stat: str, env_factor: float = 1.0) -
         var = max(var, mean * 1.02)
     cur_games = sum(1 for r in rows if not r.get("_prev"))
     return {"mean": mean, "sd": math.sqrt(var), "n_eff": n_eff, "discrete": discrete,
-            "games_this_season": cur_games, "last5": [fn(r) for r in rows[:5]]}
+            "games_this_season": cur_games, "last5": [fn(r) for r in rows[:5]],
+            "skew": SKEW_MIX if (league, stat) in SKEW_STATS else 0.0}
+
+
+def raw_probs(proj: dict, line: float) -> tuple[float, float, float]:
+    """Unshrunk (P over, P under, P push), blending in a right-skewed curve where the stat calls for it."""
+    args = (line, proj["mean"], proj["sd"], proj["discrete"])
+    out = prob_over_under(*args)
+    w = 0.0 if proj["discrete"] else proj.get("skew", 0.0)
+    if w:
+        out = tuple((1 - w) * a + w * b for a, b in zip(out, prob_over_under(*args, skew=True)))
+    return out
 
 
 def model_probs(proj: dict, line: float) -> tuple[float, float, float]:
     """Shrunk (P over, P under, P push)."""
-    o, u, push = prob_over_under(line, proj["mean"], proj["sd"], proj["discrete"])
+    o, u, push = raw_probs(proj, line)
     played = o + u
     if played <= 0:
         return 0.0, 0.0, 1.0
@@ -194,7 +210,7 @@ def fair_line(proj: dict) -> float:
     lo = max(0.5, math.floor(proj["mean"] - 3 * proj["sd"]) + 0.5)
     x = lo
     while x <= proj["mean"] + 3 * proj["sd"] + 1:
-        o, _, _ = prob_over_under(x, proj["mean"], proj["sd"], proj["discrete"])
+        o, _, _ = raw_probs(proj, x)
         if abs(o - 0.5) < best_gap:
             best, best_gap = x, abs(o - 0.5)
         x += 1.0

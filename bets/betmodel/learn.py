@@ -33,7 +33,8 @@ LEARNED = ROOT / "learned.json"
 
 SHADOW_FIELDS = ["date", "league", "event_id", "start", "kind", "selection", "line", "price",
                  "p_model", "p_market", "p", "ev", "athlete_id", "stat", "side", "result"]
-PROJ_FIELDS = ["date", "league", "event_id", "start", "athlete_id", "player", "stat", "proj", "sd", "actual"]
+PROJ_FIELDS = ["date", "league", "event_id", "start", "athlete_id", "player", "stat", "proj", "sd", "actual",
+               "cal_scale", "cal_sd"]  # the calibration already inside proj/sd when the row was logged
 
 DEFAULT_GAME_W = 0.30
 DEFAULT_PROP_W = 0.50
@@ -42,6 +43,15 @@ SHRINK_WEIGHT = 150     # pseudo-count pulling learned weights toward the defaul
 MIN_N_CAL = 25          # graded projections per stat before calibrating it
 SHRINK_CAL = 80
 KEEP_DAYS = 400
+
+# Job 50: (scale, sd_scale) in force for rows logged before cal_scale/cal_sd existed (learned.json of
+# 2026-12-28). Frozen on purpose: reading it from today's learned.json would compound the correction again.
+LEGACY_CAL = {
+    "nba:assists": (0.9781, 0.9937), "nba:points": (0.9759, 1.039), "nba:pra": (0.9751, 1.0209),
+    "nba:rebounds": (0.9708, 1.0046), "nba:threes": (0.9742, 0.9888), "nfl:pass_tds": (0.978, 0.996),
+    "nfl:pass_yds": (0.9926, 0.9593), "nfl:rec_yds": (0.9989, 1.1513), "nfl:receptions": (1.0007, 1.0092),
+    "nfl:rush_yds": (1.0187, 1.237),
+}
 
 _cache = None
 
@@ -65,15 +75,13 @@ def prop_weight(default: float) -> float:
 
 
 def adjust(league: str, stat: str, proj: dict | None) -> dict | None:
-    """Apply learned per-stat calibration to a projection (mean and spread)."""
+    """Apply learned per-stat calibration to a projection (mean and spread), and note what was applied."""
     if not proj:
         return proj
-    cal = _learned().get("calibration", {}).get(f"{league}:{stat}")
-    if not cal:
-        return proj
-    out = dict(proj)
-    out["mean"] = proj["mean"] * cal.get("scale", 1.0)
-    out["sd"] = proj["sd"] * cal.get("sd_scale", 1.0)
+    cal = _learned().get("calibration", {}).get(f"{league}:{stat}") or {}
+    out = dict(proj, cal_scale=cal.get("scale", 1.0), cal_sd=cal.get("sd_scale", 1.0))
+    out["mean"] = proj["mean"] * out["cal_scale"]
+    out["sd"] = proj["sd"] * out["cal_sd"]
     return out
 
 
@@ -125,7 +133,8 @@ def record(res: dict) -> tuple[int, int]:
             continue
         projs[key] = {"date": today, "league": lg, "event_id": r["event_id"], "start": r["start"].isoformat(),
                       "athlete_id": r["athlete_id"], "player": r["player"], "stat": r["stat"],
-                      "proj": _f(r["proj"], 3), "sd": _f(r["sd"], 3), "actual": ""}
+                      "proj": _f(r["proj"], 3), "sd": _f(r["sd"], 3), "actual": "",
+                      "cal_scale": _f(r.get("cal_scale")), "cal_sd": _f(r.get("cal_sd"))}
         n_p += 1
     cutoff = (datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)).date().isoformat()
     _write(SHADOW, SHADOW_FIELDS, [r for r in shadow.values() if r["date"] >= cutoff])
@@ -252,6 +261,15 @@ def _fit_calibration(rows):
             "avg_proj": round(sp / n, 2), "avg_actual": round(sa / n, 2)}
 
 
+def _uncalibrated(r: dict) -> tuple[float, float, float]:
+    """(proj, sd, actual) with the calibration applied at logging time divided back out.
+    Fitting on already-scaled values and then replacing the scale only corrected about half of a bias."""
+    scale, sd_scale = LEGACY_CAL.get(f"{r['league']}:{r['stat']}", (1.0, 1.0))
+    scale = float(r.get("cal_scale") or scale)
+    sd_scale = float(r.get("cal_sd") or sd_scale)
+    return float(r["proj"]) / scale, float(r["sd"]) / sd_scale, float(r["actual"])
+
+
 def _record(rows):
     w = sum(r["result"] == "W" for r in rows)
     l_ = sum(r["result"] == "L" for r in rows)
@@ -308,8 +326,7 @@ def fit() -> dict:
         if r["actual"] in ("", "DNP"):
             continue
         try:
-            groups.setdefault(f"{r['league']}:{r['stat']}", []).append(
-                (float(r["proj"]), float(r["sd"]), float(r["actual"])))
+            groups.setdefault(f"{r['league']}:{r['stat']}", []).append(_uncalibrated(r))
         except ValueError:
             continue
     for key, rows in sorted(groups.items()):

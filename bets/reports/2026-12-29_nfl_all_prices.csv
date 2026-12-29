@@ -1,67 +1,7 @@
 kind,game,selection,line,dk_odds,p_model,p_market,p_blend,ev
-ML,NYG @ DET,DET ML,,-342.0,0.7348,0.7588,0.7579,-0.0205
-ML,NYG @ DET,NYG ML,,275.0,0.2652,0.2412,0.2421,-0.0922
-Spread,NYG @ DET,DET -7,-7.0,-114.0,0.5070,0.5093,0.5092,-0.0441
-Spread,NYG @ DET,NYG +7,7.0,-106.0,0.4930,0.4907,0.4908,-0.0463
-Total,NYG @ DET,Over 50.5,50.5,-113.0,0.5181,0.5070,0.5071,-0.0441
-Total,NYG @ DET,Under 50.5,50.5,-107.0,0.4819,0.4930,0.4929,-0.0465
-ML,BAL @ CIN,CIN ML,,-414.0,0.7330,0.7914,0.7892,-0.0201
-ML,BAL @ CIN,BAL ML,,326.0,0.2670,0.2086,0.2108,-0.1021
-Spread,BAL @ CIN,CIN -7.5,-7.5,-115.0,0.4873,0.5128,0.5123,-0.0422
-Spread,BAL @ CIN,BAL +7.5,7.5,-104.0,0.5127,0.4872,0.4877,-0.0434
+ML,BAL @ CIN,CIN ML,,-421.0,0.7330,0.7939,0.7917,-0.0203
+ML,BAL @ CIN,BAL ML,,330.0,0.2670,0.2061,0.2083,-0.1041
+Spread,BAL @ CIN,CIN -8.5,-8.5,-105.0,0.4527,0.4884,0.4877,-0.0479
+Spread,BAL @ CIN,BAL +8.5,8.5,-115.0,0.5473,0.5116,0.5123,-0.0422
 Total,BAL @ CIN,Over 51.5,51.5,-115.0,0.5400,0.5128,0.5132,-0.0405
 Total,BAL @ CIN,Under 51.5,51.5,-104.0,0.4600,0.4872,0.4868,-0.0452
-Prop,NYG @ DET,Jared Goff over 257.5 pass_yds,257.5,-111,,,0.4992,-0.0511
-Prop,NYG @ DET,Jared Goff under 257.5 pass_yds,257.5,-113,,,0.5008,-0.0560
-Prop,NYG @ DET,J.J. McCarthy over 222.5 pass_yds,222.5,-111,,,0.4898,-0.0689
-Prop,NYG @ DET,J.J. McCarthy under 222.5 pass_yds,222.5,-113,,,0.5102,-0.0383
-Prop,NYG @ DET,Malik Nabers over 74.5 rec_yds,74.5,-113,,,0.5046,-0.0489
-Prop,NYG @ DET,Malik Nabers under 74.5 rec_yds,74.5,-111,,,0.4954,-0.0583
-Prop,NYG @ DET,Amon-Ra St. Brown over 68.5 rec_yds,68.5,-110,,,0.5022,-0.0412
-Prop,NYG @ DET,Amon-Ra St. Brown under 68.5 rec_yds,68.5,-114,,,0.4978,-0.0656
-Prop,NYG @ DET,Jameson Williams over 63.5 rec_yds,63.5,-111,,,0.5016,-0.0465
-Prop,NYG @ DET,Jameson Williams under 63.5 rec_yds,63.5,-113,,,0.4984,-0.0605
-Prop,NYG @ DET,Isaiah Likely over 53.5 rec_yds,53.5,-112,,,0.5110,-0.0327
-Prop,NYG @ DET,Isaiah Likely under 53.5 rec_yds,53.5,-112,,,0.4890,-0.0744
-Prop,NYG @ DET,Sam LaPorta over 41.5 rec_yds,41.5,-113,,,0.5007,-0.0562
-Prop,NYG @ DET,Sam LaPorta under 41.5 rec_yds,41.5,-111,,,0.4993,-0.0509
-Prop,NYG @ DET,Malachi Fields over 37.5 rec_yds,37.5,-110,,,0.5000,-0.0455
-Prop,NYG @ DET,Malachi Fields under 37.5 rec_yds,37.5,-114,,,0.5000,-0.0613
-Prop,NYG @ DET,Jahmyr Gibbs over 36.5 rec_yds,36.5,-109,,,0.4975,-0.0460
-Prop,NYG @ DET,Jahmyr Gibbs under 36.5 rec_yds,36.5,-115,,,0.5025,-0.0606
-Prop,NYG @ DET,Tyrone Tracy Jr. over 9.5 rec_yds,9.5,-106,,,0.4832,-0.0610
-Prop,NYG @ DET,Tyrone Tracy Jr. under 9.5 rec_yds,9.5,-118,,,0.5168,-0.0452
-Prop,NYG @ DET,Cam Skattebo over 7.5 rec_yds,7.5,-119,,,0.5158,-0.0508
-Prop,NYG @ DET,Cam Skattebo under 7.5 rec_yds,7.5,-105,,,0.4842,-0.0546
-Prop,NYG @ DET,Jalin Hyatt over 2.5 rec_yds,2.5,-114,,,0.4868,-0.0861
-Prop,NYG @ DET,Jalin Hyatt under 2.5 rec_yds,2.5,-110,,,0.5132,-0.0203
-Prop,NYG @ DET,Malik Nabers over 6.5 receptions,6.5,109,,,0.4435,-0.0732
-Prop,NYG @ DET,Malik Nabers under 6.5 receptions,6.5,-139,,,0.5565,-0.0431
-Prop,NYG @ DET,Amon-Ra St. Brown over 5.5 receptions,5.5,-154,,,0.5810,-0.0416
-Prop,NYG @ DET,Amon-Ra St. Brown under 5.5 receptions,5.5,120,,,0.4190,-0.0783
-Prop,NYG @ DET,Isaiah Likely over 4.5 receptions,4.5,-155,,,0.5725,-0.0581
-Prop,NYG @ DET,Isaiah Likely under 4.5 receptions,4.5,122,,,0.4275,-0.0510
-Prop,NYG @ DET,Jahmyr Gibbs over 4.5 receptions,4.5,108,,,0.4318,-0.1019
-Prop,NYG @ DET,Jahmyr Gibbs under 4.5 receptions,4.5,-138,,,0.5682,-0.0200
-Prop,NYG @ DET,Sam LaPorta over 4.5 receptions,4.5,124,,,0.4093,-0.0831
-Prop,NYG @ DET,Sam LaPorta under 4.5 receptions,4.5,-158,,,0.5907,-0.0355
-Prop,NYG @ DET,Jameson Williams over 4.5 receptions,4.5,125,,,0.4141,-0.0683
-Prop,NYG @ DET,Jameson Williams under 4.5 receptions,4.5,-159,,,0.5859,-0.0456
-Prop,NYG @ DET,Malachi Fields over 2.5 receptions,2.5,-131,,,0.5220,-0.0795
-Prop,NYG @ DET,Malachi Fields under 2.5 receptions,2.5,103,,,0.4780,-0.0297
-Prop,NYG @ DET,Tyrone Tracy Jr. over 1.5 receptions,1.5,-107,,,0.4797,-0.0720
-Prop,NYG @ DET,Tyrone Tracy Jr. under 1.5 receptions,1.5,-119,,,0.5203,-0.0424
-Prop,NYG @ DET,Cam Skattebo over 1.5 receptions,1.5,108,,,0.4429,-0.0787
-Prop,NYG @ DET,Cam Skattebo under 1.5 receptions,1.5,-138,,,0.5571,-0.0392
-Prop,NYG @ DET,Jalin Hyatt over 0.5 receptions,0.5,-136,,,0.5292,-0.0817
-Prop,NYG @ DET,Jalin Hyatt under 0.5 receptions,0.5,107,,,0.4708,-0.0254
-Prop,NYG @ DET,Jahmyr Gibbs over 105.5 rush_yds,105.5,-114,,,0.5065,-0.0493
-Prop,NYG @ DET,Jahmyr Gibbs under 105.5 rush_yds,105.5,-110,,,0.4935,-0.0578
-Prop,NYG @ DET,Cam Skattebo over 45.5 rush_yds,45.5,-110,,,0.5051,-0.0356
-Prop,NYG @ DET,Cam Skattebo under 45.5 rush_yds,45.5,-114,,,0.4949,-0.0711
-Prop,NYG @ DET,Tyrone Tracy Jr. over 22.5 rush_yds,22.5,-111,,,0.4979,-0.0536
-Prop,NYG @ DET,Tyrone Tracy Jr. under 22.5 rush_yds,22.5,-113,,,0.5021,-0.0535
-Prop,NYG @ DET,J.J. McCarthy over 14.5 rush_yds,14.5,-118,,,0.5105,-0.0568
-Prop,NYG @ DET,J.J. McCarthy under 14.5 rush_yds,14.5,-107,,,0.4895,-0.0531
-Prop,NYG @ DET,Jared Goff over 2.5 rush_yds,2.5,-112,,,0.5010,-0.0518
-Prop,NYG @ DET,Jared Goff under 2.5 rush_yds,2.5,-112,,,0.4990,-0.0554

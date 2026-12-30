@@ -1,0 +1,7 @@
+kind,game,selection,line,dk_odds,p_model,p_market,p_blend,ev
+ML,BAL @ CIN,CIN ML,,-523.0,0.7328,0.8263,0.8229,-0.0198
+ML,BAL @ CIN,BAL ML,,398.0,0.2672,0.1737,0.1771,-0.1178
+Spread,BAL @ CIN,CIN -10.5,-10.5,-110.0,0.3844,0.5012,0.4989,-0.0475
+Spread,BAL @ CIN,BAL +10.5,10.5,-109.0,0.6156,0.4988,0.5011,-0.0393
+Total,BAL @ CIN,Over 51.5,51.5,-115.0,0.5370,0.5128,0.5132,-0.0405
+Total,BAL @ CIN,Under 51.5,51.5,-104.0,0.4630,0.4872,0.4868,-0.0451

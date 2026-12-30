@@ -1,0 +1,45 @@
+game,team,player,stat,proj,sd,fair_line,higher_if_line_le,lower_if_line_ge,status
+BAL @ CIN,CIN,Joe Burrow,pass_yds,278.33,117.64,278.5,259.5,297.5,
+BAL @ CIN,CIN,Joe Burrow,pass_tds,2.56,1.87,2.5,1.5,3.5,
+BAL @ CIN,CIN,Joe Burrow,rush_yds,10.17,12.01,6.5,4.5,8.5,
+BAL @ CIN,CIN,Chase Brown,rush_yds,55.04,37.16,55.5,48.5,61.5,
+BAL @ CIN,CIN,Chase Brown,rec_yds,26.44,21.10,26.5,22.5,30.5,
+BAL @ CIN,CIN,Chase Brown,receptions,4.43,2.61,4.5,3.5,4.5,
+BAL @ CIN,CIN,Chase Brown,anytime_td,0.40,0.77,32% (+211),,,
+BAL @ CIN,CIN,Ja'Marr Chase,rec_yds,98.89,76.35,98.5,86.5,111.5,
+BAL @ CIN,CIN,Ja'Marr Chase,receptions,7.55,3.48,7.5,6.5,8.5,
+BAL @ CIN,CIN,Ja'Marr Chase,anytime_td,0.63,0.80,47% (+113),,,
+BAL @ CIN,CIN,Samaje Perine,rush_yds,40.71,51.37,40.5,32.5,49.5,Questionable
+BAL @ CIN,CIN,Samaje Perine,rec_yds,15.93,21.24,15.5,12.5,19.5,Questionable
+BAL @ CIN,CIN,Samaje Perine,receptions,1.66,1.53,1.5,0.5,2.5,Questionable
+BAL @ CIN,CIN,Samaje Perine,anytime_td,0.58,0.85,42% (+137),,,Questionable
+BAL @ CIN,CIN,Tee Higgins,rec_yds,73.49,66.65,73.5,62.5,84.5,3 games back from a 2-game absence
+BAL @ CIN,CIN,Tee Higgins,receptions,4.75,3.29,4.5,3.5,5.5,3 games back from a 2-game absence
+BAL @ CIN,CIN,Tee Higgins,anytime_td,0.88,1.09,52% (-110),,,3 games back from a 2-game absence
+BAL @ CIN,CIN,Mike Gesicki,rec_yds,26.03,29.61,26.5,20.5,31.5,
+BAL @ CIN,CIN,Mike Gesicki,receptions,1.85,1.61,1.5,0.5,2.5,
+BAL @ CIN,CIN,Mike Gesicki,anytime_td,0.42,0.65,37% (+170),,,
+BAL @ CIN,CIN,Andrei Iosivas,rec_yds,19.93,22.90,19.5,15.5,24.5,
+BAL @ CIN,CIN,Andrei Iosivas,receptions,1.41,1.37,1.5,0.5,1.5,
+BAL @ CIN,BAL,Jacoby Brissett,pass_yds,225.70,82.07,225.5,212.5,239.5,
+BAL @ CIN,BAL,Jacoby Brissett,pass_tds,1.01,1.02,0.5,0.5,1.5,
+BAL @ CIN,BAL,Jacoby Brissett,rush_yds,6.62,8.01,3.5,2.5,5.5,
+BAL @ CIN,BAL,Derrick Henry,rush_yds,56.47,41.44,56.5,49.5,63.5,
+BAL @ CIN,BAL,Derrick Henry,rec_yds,5.53,6.94,3.5,1.5,4.5,
+BAL @ CIN,BAL,Derrick Henry,receptions,1.53,1.54,1.5,0.5,1.5,
+BAL @ CIN,BAL,Derrick Henry,anytime_td,0.73,0.86,51% (-104),,,
+BAL @ CIN,BAL,Zay Flowers,rec_yds,70.67,44.70,70.5,63.5,78.5,
+BAL @ CIN,BAL,Zay Flowers,receptions,5.16,2.31,4.5,4.5,5.5,
+BAL @ CIN,BAL,Zay Flowers,anytime_td,0.32,0.57,32% (+217),,,
+BAL @ CIN,BAL,Justice Hill,rush_yds,44.62,41.07,44.5,37.5,51.5,
+BAL @ CIN,BAL,Justice Hill,rec_yds,17.35,13.56,17.5,14.5,19.5,
+BAL @ CIN,BAL,Justice Hill,receptions,2.88,1.74,2.5,1.5,3.5,
+BAL @ CIN,BAL,Justice Hill,anytime_td,0.34,0.59,33% (+203),,,
+BAL @ CIN,BAL,Mark Andrews,rec_yds,26.53,19.75,26.5,22.5,30.5,
+BAL @ CIN,BAL,Mark Andrews,receptions,3.27,1.87,3.5,2.5,3.5,
+BAL @ CIN,BAL,Ja'Kobi Lane,rec_yds,38.25,33.80,38.5,32.5,44.5,
+BAL @ CIN,BAL,Ja'Kobi Lane,receptions,2.35,1.85,2.5,1.5,2.5,
+BAL @ CIN,BAL,Rashod Bateman,rec_yds,24.86,27.29,24.5,20.5,29.5,
+BAL @ CIN,BAL,Rashod Bateman,receptions,1.50,1.64,1.5,0.5,1.5,
+BAL @ CIN,BAL,Matt Hibner,rec_yds,15.37,16.05,15.5,12.5,18.5,
+BAL @ CIN,BAL,Matt Hibner,receptions,1.46,1.32,1.5,0.5,1.5,

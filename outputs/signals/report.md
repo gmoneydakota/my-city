@@ -8,7 +8,7 @@ _Educational signals from simple technical rules, not financial advice. Past beh
 | TSLA | 385.83 | -1.95% | **BUY ZONE** | 6 | 51.5 | 353.5 | 51.0% of 100 |
 | AMZN | 274.04 | -0.06% | **WATCH / ACCUMULATE** | 4 | 63.5 | 260.24 | 55.4% of 303 |
 | META | 729.11 | -1.06% | **WATCH / ACCUMULATE** | 4 | 65.7 | 683.89 | 64.3% of 227 |
-| SPY | 738.58 | -0.22% | **WATCH / ACCUMULATE** | 3 | 56.6 | 715.79 | 68.9% of 244 |
+| SPY | 738.58 | -0.22% | **WATCH / ACCUMULATE** | 3 | 56.6 | 715.79 | 68.7% of 249 |
 | MSFT | 463.73 | -0.62% | **WATCH / ACCUMULATE** | 3 | 48.5 | 437.73 | 56.0% of 184 |
 | NVDA | 141.85 | +0.01% | **AVOID** | -1 | 47.5 | 125.25 | 61.6% of 292 |
 | QQQ | 678.67 | -0.32% | **AVOID** | -2 | 56.0 | 648.11 | 61.6% of 310 |

@@ -1,41 +1,35 @@
 kind,game,selection,line,dk_odds,p_model,p_market,p_blend,ev
-ML,BKN @ SAC,SAC ML,,164.0,0.3063,0.3548,0.3531,-0.0679
-ML,BKN @ SAC,BKN ML,,-197.0,0.6937,0.6452,0.6469,-0.0247
-Spread,BKN @ SAC,SAC +4.5,4.5,-102.0,0.4291,0.4803,0.4794,-0.0507
-Spread,BKN @ SAC,BKN -4.5,-4.5,-119.0,0.5709,0.5197,0.5206,-0.0418
-Total,BKN @ SAC,Over 224.5,224.5,-108.0,0.5201,0.4954,0.4958,-0.0452
-Total,BKN @ SAC,Under 224.5,224.5,-112.0,0.4799,0.5046,0.5042,-0.0455
-ML,LAL @ NO,NO ML,,424.0,0.1703,0.1631,0.1634,-0.1438
-ML,LAL @ NO,LAL ML,,-566.0,0.8297,0.8369,0.8366,-0.0156
-Spread,LAL @ NO,NO +10.5,10.5,-106.0,0.4254,0.4896,0.4884,-0.0509
-Spread,LAL @ NO,LAL -10.5,-10.5,-115.0,0.5746,0.5104,0.5116,-0.0435
-Total,LAL @ NO,Over 225.5,225.5,-107.0,0.5777,0.4930,0.4944,-0.0436
-Total,LAL @ NO,Under 225.5,225.5,-113.0,0.4223,0.5070,0.5056,-0.0470
-ML,MIA @ OKC,OKC ML,,-130.0,0.6045,0.5454,0.5475,-0.0313
-ML,MIA @ OKC,MIA ML,,110.0,0.3955,0.4546,0.4525,-0.0498
-Spread,MIA @ OKC,OKC -2.5,-2.5,-106.0,0.5330,0.4907,0.4915,-0.0448
-Spread,MIA @ OKC,MIA +2.5,2.5,-114.0,0.4670,0.5093,0.5085,-0.0455
-Total,MIA @ OKC,Over 226.5,226.5,-115.0,0.6002,0.5104,0.5118,-0.0431
-Total,MIA @ OKC,Under 226.5,226.5,-106.0,0.3998,0.4896,0.4882,-0.0513
-ML,NY @ PHX,PHX ML,,-122.0,0.6352,0.5290,0.5329,-0.0303
-ML,NY @ PHX,NY ML,,103.0,0.3648,0.4710,0.4671,-0.0517
-Spread,NY @ PHX,PHX -1.5,-1.5,-112.0,0.5935,0.5046,0.5063,-0.0416
-Spread,NY @ PHX,NY +1.5,1.5,-108.0,0.4065,0.4954,0.4937,-0.0492
-Total,NY @ PHX,Over 211.5,211.5,-112.0,0.6357,0.5046,0.5067,-0.0408
-Total,NY @ PHX,Under 211.5,211.5,-108.0,0.3643,0.4954,0.4933,-0.0500
+ML,LAL @ NO,NO ML,,398.0,0.2077,0.1735,0.1747,-0.1298
+ML,LAL @ NO,LAL ML,,-524.0,0.7923,0.8265,0.8253,-0.0172
+Spread,LAL @ NO,NO +10.5,10.5,-112.0,0.4799,0.5046,0.5042,-0.0457
+Spread,LAL @ NO,LAL -10.5,-10.5,-108.0,0.5201,0.4954,0.4958,-0.0451
+Total,LAL @ NO,Over 226.5,226.5,-105.0,0.5543,0.4884,0.4894,-0.0444
+Total,LAL @ NO,Under 226.5,226.5,-115.0,0.4457,0.5116,0.5106,-0.0455
+ML,MIA @ OKC,OKC ML,,-130.0,0.6026,0.5454,0.5475,-0.0314
+ML,MIA @ OKC,MIA ML,,110.0,0.3974,0.4546,0.4525,-0.0497
+Spread,MIA @ OKC,OKC -2.5,-2.5,-106.0,0.5312,0.4907,0.4915,-0.0448
+Spread,MIA @ OKC,MIA +2.5,2.5,-114.0,0.4688,0.5093,0.5085,-0.0454
+Total,MIA @ OKC,Over 226.5,226.5,-115.0,0.5956,0.5104,0.5118,-0.0432
+Total,MIA @ OKC,Under 226.5,226.5,-106.0,0.4044,0.4896,0.4882,-0.0512
+ML,NY @ PHX,PHX ML,,-130.0,0.6328,0.5454,0.5485,-0.0295
+ML,NY @ PHX,NY ML,,110.0,0.3672,0.4546,0.4515,-0.0519
+Spread,NY @ PHX,PHX -1.5,-1.5,-116.0,0.5910,0.5139,0.5154,-0.0403
+Spread,NY @ PHX,NY +1.5,1.5,-104.0,0.4090,0.4861,0.4846,-0.0494
+Total,NY @ PHX,Over 211.5,211.5,-112.0,0.6321,0.5046,0.5067,-0.0409
+Total,NY @ PHX,Under 211.5,211.5,-108.0,0.3679,0.4954,0.4933,-0.0499
 Prop,SAC @ OKC,Aday Mara over 13.5 points,13.5,-101,,,0.4847,-0.0354
-Prop,SAC @ OKC,Aday Mara under 13.5 points,13.5,-126,,,0.5153,-0.0758
-Prop,MIA @ NO,Pelle Larsson over 9.5 points,9.5,-120,,,0.5178,-0.0506
-Prop,MIA @ NO,Pelle Larsson under 9.5 points,9.5,-106,,,0.4822,-0.0630
-Prop,MIA @ NO,Andrew Wiggins over 6.5 points,6.5,-132,,,0.5249,-0.0774
-Prop,MIA @ NO,Andrew Wiggins under 6.5 points,6.5,103,,,0.4751,-0.0356
-Prop,SAC @ OKC,Shai Gilgeous-Alexander over 32.5 points,32.5,-104,,,0.4759,-0.0665
-Prop,SAC @ OKC,Shai Gilgeous-Alexander under 32.5 points,32.5,-123,,,0.5241,-0.0498
+Prop,SAC @ OKC,Aday Mara under 13.5 points,13.5,-126,,,0.5153,-0.0757
+Prop,MIA @ NO,Pelle Larsson over 9.5 points,9.5,-120,,,0.5179,-0.0506
+Prop,MIA @ NO,Pelle Larsson under 9.5 points,9.5,-106,,,0.4821,-0.0630
+Prop,MIA @ NO,Andrew Wiggins over 6.5 points,6.5,-132,,,0.5250,-0.0774
+Prop,MIA @ NO,Andrew Wiggins under 6.5 points,6.5,103,,,0.4750,-0.0356
+Prop,SAC @ OKC,Shai Gilgeous-Alexander over 32.5 points,32.5,-104,,,0.4759,-0.0666
+Prop,SAC @ OKC,Shai Gilgeous-Alexander under 32.5 points,32.5,-123,,,0.5241,-0.0497
 Prop,MIA @ NO,Ryan Conwell over 7.5 points,7.5,101,,,0.4667,-0.0619
-Prop,MIA @ NO,Ryan Conwell under 7.5 points,7.5,-128,,,0.5333,-0.0500
+Prop,MIA @ NO,Ryan Conwell under 7.5 points,7.5,-128,,,0.5333,-0.0501
 Prop,SAC @ OKC,Alex Caruso over 10.5 points,10.5,-111,,,0.4895,-0.0695
 Prop,SAC @ OKC,Alex Caruso under 10.5 points,10.5,-115,,,0.5105,-0.0456
-Prop,SAC @ OKC,Bennett Stirtz over 8.5 points,8.5,-117,,,0.5194,-0.0366
+Prop,SAC @ OKC,Bennett Stirtz over 8.5 points,8.5,-117,,,0.5194,-0.0367
 Prop,SAC @ OKC,Bennett Stirtz under 8.5 points,8.5,-109,,,0.4806,-0.0785
 Prop,SAC @ OKC,Kenrich Williams over 9.5 points,9.5,-111,,,0.4917,-0.0653
 Prop,SAC @ OKC,Kenrich Williams under 9.5 points,9.5,-115,,,0.5083,-0.0497
@@ -43,27 +37,27 @@ Prop,SAC @ OKC,Isaiah Hartenstein over 9.5 points,9.5,-118,,,0.5123,-0.0536
 Prop,SAC @ OKC,Isaiah Hartenstein under 9.5 points,9.5,-108,,,0.4877,-0.0607
 Prop,MIA @ NO,Davion Mitchell over 12.5 points,12.5,-102,,,0.4952,-0.0194
 Prop,MIA @ NO,Davion Mitchell under 12.5 points,12.5,-125,,,0.5048,-0.0913
-Prop,SAC @ OKC,Jared McCain over 17.5 points,17.5,-109,,,0.5063,-0.0292
+Prop,SAC @ OKC,Jared McCain over 17.5 points,17.5,-109,,,0.5063,-0.0293
 Prop,SAC @ OKC,Jared McCain under 17.5 points,17.5,-117,,,0.4937,-0.0843
-Prop,MIA @ NO,Bam Adebayo over 18.5 points,18.5,-118,,,0.5198,-0.0397
+Prop,MIA @ NO,Bam Adebayo over 18.5 points,18.5,-118,,,0.5198,-0.0396
 Prop,MIA @ NO,Bam Adebayo under 18.5 points,18.5,-108,,,0.4802,-0.0752
 Prop,MIA @ NO,Klay Thompson over 13.5 points,13.5,-107,,,0.5044,-0.0242
 Prop,MIA @ NO,Klay Thompson under 13.5 points,13.5,-119,,,0.4956,-0.0879
 Prop,MIA @ NO,Giannis Antetokounmpo over 26.5 points,26.5,-114,,,0.4988,-0.0636
-Prop,MIA @ NO,Giannis Antetokounmpo under 26.5 points,26.5,-112,,,0.5012,-0.0513
+Prop,MIA @ NO,Giannis Antetokounmpo under 26.5 points,26.5,-112,,,0.5012,-0.0514
 Prop,SAC @ PHX,Devin Booker over 28.5 points,28.5,-105,,,0.4882,-0.0468
-Prop,SAC @ PHX,Devin Booker under 28.5 points,28.5,-121,,,0.5118,-0.0653
+Prop,SAC @ PHX,Devin Booker under 28.5 points,28.5,-121,,,0.5118,-0.0652
 Prop,NY @ DEN,Josh Hart over 8.5 points,8.5,101,,,0.4740,-0.0473
 Prop,NY @ DEN,Josh Hart under 8.5 points,8.5,-128,,,0.5260,-0.0630
 Prop,SAC @ PHX,Dejounte Murray over 11.5 points,11.5,-118,,,0.5019,-0.0727
-Prop,SAC @ PHX,Dejounte Murray under 11.5 points,11.5,-108,,,0.4981,-0.0408
+Prop,SAC @ PHX,Dejounte Murray under 11.5 points,11.5,-108,,,0.4981,-0.0407
 Prop,SAC @ PHX,Ryan Dunn over 5.5 points,5.5,-108,,,0.4980,-0.0408
 Prop,SAC @ PHX,Ryan Dunn under 5.5 points,5.5,-118,,,0.5020,-0.0726
 Prop,SAC @ PHX,Miles Bridges over 16.5 points,16.5,-104,,,0.4845,-0.0497
 Prop,SAC @ PHX,Miles Bridges under 16.5 points,16.5,-122,,,0.5155,-0.0619
 Prop,NY @ DEN,Karl-Anthony Towns over 19.5 points,19.5,-119,,,0.5289,-0.0267
 Prop,NY @ DEN,Karl-Anthony Towns under 19.5 points,19.5,-107,,,0.4711,-0.0886
-Prop,SAC @ PHX,Collin Gillespie over 10.5 points,10.5,-111,,,0.5076,-0.0350
+Prop,SAC @ PHX,Collin Gillespie over 10.5 points,10.5,-111,,,0.5076,-0.0351
 Prop,SAC @ PHX,Collin Gillespie under 10.5 points,10.5,-115,,,0.4924,-0.0795
 Prop,NY @ DEN,Mikal Bridges over 13.5 points,13.5,-104,,,0.4931,-0.0328
 Prop,NY @ DEN,Mikal Bridges under 13.5 points,13.5,-122,,,0.5069,-0.0776

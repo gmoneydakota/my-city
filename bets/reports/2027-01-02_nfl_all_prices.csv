@@ -1,0 +1,143 @@
+kind,game,selection,line,dk_odds,p_model,p_market,p_blend,ev
+ML,WSH @ JAX,JAX ML,,-316.0,0.7234,0.7443,0.7436,-0.0211
+ML,WSH @ JAX,WSH ML,,256.0,0.2766,0.2557,0.2564,-0.0871
+Spread,WSH @ JAX,JAX -6.5,-6.5,-110.0,0.5106,0.5012,0.5013,-0.0429
+Spread,WSH @ JAX,WSH +6.5,6.5,-109.0,0.4894,0.4988,0.4987,-0.0439
+Total,WSH @ JAX,Over 43.5,43.5,-107.0,0.4828,0.4942,0.4940,-0.0443
+Total,WSH @ JAX,Under 43.5,43.5,-112.0,0.5172,0.5058,0.5060,-0.0422
+ML,KC @ LAC,LAC ML,,311.0,0.2221,0.2175,0.2177,-0.1054
+ML,KC @ LAC,KC ML,,-392.0,0.7779,0.7825,0.7823,-0.0181
+Spread,KC @ LAC,LAC +7,7.0,-105.0,0.4384,0.4884,0.4874,-0.0483
+Spread,KC @ LAC,KC -7,-7.0,-115.0,0.5616,0.5116,0.5126,-0.0417
+Total,KC @ LAC,Over 43.5,43.5,-122.0,0.3756,0.5278,0.5256,-0.0437
+Total,KC @ LAC,Under 43.5,43.5,102.0,0.6244,0.4722,0.4744,-0.0416
+ML,NO @ ATL,ATL ML,,111.0,0.5548,0.4525,0.4562,-0.0375
+ML,NO @ ATL,NO ML,,-131.0,0.4452,0.5475,0.5438,-0.0410
+Spread,NO @ ATL,ATL +2.5,2.5,-115.0,0.6389,0.5128,0.5152,-0.0368
+Spread,NO @ ATL,NO -2.5,-2.5,-104.0,0.3611,0.4872,0.4848,-0.0491
+Total,NO @ ATL,Over 45.5,45.5,-106.0,0.5261,0.4918,0.4924,-0.0431
+Total,NO @ ATL,Under 45.5,45.5,-113.0,0.4739,0.5082,0.5076,-0.0431
+ML,IND @ CLE,CLE ML,,-292.0,0.7676,0.7292,0.7305,-0.0193
+ML,IND @ CLE,IND ML,,238.0,0.2324,0.2708,0.2695,-0.0892
+Spread,IND @ CLE,CLE -6.5,-6.5,-109.0,0.5653,0.4988,0.5001,-0.0411
+Spread,IND @ CLE,IND +6.5,6.5,-110.0,0.4347,0.5012,0.4999,-0.0456
+Total,IND @ CLE,Over 41.5,41.5,-110.0,0.4985,0.5012,0.5011,-0.0433
+Total,IND @ CLE,Under 41.5,41.5,-109.0,0.5015,0.4988,0.4989,-0.0434
+ML,NYG @ DAL,DAL ML,,-156.0,0.7083,0.5901,0.5943,-0.0247
+ML,NYG @ DAL,NYG ML,,131.0,0.2917,0.4099,0.4057,-0.0628
+Spread,NYG @ DAL,DAL -3,-3.0,-103.0,0.6129,0.4849,0.4873,-0.0396
+Spread,NYG @ DAL,NYG +3,3.0,-116.0,0.3871,0.5151,0.5127,-0.0453
+Total,NYG @ DAL,Over 53.5,53.5,100.0,0.5758,0.4768,0.4783,-0.0435
+Total,NYG @ DAL,Under 53.5,53.5,-120.0,0.4242,0.5232,0.5217,-0.0435
+ML,PIT @ TEN,TEN ML,,125.0,0.4491,0.4232,0.4241,-0.0457
+ML,PIT @ TEN,PIT ML,,-147.0,0.5509,0.5768,0.5759,-0.0324
+Spread,PIT @ TEN,TEN +2.5,2.5,-102.0,0.5359,0.4814,0.4825,-0.0445
+Spread,PIT @ TEN,PIT -2.5,-2.5,-118.0,0.4641,0.5186,0.5175,-0.0439
+Total,PIT @ TEN,Over 38.5,38.5,-106.0,0.5045,0.4918,0.4920,-0.0438
+Total,PIT @ TEN,Under 38.5,38.5,-113.0,0.4955,0.5082,0.5080,-0.0425
+ML,BUF @ MIA,MIA ML,,950.0,0.2088,0.0634,0.0687,-0.2790
+ML,BUF @ MIA,BUF ML,,-1740.0,0.7912,0.9366,0.9313,-0.0151
+Spread,BUF @ MIA,MIA +15.5,15.5,-106.0,0.7055,0.4918,0.4959,-0.0363
+Spread,BUF @ MIA,BUF -15.5,-15.5,-113.0,0.2945,0.5082,0.5041,-0.0498
+Total,BUF @ MIA,Over 44.5,44.5,-105.0,0.5820,0.4895,0.4909,-0.0416
+Total,BUF @ MIA,Under 44.5,44.5,-114.0,0.4180,0.5105,0.5091,-0.0443
+ML,MIN @ NYJ,NYJ ML,,154.0,0.3995,0.3703,0.3714,-0.0567
+ML,MIN @ NYJ,MIN ML,,-184.0,0.6005,0.6297,0.6286,-0.0297
+Spread,MIN @ NYJ,NYJ +3.5,3.5,-107.0,0.5201,0.4942,0.4947,-0.0430
+Spread,MIN @ NYJ,MIN -3.5,-3.5,-112.0,0.4799,0.5058,0.5053,-0.0435
+Total,MIN @ NYJ,Over 38.5,38.5,-106.0,0.4184,0.4918,0.4907,-0.0463
+Total,MIN @ NYJ,Under 38.5,38.5,-113.0,0.5816,0.5082,0.5093,-0.0401
+ML,LAR @ TB,TB ML,,158.0,0.4537,0.3648,0.3680,-0.0506
+ML,LAR @ TB,LAR ML,,-188.0,0.5463,0.6352,0.6320,-0.0318
+Spread,LAR @ TB,TB +3.5,3.5,-103.0,0.5749,0.4837,0.4855,-0.0432
+Spread,LAR @ TB,LAR -3.5,-3.5,-117.0,0.4251,0.5163,0.5145,-0.0457
+Total,LAR @ TB,Over 40.5,40.5,-105.0,0.5029,0.4884,0.4886,-0.0460
+Total,LAR @ TB,Under 40.5,40.5,-115.0,0.4971,0.5116,0.5114,-0.0439
+ML,SEA @ CAR,CAR ML,,166.0,0.4368,0.3529,0.3559,-0.0532
+ML,SEA @ CAR,SEA ML,,-198.0,0.5632,0.6471,0.6441,-0.0306
+Spread,SEA @ CAR,CAR +3.5,3.5,-108.0,0.5580,0.4965,0.4977,-0.0415
+Spread,SEA @ CAR,SEA -3.5,-3.5,-111.0,0.4420,0.5035,0.5023,-0.0451
+Total,SEA @ CAR,Over 45.5,45.5,-109.0,0.5311,0.4988,0.4993,-0.0426
+Total,SEA @ CAR,Under 45.5,45.5,-110.0,0.4689,0.5012,0.5007,-0.0442
+ML,LV @ ARI,ARI ML,,196.0,0.4831,0.3136,0.3197,-0.0538
+ML,LV @ ARI,LV ML,,-237.0,0.5169,0.6864,0.6803,-0.0326
+Spread,LV @ ARI,ARI +4.5,4.5,-105.0,0.6368,0.4895,0.4923,-0.0388
+Spread,LV @ ARI,LV -4.5,-4.5,-114.0,0.3632,0.5105,0.5077,-0.0470
+Total,LV @ ARI,Over 46.5,46.5,-110.0,0.7245,0.5012,0.5045,-0.0368
+Total,LV @ ARI,Under 46.5,46.5,-109.0,0.2755,0.4988,0.4955,-0.0499
+ML,DET @ CHI,CHI ML,,-225.0,0.5827,0.6754,0.6721,-0.0292
+ML,DET @ CHI,DET ML,,187.0,0.4173,0.3246,0.3279,-0.0588
+Spread,DET @ CHI,CHI -5.5,-5.5,-114.0,0.3934,0.5105,0.5083,-0.0459
+Spread,DET @ CHI,DET +5.5,5.5,-105.0,0.6066,0.4895,0.4917,-0.0399
+Total,DET @ CHI,Over 49.5,49.5,-105.0,0.5574,0.4884,0.4894,-0.0444
+Total,DET @ CHI,Under 49.5,49.5,-115.0,0.4426,0.5116,0.5106,-0.0455
+ML,PHI @ SF,SF ML,,-1660.0,0.8268,0.9341,0.9302,-0.0138
+ML,PHI @ SF,PHI ML,,930.0,0.1732,0.0659,0.0698,-0.2812
+Spread,PHI @ SF,SF -16.5,-16.5,-104.0,0.3099,0.4872,0.4838,-0.0510
+Spread,PHI @ SF,PHI +16.5,16.5,-115.0,0.6901,0.5128,0.5162,-0.0350
+Total,PHI @ SF,Over 38.5,38.5,-105.0,0.7555,0.4884,0.4924,-0.0386
+Total,PHI @ SF,Under 38.5,38.5,-115.0,0.2445,0.5116,0.5076,-0.0510
+ML,DEN @ NE,NE ML,,125.0,0.4163,0.4223,0.4221,-0.0503
+ML,DEN @ NE,DEN ML,,-148.0,0.5837,0.5777,0.5779,-0.0316
+Spread,DEN @ NE,NE +2.5,2.5,-102.0,0.5026,0.4825,0.4829,-0.0437
+Spread,DEN @ NE,DEN -2.5,-2.5,-117.0,0.4974,0.5175,0.5171,-0.0409
+Total,DEN @ NE,Over 38.5,38.5,-115.0,0.7014,0.5128,0.5156,-0.0360
+Total,DEN @ NE,Under 38.5,38.5,-104.0,0.2986,0.4872,0.4844,-0.0499
+ML,HOU @ GB,GB ML,,-175.0,0.5847,0.6181,0.6169,-0.0306
+ML,HOU @ GB,HOU ML,,147.0,0.4153,0.3819,0.3831,-0.0537
+Spread,HOU @ GB,GB -3.5,-3.5,-107.0,0.4637,0.4942,0.4936,-0.0451
+Spread,HOU @ GB,HOU +3.5,3.5,-112.0,0.5363,0.5058,0.5064,-0.0415
+Total,HOU @ GB,Over 41.5,41.5,-105.0,0.5519,0.4884,0.4893,-0.0446
+Total,HOU @ GB,Under 41.5,41.5,-115.0,0.4481,0.5116,0.5107,-0.0453
+Prop,WSH @ JAX,Parker Washington over 71.5 rec_yds,71.5,-110,,,0.4967,-0.0518
+Prop,WSH @ JAX,Parker Washington under 71.5 rec_yds,71.5,-114,,,0.5033,-0.0551
+Prop,WSH @ JAX,Antonio Williams over 53.5 rec_yds,53.5,-110,,,0.4983,-0.0487
+Prop,WSH @ JAX,Antonio Williams under 53.5 rec_yds,53.5,-114,,,0.5017,-0.0582
+Prop,WSH @ JAX,Jakobi Meyers over 45.5 rec_yds,45.5,-114,,,0.5082,-0.0460
+Prop,WSH @ JAX,Jakobi Meyers under 45.5 rec_yds,45.5,-110,,,0.4918,-0.0611
+Prop,WSH @ JAX,Brenton Strange over 34.5 rec_yds,34.5,-113,,,0.5106,-0.0376
+Prop,WSH @ JAX,Brenton Strange under 34.5 rec_yds,34.5,-111,,,0.4894,-0.0696
+Prop,WSH @ JAX,Chig Okonkwo over 30.5 rec_yds,30.5,-110,,,0.4948,-0.0553
+Prop,WSH @ JAX,Chig Okonkwo under 30.5 rec_yds,30.5,-114,,,0.5052,-0.0517
+Prop,WSH @ JAX,Josh Cameron over 24.5 rec_yds,24.5,-113,,,0.5024,-0.0530
+Prop,WSH @ JAX,Josh Cameron under 24.5 rec_yds,24.5,-111,,,0.4976,-0.0541
+Prop,WSH @ JAX,Bhayshul Tuten over 13.5 rec_yds,13.5,-111,,,0.4967,-0.0558
+Prop,WSH @ JAX,Bhayshul Tuten under 13.5 rec_yds,13.5,-114,,,0.5033,-0.0552
+Prop,WSH @ JAX,Austin Ekeler over 11.5 rec_yds,11.5,-108,,,0.4928,-0.0509
+Prop,WSH @ JAX,Austin Ekeler under 11.5 rec_yds,11.5,-116,,,0.5072,-0.0556
+Prop,WSH @ JAX,Van Jefferson over 8.5 rec_yds,8.5,-109,,,0.4802,-0.0793
+Prop,WSH @ JAX,Van Jefferson under 8.5 rec_yds,8.5,-115,,,0.5198,-0.0281
+Prop,WSH @ JAX,Ben Sinnott over 8.5 rec_yds,8.5,-106,,,0.4834,-0.0606
+Prop,WSH @ JAX,Ben Sinnott under 8.5 rec_yds,8.5,-118,,,0.5166,-0.0455
+Prop,WSH @ JAX,Nate Boerkircher over 7.5 rec_yds,7.5,-114,,,0.5096,-0.0434
+Prop,WSH @ JAX,Nate Boerkircher under 7.5 rec_yds,7.5,-110,,,0.4904,-0.0638
+Prop,WSH @ JAX,Rachaad White over 4.5 rec_yds,4.5,-110,,,0.4992,-0.0469
+Prop,WSH @ JAX,Rachaad White under 4.5 rec_yds,4.5,-114,,,0.5008,-0.0600
+Prop,WSH @ JAX,Jacory Croskey-Merritt over 1.5 rec_yds,1.5,-113,,,0.5082,-0.0422
+Prop,WSH @ JAX,Jacory Croskey-Merritt under 1.5 rec_yds,1.5,-111,,,0.4918,-0.0650
+Prop,KC @ LAC,Ladd McConkey over 58.5 rec_yds,58.5,-110,,,0.4908,-0.0630
+Prop,KC @ LAC,Ladd McConkey under 58.5 rec_yds,58.5,-114,,,0.5092,-0.0442
+Prop,KC @ LAC,Travis Kelce over 57.5 rec_yds,57.5,-114,,,0.5070,-0.0483
+Prop,KC @ LAC,Travis Kelce under 57.5 rec_yds,57.5,-110,,,0.4930,-0.0588
+Prop,KC @ LAC,Rashee Rice over 47.5 rec_yds,47.5,-114,,,0.5039,-0.0541
+Prop,KC @ LAC,Rashee Rice under 47.5 rec_yds,47.5,-110,,,0.4961,-0.0529
+Prop,KC @ LAC,Quentin Johnston over 44.5 rec_yds,44.5,-111,,,0.4991,-0.0513
+Prop,KC @ LAC,Quentin Johnston under 44.5 rec_yds,44.5,-113,,,0.5009,-0.0558
+Prop,KC @ LAC,Josh Downs over 38.5 rec_yds,38.5,-111,,,0.5004,-0.0488
+Prop,KC @ LAC,Josh Downs under 38.5 rec_yds,38.5,-113,,,0.4996,-0.0583
+Prop,KC @ LAC,David Njoku over 25.5 rec_yds,25.5,-111,,,0.4978,-0.0537
+Prop,KC @ LAC,David Njoku under 25.5 rec_yds,25.5,-113,,,0.5022,-0.0534
+Prop,KC @ LAC,Cyrus Allen over 23.5 rec_yds,23.5,-109,,,0.4892,-0.0620
+Prop,KC @ LAC,Cyrus Allen under 23.5 rec_yds,23.5,-115,,,0.5108,-0.0450
+Prop,KC @ LAC,Charlie Kolar over 20.5 rec_yds,20.5,-113,,,0.5019,-0.0539
+Prop,KC @ LAC,Charlie Kolar under 20.5 rec_yds,20.5,-111,,,0.4981,-0.0532
+Prop,KC @ LAC,Kenneth Walker III over 15.5 rec_yds,15.5,-113,,,0.5075,-0.0434
+Prop,KC @ LAC,Kenneth Walker III under 15.5 rec_yds,15.5,-111,,,0.4925,-0.0638
+Prop,KC @ LAC,Noah Gray over 15.5 rec_yds,15.5,-110,,,0.5010,-0.0436
+Prop,KC @ LAC,Noah Gray under 15.5 rec_yds,15.5,-114,,,0.4990,-0.0632
+Prop,KC @ LAC,Emmett Johnson over 10.5 rec_yds,10.5,-113,,,0.5100,-0.0386
+Prop,KC @ LAC,Emmett Johnson under 10.5 rec_yds,10.5,-111,,,0.4900,-0.0686
+Prop,KC @ LAC,Omarion Hampton over 10.5 rec_yds,10.5,-107,,,0.4930,-0.0462
+Prop,KC @ LAC,Omarion Hampton under 10.5 rec_yds,10.5,-118,,,0.5070,-0.0634
+Prop,KC @ LAC,Oronde Gadsden over 8.5 rec_yds,8.5,-109,,,0.5071,-0.0276
+Prop,KC @ LAC,Oronde Gadsden under 8.5 rec_yds,8.5,-115,,,0.4929,-0.0786
